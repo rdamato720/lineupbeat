@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:54:47.908523+00:00",
+  "updated_at": "2026-11-28T21:00:52.953520+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T20:34:52+00:00",
+      "latest_entry_at": "2026-11-28T20:53:03+00:00",
       "stale": false
     },
     {
@@ -124,7 +124,7 @@
     {
       "source_id": "news_official_gb",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "error": "",
       "latest_entry_at": "2026-11-28T14:00:00+00:00",
       "stale": false
@@ -236,7 +236,7 @@
     {
       "source_id": "news_official_phi",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
       "latest_entry_at": "2026-11-28T18:30:00+00:00",
       "stale": false
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T20:34:52+00:00",
+      "latest_entry_at": "2026-11-28T20:53:03+00:00",
       "stale": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "source_id": "news_sbn_den",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T19:00:00+00:00",
+      "latest_entry_at": "2026-11-27T23:07:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T18:00:00+00:00",
+      "latest_entry_at": "2026-11-28T19:19:57+00:00",
       "stale": false
     },
     {
@@ -484,17 +484,17 @@
     {
       "source_id": "news_sbn_min",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T17:30:00+00:00",
+      "latest_entry_at": "2026-11-28T20:20:03+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_atl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T20:00:00+00:00",
+      "latest_entry_at": "2026-11-28T13:00:00+00:00",
       "stale": false
     },
     {
@@ -550,7 +550,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-11-28T17:00:00+00:00",
+      "latest_entry_at": "2026-11-28T20:43:32+00:00",
       "stale": false
     }
   ],
