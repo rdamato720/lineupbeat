@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:00:50.101917+00:00",
+  "updated_at": "2026-11-29T02:03:57.115311+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-29T01:00:00+00:00",
+      "latest_entry_at": "2026-11-29T02:02:09+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-29T00:58:52+00:00",
+      "latest_entry_at": "2026-11-29T01:55:07+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-29T01:00:00+00:00",
+      "latest_entry_at": "2026-11-29T02:02:09+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-29T00:58:52+00:00",
+      "latest_entry_at": "2026-11-29T01:55:07+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T11:00:59+00:00",
+      "latest_entry_at": "2026-11-29T01:01:14+00:00",
       "stale": false
     },
     {
@@ -340,9 +340,9 @@
     {
       "source_id": "news_sbn_cin",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T11:45:00+00:00",
+      "latest_entry_at": "2026-11-28T22:34:56+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:40:53+00:00",
+      "latest_entry_at": "2026-11-29T00:14:58+00:00",
       "stale": false
     },
     {
@@ -404,9 +404,9 @@
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T18:30:00+00:00",
+      "latest_entry_at": "2026-11-28T22:45:00+00:00",
       "stale": false
     },
     {
@@ -420,9 +420,9 @@
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:16:46+00:00",
+      "latest_entry_at": "2026-11-29T00:38:24+00:00",
       "stale": false
     },
     {
@@ -452,9 +452,9 @@
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T17:06:55+00:00",
+      "latest_entry_at": "2026-11-28T21:38:37+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T20:00:00+00:00",
+      "latest_entry_at": "2026-11-28T23:00:00+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T19:30:00+00:00",
+      "latest_entry_at": "2026-11-28T23:17:12+00:00",
       "stale": false
     },
     {
@@ -516,9 +516,9 @@
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:47:46+00:00",
+      "latest_entry_at": "2026-11-28T23:26:39+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T10:30:00+00:00",
+      "latest_entry_at": "2026-11-28T21:44:31+00:00",
       "stale": false
     },
     {
@@ -550,7 +550,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T21:25:22+00:00",
+      "latest_entry_at": "2026-11-28T22:56:50+00:00",
       "stale": false
     }
   ],
@@ -573,6 +573,35 @@
           "name": "J.K. Dobbins",
           "team": "DEN",
           "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "e11dd2f6f542891abf9c",
+      "headline": "Chargers starting DJ Uiagalelei provides glimmer of hope",
+      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67393/chargers-starting-dj-uiagalelei-provides-glimmer-of-hope",
+      "source_id": "news_sbn_lac",
+      "source": "Bolts From The Blue (SB Nation)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "The Los Angeles Chargers are 1-9 going into their Week 12 matchup against the New England Patriots at SoFi Stadium. The Chargers are shaking things up for the game by placing DJ Uiagalelei as their starting quarterback in place of Justin Herbert, who remains in the league\u2019s concussion protocol after suffering an injury in Week [\u2026]",
+      "categories": [
+        "Los Angeles Chargers News"
+      ],
+      "published_at": "2026-11-29T00:38:24+00:00",
+      "players": [
+        {
+          "id": "00-0036355",
+          "name": "Justin Herbert",
+          "team": "LAC",
+          "position": "QB"
+        },
+        {
+          "id": "00-0040464",
+          "name": "DJ Uiagalelei",
+          "team": "LAC",
+          "position": "QB"
         }
       ]
     },
@@ -4048,25 +4077,6 @@
         "Vikings Injury Report"
       ],
       "published_at": "2026-11-26T21:01:11+00:00",
-      "players": []
-    },
-    {
-      "id": "edb1670d08388ec2fe94",
-      "headline": "Week 12 Thursday Injury Report: Five listed as not participating in projected practice",
-      "url": "https://www.panthers.com/news/week-12-thursday-injury-report-five-listed-as-not-participating-in-projected-practice",
-      "source_id": "news_official_car",
-      "source": "Carolina Panthers (official)",
-      "teams": [
-        "CAR"
-      ],
-      "feed_description": "The Panthers didn't practice on Thanksgiving, but on the projected injury report, five players were listed as not taking part, and five others were limited.",
-      "categories": [
-        "Injury Reports",
-        "Latest News",
-        "App News",
-        "Carolina Panthers at Tampa Bay Buccaneers (2026-REG-12)"
-      ],
-      "published_at": "2026-11-26T21:00:02+00:00",
       "players": []
     }
   ]
