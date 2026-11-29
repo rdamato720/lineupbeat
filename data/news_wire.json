@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29T02:03:57.115311+00:00",
+  "updated_at": "2026-11-29T03:00:53.737601+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T19:06:58+00:00",
+      "latest_entry_at": "2026-11-29T00:53:14+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-29T02:02:09+00:00",
+      "latest_entry_at": "2026-11-29T03:00:00+00:00",
       "stale": false
     },
     {
@@ -204,7 +204,7 @@
     {
       "source_id": "news_official_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-11-28T21:04:33+00:00",
       "stale": false
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-29T02:02:09+00:00",
+      "latest_entry_at": "2026-11-29T03:00:00+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-29T00:31:07+00:00",
+      "latest_entry_at": "2026-11-28T19:45:02+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-29T01:01:14+00:00",
+      "latest_entry_at": "2026-11-27T16:43:53+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T23:30:19+00:00",
+      "latest_entry_at": "2026-11-28T18:00:00+00:00",
       "stale": false
     },
     {
@@ -334,23 +334,23 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T21:30:31+00:00",
+      "latest_entry_at": "2026-11-27T21:28:15+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_cin",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:34:56+00:00",
+      "latest_entry_at": "2026-11-28T11:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T19:41:35+00:00",
+      "latest_entry_at": "2026-11-28T16:09:10+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:30:00+00:00",
+      "latest_entry_at": "2026-11-28T18:02:39+00:00",
       "stale": false
     },
     {
@@ -366,15 +366,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T21:45:23+00:00",
+      "latest_entry_at": "2026-11-28T15:28:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-11-29T00:14:58+00:00",
+      "latest_entry_at": "2026-11-28T22:40:53+00:00",
       "stale": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "source_id": "news_sbn_den",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T19:00:00+00:00",
+      "latest_entry_at": "2026-11-29T01:47:55+00:00",
       "stale": false
     },
     {
@@ -420,9 +420,9 @@
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-29T00:38:24+00:00",
+      "latest_entry_at": "2026-11-27T22:49:12+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:00:00+00:00",
+      "latest_entry_at": "2026-11-28T19:00:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T19:19:57+00:00",
+      "latest_entry_at": "2026-11-27T19:00:00+00:00",
       "stale": false
     },
     {
@@ -492,9 +492,9 @@
     {
       "source_id": "news_sbn_atl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T23:00:00+00:00",
+      "latest_entry_at": "2026-11-28T17:00:00+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T23:17:12+00:00",
+      "latest_entry_at": "2026-11-28T19:30:00+00:00",
       "stale": false
     },
     {
@@ -516,9 +516,9 @@
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T23:26:39+00:00",
+      "latest_entry_at": "2026-11-25T12:00:00+00:00",
       "stale": false
     },
     {
@@ -532,9 +532,9 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 3,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T15:44:26+00:00",
+      "latest_entry_at": "2026-11-28T05:00:25+00:00",
       "stale": false
     },
     {
@@ -548,13 +548,42 @@
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:56:50+00:00",
+      "latest_entry_at": "2026-11-28T20:43:32+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "271cad514bc8a7c1b073",
+      "headline": "Broncos have lifted the suspension of RB JK Dobbins and waived RB Cody Schrader",
+      "url": "https://www.milehighreport.com/denver-broncos-news/193864/broncos-jk-dobbins-suspension-lifted-news-updates-nix",
+      "source_id": "news_sbn_den",
+      "source": "Mile High Report (SB Nation)",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "According to 9NEWS Denver\u2019s Mike Klis, the Denver Broncos have lifted the suspension of veteran running back JK Dobbins and waived running back Cody Schrader. Dobbins was serving a one-game suspension due to conduct detrimental to the team and will now rejoin the team ahead of their home game vs. the Miami Dolphins. Dobbins re-signed [\u2026]",
+      "categories": [
+        "Denver Broncos News"
+      ],
+      "published_at": "2026-11-29T01:47:55+00:00",
+      "players": [
+        {
+          "id": "00-0036158",
+          "name": "J.K. Dobbins",
+          "team": "DEN",
+          "position": "RB"
+        },
+        {
+          "id": "00-0039703",
+          "name": "Cody Schrader",
+          "team": "DEN",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "ce7e6bd6d62c57dc23e0",
       "headline": "J.K. Dobbins' Suspension Ends but Here's What Could Happen Next",
@@ -887,6 +916,31 @@
           "id": "00-0036841",
           "name": "Austin Trammell",
           "team": "JAX",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "7bad507b20b050391900",
+      "headline": "Patriots Activate G Alijah Vera-Tucker to the 53-Man Roster from Injured Reserve; Place WR A.J. Brown on Injured Reserve; Elevate DT Eric Gregory to the Active Roster",
+      "url": "https://www.patriots.com/news/patriots-make-a-series-of-roster-moves-x2318",
+      "source_id": "news_official_ne",
+      "source": "New England Patriots (official)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The Patriots announced today that G Alijah Vera-Tucker has been activated to the 53-man roster from injured reserve. Additionally, the Patriots placed WR A.J. Brown on injured reserve. New England has also elevated DT Eric Gregory to the active roster from the practice squad.",
+      "categories": [
+        "Transactions",
+        "hp-article",
+        "hp-featured"
+      ],
+      "published_at": "2026-11-28T21:00:02+00:00",
+      "players": [
+        {
+          "id": "00-0035676",
+          "name": "A.J. Brown",
+          "team": "NE",
           "position": "WR"
         }
       ]
@@ -4031,52 +4085,6 @@
         "New England Patriots News"
       ],
       "published_at": "2026-11-26T21:15:41+00:00",
-      "players": []
-    },
-    {
-      "id": "4edf84491a7290924042",
-      "headline": "Commanders vs. Cardinals Thursday injury report: Treylon Burks limited",
-      "url": "https://www.hogshaven.com/washington-commanders-injuries/457684/commanders-cardinals-injury-report-treylon-burks-amik-robertson-charles-omenihu",
-      "source_id": "news_sbn_was",
-      "source": "Hogs Haven (SB Nation)",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "Treylon Burks has been bothered with a foot injury for several weeks. The veteran Commanders receiver initially suffered the injury weeks ago and Washington has been trying their best to manage it while keeping him in the lineup. He missed the Rams game but has found a way to play in every other game, and [\u2026]",
-      "categories": [
-        "Washington Commanders Injuries"
-      ],
-      "published_at": "2026-11-26T21:07:36+00:00",
-      "players": [
-        {
-          "id": "00-0037742",
-          "name": "Treylon Burks",
-          "team": "WAS",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "0d6723fa0f522964d3cd",
-      "headline": "Vikings Thursday Injury Report: Frustrating trend continues on Thanksgiving Day, and it could be a major factor on Sunday",
-      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-thursday-injury-report-frustrating-trend-continues-on-thanksgiving-day-and-it-could-be-a-major-factor-on-sunday/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "After two days of practice, the Minnesota Vikings may be without two starters against the Atlanta Falcons on Sunday.",
-      "categories": [
-        "Minnesota Vikings News",
-        "NFL",
-        "Christian Darrisaw",
-        "Jalen Redmond",
-        "Jordan Addison",
-        "Kyler Murray",
-        "Minnesota Vikings",
-        "Vikings Injury Report"
-      ],
-      "published_at": "2026-11-26T21:01:11+00:00",
       "players": []
     }
   ]
