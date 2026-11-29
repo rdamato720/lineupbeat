@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T11:01:00.268145+00:00",
+  "updated_at": "2026-11-29T13:01:02.269380+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-29T11:00:02+00:00",
+      "latest_entry_at": "2026-11-29T12:45:00+00:00",
       "stale": false
     },
     {
@@ -244,9 +244,9 @@
     {
       "source_id": "news_official_pit",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-29T04:00:17+00:00",
+      "latest_entry_at": "2026-11-29T13:00:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-29T11:00:02+00:00",
+      "latest_entry_at": "2026-11-29T12:45:00+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-29T10:00:00+00:00",
+      "latest_entry_at": "2026-11-29T01:01:14+00:00",
       "stale": false
     },
     {
@@ -326,15 +326,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-29T10:00:00+00:00",
+      "latest_entry_at": "2026-11-29T03:32:25+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_bal",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T21:30:31+00:00",
+      "latest_entry_at": "2026-11-29T13:00:00+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:34:56+00:00",
+      "latest_entry_at": "2026-11-29T11:10:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-29T02:20:45+00:00",
+      "latest_entry_at": "2026-11-29T13:00:00+00:00",
       "stale": false
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-11-28T21:45:23+00:00",
+      "latest_entry_at": "2026-11-29T12:00:00+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-29T01:47:55+00:00",
+      "latest_entry_at": "2026-11-29T11:00:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:00:37+00:00",
+      "latest_entry_at": "2026-11-29T12:00:00+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-11-29T10:00:00+00:00",
+      "latest_entry_at": "2026-11-29T12:00:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-11-28T22:20:15+00:00",
+      "latest_entry_at": "2026-11-29T12:00:00+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-29T01:00:00+00:00",
+      "latest_entry_at": "2026-11-29T13:00:00+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-29T10:00:00+00:00",
+      "latest_entry_at": "2026-11-29T12:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,30 @@
     }
   ],
   "items": [
+    {
+      "id": "71fab24b5ac7ca180779",
+      "headline": "Ravens promote WR/PR Gage Larvadain, TE Nick Vannett to face Texans",
+      "url": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88263/ravens-promote-wr-pr-gage-larvadain-te-nick-vannett-to-face-texans",
+      "source_id": "news_sbn_bal",
+      "source": "Baltimore Beatdown (SB Nation)",
+      "teams": [
+        "BAL"
+      ],
+      "feed_description": "The Baltimore Ravens promoted wide receiver/returner Gage Larvadain and tight end Nick Vannett from the practice squad to the 53-man roster to face the Houston Texans on Sunday. Larvadain, 23, seems like the replacement for punt returner LaJohntay Wester, who was waived after two muffs last week in Carolina. However, he struggled with ball-handling as [\u2026]",
+      "categories": [
+        "Baltimore Ravens News",
+        "Baltimore Ravens Roster"
+      ],
+      "published_at": "2026-11-29T13:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0040075",
+          "name": "LaJohntay Wester",
+          "team": "BAL",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "271cad514bc8a7c1b073",
       "headline": "Broncos have lifted the suspension of RB JK Dobbins and waived RB Cody Schrader",
@@ -4068,23 +4092,6 @@
         "Dalton Risner"
       ],
       "published_at": "2026-11-26T21:18:52+00:00",
-      "players": []
-    },
-    {
-      "id": "3c2ad6648c1ede9e50ea",
-      "headline": "Patriots vs. Chargers Thursday injury report for Week 12",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/145321/patriots-vs-chargers-thursday-injury-report-nfl-week-12-justin-herbert",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "After practicing for three straight days coming out of their bye week, the New England Patriots opted to give their players a day off for Thanksgiving. Accordingly, the injury report released on Thursday is merely an estimation what it would look like had the team practiced. And if it did, the list would look exactly [\u2026]",
-      "categories": [
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-11-26T21:15:41+00:00",
       "players": []
     }
   ]
