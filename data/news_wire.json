@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:00:56.733444+00:00",
+  "updated_at": "2026-12-02T05:00:48.364134+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-02T02:56:08+00:00",
+      "latest_entry_at": "2026-12-02T04:59:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-02T00:44:51+00:00",
+      "latest_entry_at": "2026-12-02T02:39:57+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-02T02:56:08+00:00",
+      "latest_entry_at": "2026-12-02T04:59:00+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-01T22:14:56+00:00",
+      "latest_entry_at": "2026-12-01T16:45:00+00:00",
       "stale": false
     },
     {
@@ -422,7 +422,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-01T18:05:42+00:00",
+      "latest_entry_at": "2026-12-01T20:12:05+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-01T23:20:14+00:00",
+      "latest_entry_at": "2026-12-02T01:27:09+00:00",
       "stale": false
     },
     {
@@ -548,9 +548,9 @@
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-02T00:15:00+00:00",
+      "latest_entry_at": "2026-12-01T00:34:45+00:00",
       "stale": false
     }
   ],
