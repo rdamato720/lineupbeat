@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-03T05:00:54.105049+00:00",
+  "updated_at": "2026-12-03T11:01:03.364337+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-03T02:42:07+00:00",
+      "latest_entry_at": "2026-12-03T05:51:12+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T04:59:16+00:00",
+      "latest_entry_at": "2026-12-03T11:00:04+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T01:53:14+00:00",
+      "latest_entry_at": "2026-12-03T11:00:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T03:52:58+00:00",
+      "latest_entry_at": "2026-12-03T09:06:37+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-02T23:15:00+00:00",
+      "latest_entry_at": "2026-12-03T10:00:11+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T04:59:16+00:00",
+      "latest_entry_at": "2026-12-03T11:00:04+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T01:53:14+00:00",
+      "latest_entry_at": "2026-12-03T11:00:00+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-02T20:20:28+00:00",
+      "latest_entry_at": "2026-12-02T22:41:10+00:00",
       "stale": false
     },
     {
@@ -332,17 +332,17 @@
     {
       "source_id": "news_sbn_bal",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-01T17:00:00+00:00",
+      "latest_entry_at": "2026-12-03T11:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_cin",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-02T12:05:00+00:00",
+      "latest_entry_at": "2026-12-02T23:11:25+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-02T23:20:32+00:00",
+      "latest_entry_at": "2026-12-03T01:00:00+00:00",
       "stale": false
     },
     {
@@ -374,7 +374,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-02T21:40:27+00:00",
+      "latest_entry_at": "2026-12-03T02:49:59+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-02T18:01:39+00:00",
+      "latest_entry_at": "2026-12-01T20:02:00+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-02T23:56:37+00:00",
+      "latest_entry_at": "2026-12-03T11:00:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-02T18:16:02+00:00",
+      "latest_entry_at": "2026-12-03T07:51:00+00:00",
       "stale": false
     },
     {
@@ -510,15 +510,15 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-02T16:00:00+00:00",
+      "latest_entry_at": "2026-12-03T00:17:07+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-02T15:30:00+00:00",
+      "latest_entry_at": "2026-12-03T02:55:50+00:00",
       "stale": false
     },
     {
@@ -540,9 +540,9 @@
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-11-30T22:37:25+00:00",
+      "latest_entry_at": "2026-12-03T09:39:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,112 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T01:23:30+00:00",
+      "latest_entry_at": "2026-12-02T23:45:58+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "3706366b04e53e3e2a6b",
+      "headline": "Patriots Week 13 Injury Report: Top OTs Absent Ahead of Critical Bills Matchup",
+      "url": "https://www.si.com/nfl/patriots/onsi/patriots-week-13-injury-report-top-ots-absent-ahead-of-critical-bills-matchup",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots and Buffalo Bills announced their initial injury reports for Sunday's game.",
+      "categories": [],
+      "published_at": "2026-12-03T11:00:01+00:00",
+      "players": []
+    },
+    {
+      "id": "e0c4979461c1f087d3c1",
+      "headline": "Loose Feathers: Lajohntay Wester lands with John Harbaugh\u2019s Giants",
+      "url": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88435/loose-feathers-lajohntay-wester-lands-with-john-harbaughs-giants",
+      "source_id": "news_sbn_bal",
+      "source": "Baltimore Beatdown (SB Nation)",
+      "teams": [
+        "BAL"
+      ],
+      "feed_description": "Welcome back to Loose Feathers, a regular round-up of the latest news and analysis about the Baltimore Ravens. In today\u2019s edition, we catch up on a few Ravens-adjacent roster moves and shake our heads at yet another ridiciulous blown-lead stat. Let\u2019s dive in! Another former Raven lands in New York John Harbaugh had the opportunity [\u2026]",
+      "categories": [
+        "Baltimore Ravens News"
+      ],
+      "published_at": "2026-12-03T11:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0040075",
+          "name": "LaJohntay Wester",
+          "team": "BAL",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "834bf1a29db169287181",
+      "headline": "Jaguars lose quarterback in unexpected fashion right ahead of intense Bears matchup",
+      "url": "https://atozsports.com/nfl/jacksonville-jaguars-news/nick-mullens-signed-off-practice-squad-seahawks/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "JAX"
+      ],
+      "feed_description": "Seahawks signed veteran Nick Mullens off the Jaguars' practice squad, so Jacksonville had to bring old friend Carter Bradley to be the new third-string quarterback.",
+      "categories": [
+        "Jacksonville Jaguars News",
+        "NFL",
+        "American Football",
+        "Nick Mullens",
+        "Quarterback Market",
+        "Roster Moves"
+      ],
+      "published_at": "2026-12-03T11:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0033319",
+          "name": "Nick Mullens",
+          "team": "JAX",
+          "position": "QB"
+        },
+        {
+          "id": "00-0039534",
+          "name": "Carter Bradley",
+          "team": "JAX",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "742f57d63e6c25e8ab62",
+      "headline": "49ers News: Go Saints, Titans, and (shudder) Chiefs/Cowboys!",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-news/166655/49ers-news-new-york-giants-brock-purdy-mac-jones-ankle-injury-jauan",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The 49ers clinch a playoff berth if they win, Green Bay loses, Washington loses/ties, and either Seattle or Los Angeles lose/tie. Brock Purdy will be limited in return to 49ers practice; Mac Jones banged up\u201cBoth of the 49ers\u2019 top two quarterbacks will be limited with ankle injuries, Shanahan said.\u201d 49ers injury updates and more from [\u2026]",
+      "categories": [
+        "Golden Nuggets: San Francisco 49ers daily news roundup",
+        "San Francisco 49ers News"
+      ],
+      "published_at": "2026-12-03T09:39:00+00:00",
+      "players": [
+        {
+          "id": "00-0036972",
+          "name": "Mac Jones",
+          "team": "SF",
+          "position": "QB"
+        },
+        {
+          "id": "00-0037834",
+          "name": "Brock Purdy",
+          "team": "SF",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "b479f056ab3cf04770b1",
       "headline": "Xavier Gipson Explains How John Harbaugh Changed Everything for the Giants",
@@ -575,6 +676,22 @@
           "position": "WR"
         }
       ]
+    },
+    {
+      "id": "9a2ad34cc85ef751a614",
+      "headline": "Buccaneers vs. Chargers: Initial injury report for Week 13",
+      "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70109/buccaneers-chargers-initial-injury-report-nfl-week-13",
+      "source_id": "news_sbn_tb",
+      "source": "Bucs Nation (SB Nation)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "The Tampa Bay Buccaneers began preparations for their Week 13 matchup against the Los Angeles Chargers on Wednesday following their disappointing loss to the Carolina Panthers on Monday night. Tampa Bay listed nine players on its initial injury report, with rookie linebacker Josiah Trotter (oblique) being the only player listed as a non-participant. Linebacker SirVocea Dennis [\u2026]",
+      "categories": [
+        "Tampa Bay Buccaneers Injuries"
+      ],
+      "published_at": "2026-12-03T02:55:50+00:00",
+      "players": []
     },
     {
       "id": "f524186615602fb07754",
@@ -773,7 +890,7 @@
       "teams": [
         "WAS"
       ],
-      "feed_description": "Commanders receiver/return man Luke McCaffrey was wearing No. 11 on Sunday against the Arizona Cardinals. He\u2019ll rock No. 15 next time he plays or practice. Why the midseason switch? Because Brandon Aiyuk wanted it. And was apparently willing to pay for it. The new Commanders receiver, who signed to the practice squad last week and [\u2026]",
+      "feed_description": "Commanders receiver/return man Luke McCaffrey was wearing No. 11 on Sunday against the Arizona Cardinals. He\u2019ll rock No. 15 next time he plays or practices. Why the midseason switch? Because Brandon Aiyuk wanted No. 11. And was apparently willing to pay for it. The newest Commanders receiver, who signed to the practice squad last week [\u2026]",
       "categories": [
         "Washington Commanders News"
       ],
@@ -4078,137 +4195,6 @@
         "Daily Dawg Chow"
       ],
       "published_at": "2026-12-01T11:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0033537",
-          "name": "Deshaun Watson",
-          "team": "CLE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "73894c058527e362ac5b",
-      "headline": "For Chuba Hubbard, the emotions are much different this time",
-      "url": "https://www.panthers.com/news/for-chuba-hubbard-the-emotions-are-much-different-this-time",
-      "source_id": "news_official_car",
-      "source": "Carolina Panthers (official)",
-      "teams": [
-        "CAR"
-      ],
-      "feed_description": "The veteran running back and team captain had a career night, continuing his hot streak as the Panthers won their third straight to take control of the division, as he went for 198 yards and three touchdowns.",
-      "categories": [
-        "Latest News",
-        "Gameday",
-        "App News",
-        "Carolina Panthers at Tampa Bay Buccaneers (2026-REG-12)",
-        "Rapid Reactions"
-      ],
-      "published_at": "2026-12-01T05:46:22+00:00",
-      "players": [
-        {
-          "id": "00-0036555",
-          "name": "Chuba Hubbard",
-          "team": "CAR",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "0e0bea0a3579a48fe019",
-      "headline": "5 Takeaways: Vidal to Miss 'At Least 2 Weeks'; Updates on Herbert & More From Jim Harbaugh",
-      "url": "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13",
-      "source_id": "news_official_lac",
-      "source": "Los Angeles Chargers (official)",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "The Chargers Head Coach said Monday Justin Herbert remains in concussion protocol, as well as updated other injuries around the roster",
-      "categories": [
-        "Homepage: CP",
-        "Homepage: Headlines",
-        "App: Homepage",
-        "Articles: 5 Takeaways"
-      ],
-      "published_at": "2026-12-01T00:45:00+00:00",
-      "players": [
-        {
-          "id": "00-0036355",
-          "name": "Justin Herbert",
-          "team": "LAC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "726f80ce5576d1d70243",
-      "headline": "Seahawks Sticking With Sam Darnold: 'At His Best, He's A Pretty Dang Good Quarterback That Led Us To A Championship'",
-      "url": "https://www.seahawks.com/news/seahawks-sticking-with-sam-darnold-at-his-best-he-s-a-pretty-dang-good-quarterback-that-led-us-to-a-championship",
-      "source_id": "news_official_sea",
-      "source": "Seattle Seahawks (official)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "Seahawks coach Mike Macdonald confirmed that Sam Darnold will remain the team\u2019s starting quarterback and outlined that decision in his Monday press conference.",
-      "categories": [
-        "News: Stories",
-        "News: National Feature",
-        "Homepage Hero",
-        "Homepage Top Headlines",
-        "Sam Darnold",
-        "News: Fantasy Insider",
-        "Seattle Seahawks at San Francisco 49ers (2026-REG-12)",
-        "Dallas Cowboys at Seattle Seahawks (2026-REG-13)"
-      ],
-      "published_at": "2026-12-01T00:39:29+00:00",
-      "players": [
-        {
-          "id": "00-0034869",
-          "name": "Sam Darnold",
-          "team": "SEA",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "0a13c8269e28fe4c2cb9",
-      "headline": "Giants Injury Update: Cam Skattebo Dealing With Calf Tightness After Colts Win",
-      "url": "https://www.si.com/nfl/giants/onsi/giants-injury-update-cam-skattebo-tyrone-tracy-lajohntay-wester-01m8qe5bypmr",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "Cam Skattebo exited Sunday's win with calf tightness, Tyrone Tracy Jr. could soon return from IR and the Giants are signing ex-Ravens returner LaJohntay Wester.",
-      "categories": [],
-      "published_at": "2026-12-01T00:00:56+00:00",
-      "players": [
-        {
-          "id": "00-0039384",
-          "name": "Tyrone Tracy Jr.",
-          "team": "NYG",
-          "position": "RB"
-        },
-        {
-          "id": "00-0040715",
-          "name": "Cam Skattebo",
-          "team": "NYG",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "cb0a10562c652ed56efb",
-      "headline": "4 Reasons Why the Browns Don\u2019t Need To Sign Another Quarterback After Deshaun Watson\u2019s Injury",
-      "url": "https://www.si.com/nfl/browns/onsi/4-reasons-why-the-browns-don-t-need-to-sign-another-quarterback-after-deshaun-watson-s-injury-01m8ptjrwxpk",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "Cleveland will need to play the final stretch of the season without the 31-year-old veteran due to a \"significant\" knee injury.",
-      "categories": [],
-      "published_at": "2026-12-01T00:00:00+00:00",
       "players": [
         {
           "id": "00-0033537",
