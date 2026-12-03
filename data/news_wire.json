@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:01:02.183408+00:00",
+  "updated_at": "2026-12-03T13:23:16.906839+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T12:45:00+00:00",
+      "latest_entry_at": "2026-12-03T13:20:34+00:00",
       "stale": false
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-02T21:00:53+00:00",
+      "latest_entry_at": "2026-12-03T13:00:19+00:00",
       "stale": false
     },
     {
@@ -70,7 +70,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T01:02:31+00:00",
+      "latest_entry_at": "2026-12-03T13:00:01+00:00",
       "stale": false
     },
     {
@@ -228,9 +228,9 @@
     {
       "source_id": "news_official_nyj",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-02T19:14:12+00:00",
+      "latest_entry_at": "2026-12-03T13:15:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T12:45:00+00:00",
+      "latest_entry_at": "2026-12-03T13:20:34+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-03T12:05:00+00:00",
+      "latest_entry_at": "2026-12-03T11:30:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T11:00:00+00:00",
+      "latest_entry_at": "2026-12-03T01:50:32+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T11:00:00+00:00",
+      "latest_entry_at": "2026-12-03T13:00:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T11:00:00+00:00",
+      "latest_entry_at": "2026-12-03T13:03:00+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-03T05:00:00+00:00",
+      "latest_entry_at": "2026-12-03T13:00:00+00:00",
       "stale": false
     },
     {
@@ -508,9 +508,9 @@
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-02T22:36:44+00:00",
+      "latest_entry_at": "2026-12-03T13:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,97 @@
     }
   ],
   "items": [
+    {
+      "id": "077b4879d31bfef5b89c",
+      "headline": "Kevin Stefanski Shares Thoughts on Kyle Pitts Amid Confusing Falcons Season",
+      "url": "https://www.si.com/nfl/falcons/onsi/kevin-stefanski-shares-thoughts-on-kyle-pitts-amid-confusing-falcons-season",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "The Atlanta Falcons aren't getting much of a return on tight end Kyle Pitts Sr.'s three-year contract extension.",
+      "categories": [],
+      "published_at": "2026-12-03T13:18:06+00:00",
+      "players": [
+        {
+          "id": "00-0036970",
+          "name": "Kyle Pitts",
+          "team": "ATL",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "51f309cf5e4d8c96b59a",
+      "headline": "Andrew Beck Happily Filling Multiple Roles for the Jets",
+      "url": "https://www.newyorkjets.com/news/andrew-beck-happily-filling-multiple-roles-for-the-jets-12-01-2026",
+      "source_id": "news_official_nyj",
+      "source": "New York Jets (official)",
+      "teams": [
+        "NYJ"
+      ],
+      "feed_description": "A New Kickoff Specialist and a TD From a Direct Snap vs. Miami",
+      "categories": [
+        "Latest Headlines",
+        "News",
+        "Andrew Beck"
+      ],
+      "published_at": "2026-12-03T13:05:28+00:00",
+      "players": [
+        {
+          "id": "00-0034959",
+          "name": "Andrew Beck",
+          "team": "NYJ",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "9b198b4a38214e70791d",
+      "headline": "Giants QB J.J. McCarthy Tunes Out Future Questions as Jaxson Dart Rehabs",
+      "url": "https://www.si.com/nfl/giants/onsi/giants-qb-j-j-mccarthy-tunes-out-future-questions-as-jaxson-dart-rehabs-01m8wxeve18f",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "J.J. McCarthy is 4-1 as the Giants' starter, but with Jaxson Dart rehabbing a torn ACL, he and John Harbaugh aren't looking past Sunday's game vs. the 49ers.",
+      "categories": [],
+      "published_at": "2026-12-03T13:00:03+00:00",
+      "players": [
+        {
+          "id": "00-0040691",
+          "name": "Jaxson Dart",
+          "team": "NYG",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "a888aba0e777bb559ca0",
+      "headline": "New Orleans Saints News: Severity of Tyler Shough\u2019s injury revealed",
+      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-news/118838/new-orleans-saints-news-severity-of-tyler-shoughs-injury-revealed",
+      "source_id": "news_sbn_no",
+      "source": "Canal Street Chronicles (SB Nation)",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "Welcome to today\u2019s roundup of New Orleans Saints and NFL news. Tyler Shough suffered a shoulder injury in Sunday\u2019s matchup against the Green Bay Packers, and following today\u2019s first practice of the week and media availability, we now have a clearer understanding of the severity of his injury. Saints nominate David Edwards for inaugural Paul [\u2026]",
+      "categories": [
+        "Fleur-de-Links",
+        "New Orleans Saints News"
+      ],
+      "published_at": "2026-12-03T13:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0040743",
+          "name": "Tyler Shough",
+          "team": "NO",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "b788b4ea3f863711f7e8",
       "headline": "The Chasm Between Zay Flowers And Everyone Else Is Warping The Ravens Offense Again",
@@ -4118,96 +4209,6 @@
           "name": "LaJohntay Wester",
           "team": "BAL",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "02d393991fc8672c003f",
-      "headline": "Justin Herbert Still in Concussion Protocol, Injuries Force Chargers Roster Moves",
-      "url": "https://www.si.com/nfl/chargers/onsi/justin-herbert-concussion-protocol-injuries-force-chargers-roster-moves",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "The Chargers dropped to 1-10 on the season as their nightmare of injuries continues. See the latest updates and roster moves the team has made in response.",
-      "categories": [],
-      "published_at": "2026-12-01T14:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0036355",
-          "name": "Justin Herbert",
-          "team": "LAC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "8d62638a94465b51e241",
-      "headline": "Will Colston Loveland Play in Week 13? Injury Update, Return Timeline for Bears TE",
-      "url": "https://www.si.com/nfl/bears/onsi/will-bears-colston-loveland-play-in-week-13-injury-update-return-timeline",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "Chicago Bears tight end Colston Loveland suffered a knee injury in Week 12 that thankfully isn't a season-ending issue. Here's what we know about his chances of playing in Week 13 against the Jacksonville Jaguars.",
-      "categories": [],
-      "published_at": "2026-12-01T14:25:00+00:00",
-      "players": [
-        {
-          "id": "00-0040126",
-          "name": "Colston Loveland",
-          "team": "CHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "14b2fea35a76cc39eef1",
-      "headline": "Buffalo Bills Given New Wide Receiver to Target For Struggling Josh Allen",
-      "url": "https://www.si.com/nfl/bills/onsi/free-agency-buffalo-bills-given-new-wide-receiver-to-target-for-struggling-josh-allen",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills have a new wide receiver to target on waivers on Tuesday if they're interested in giving quarterback Josh Allen another weapon in the passing game.",
-      "categories": [],
-      "published_at": "2026-12-01T14:16:22+00:00",
-      "players": [
-        {
-          "id": "00-0034857",
-          "name": "Josh Allen",
-          "team": "BUF",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "1bb64ed36ce90e2a260c",
-      "headline": "Why Seahawks Are Starting Sam Darnold Over Drew Lock vs. Cowboys",
-      "url": "https://www.si.com/nfl/seahawks/onsi/why-seahawks-are-starting-sam-darnold-over-drew-lock-vs-cowboys",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The Seattle Seahawks are no longer considering a quarterback change ahead of their matchup against the Dallas Cowboys.",
-      "categories": [],
-      "published_at": "2026-12-01T14:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0034869",
-          "name": "Sam Darnold",
-          "team": "SEA",
-          "position": "QB"
-        },
-        {
-          "id": "00-0035704",
-          "name": "Drew Lock",
-          "team": "SEA",
-          "position": "QB"
         }
       ]
     }
