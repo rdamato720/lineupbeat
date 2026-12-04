@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-03T23:01:00.395334+00:00",
+  "updated_at": "2026-12-04T01:01:16.811139+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T20:51:28+00:00",
+      "latest_entry_at": "2026-12-03T21:33:28+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T23:00:54+00:00",
+      "latest_entry_at": "2026-12-04T00:52:08+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T22:30:00+00:00",
+      "latest_entry_at": "2026-12-04T00:00:03+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T22:01:26+00:00",
+      "latest_entry_at": "2026-12-03T23:30:06+00:00",
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T19:25:33+00:00",
+      "latest_entry_at": "2026-12-03T23:01:00+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T22:39:57+00:00",
+      "latest_entry_at": "2026-12-04T00:43:50+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T17:54:08+00:00",
+      "latest_entry_at": "2026-12-04T00:14:35+00:00",
       "stale": false
     },
     {
@@ -158,7 +158,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-03T19:19:03+00:00",
+      "latest_entry_at": "2026-12-03T23:51:31+00:00",
       "stale": false
     },
     {
@@ -166,23 +166,23 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-03T22:35:00+00:00",
+      "latest_entry_at": "2026-12-04T00:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_lar",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-03T21:06:51+00:00",
+      "latest_entry_at": "2026-12-04T00:01:18+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_lv",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T02:00:00+00:00",
+      "latest_entry_at": "2026-12-04T00:15:00+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:00:13+00:00",
+      "latest_entry_at": "2026-12-03T22:35:00+00:00",
       "stale": false
     },
     {
@@ -252,9 +252,9 @@
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 7,
+      "eligible": 9,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:33:21+00:00",
+      "latest_entry_at": "2026-12-04T00:34:05+00:00",
       "stale": false
     },
     {
@@ -284,25 +284,25 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 7,
+      "eligible": 8,
       "error": "",
-      "latest_entry_at": "2026-12-03T23:00:54+00:00",
+      "latest_entry_at": "2026-12-04T00:52:08+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T22:30:00+00:00",
+      "latest_entry_at": "2026-12-04T00:00:03+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:34:54+00:00",
+      "latest_entry_at": "2026-12-03T22:31:35+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T11:00:00+00:00",
+      "latest_entry_at": "2026-12-03T23:45:16+00:00",
       "stale": false
     },
     {
@@ -348,9 +348,9 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:26:56+00:00",
+      "latest_entry_at": "2026-12-03T23:52:10+00:00",
       "stale": false
     },
     {
@@ -358,15 +358,15 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T20:45:36+00:00",
+      "latest_entry_at": "2026-12-04T00:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_hou",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:24:19+00:00",
+      "latest_entry_at": "2026-12-02T17:30:00+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T14:30:00+00:00",
+      "latest_entry_at": "2026-12-03T16:34:37+00:00",
       "stale": false
     },
     {
@@ -404,9 +404,9 @@
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:45:00+00:00",
+      "latest_entry_at": "2026-12-04T00:15:00+00:00",
       "stale": false
     },
     {
@@ -414,15 +414,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:03:00+00:00",
+      "latest_entry_at": "2026-12-03T23:48:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T17:10:47+00:00",
+      "latest_entry_at": "2026-12-03T23:03:41+00:00",
       "stale": false
     },
     {
@@ -430,15 +430,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T22:00:00+00:00",
+      "latest_entry_at": "2026-12-04T01:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-03T21:19:19+00:00",
+      "latest_entry_at": "2026-12-03T23:30:00+00:00",
       "stale": false
     },
     {
@@ -470,23 +470,23 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T18:40:09+00:00",
+      "latest_entry_at": "2026-12-03T21:06:42+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_gb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T16:51:35+00:00",
+      "latest_entry_at": "2026-12-03T22:11:57+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_min",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T19:00:00+00:00",
+      "latest_entry_at": "2026-12-03T23:37:34+00:00",
       "stale": false
     },
     {
@@ -516,17 +516,17 @@
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T21:45:38+00:00",
+      "latest_entry_at": "2026-12-03T02:55:50+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_ari",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T12:00:00+00:00",
+      "latest_entry_at": "2026-12-03T14:00:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-03T20:42:51+00:00",
+      "latest_entry_at": "2026-12-04T00:45:00+00:00",
       "stale": false
     },
     {
@@ -542,19 +542,327 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T20:01:00+00:00",
+      "latest_entry_at": "2026-12-03T23:15:21+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T20:59:52+00:00",
+      "latest_entry_at": "2026-12-04T00:04:54+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "4d7832d255a1d0b445b1",
+      "headline": "Seahawks Injury Report Is Encouraging for Quenton Nelson and More",
+      "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-encouraging-quenton-nelson-more",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The Seattle Seahawks are running a day behind this week since they\u2019re playing on Monday Night Football, so today was the first practice.",
+      "categories": [],
+      "published_at": "2026-12-04T00:44:39+00:00",
+      "players": []
+    },
+    {
+      "id": "140a0dcb47ca0b921eee",
+      "headline": "Bills RB James Cook Misses Thursday Practice Ahead of Patriots Game",
+      "url": "https://www.si.com/nfl/bills/onsi/week-13-bills-rb-james-cook-misses-thursday-practice-ahead-of-patriots-game",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "The Buffalo Bills suddenly have a concern ahead of their Week 13 showdown in New England with James Cook missing practice on Thursday.",
+      "categories": [],
+      "published_at": "2026-12-04T00:40:26+00:00",
+      "players": [
+        {
+          "id": "00-0037248",
+          "name": "James Cook",
+          "team": "BUF",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "80de19d1f75f6ef447b9",
+      "headline": "Week 13 Injury Report: Seahawks vs. Cowboys",
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Official practice reports and injury designations going into the Seahawks\u2019 Week 13 game against the Dallas Cowboys.",
+      "categories": [
+        "News: Injury Report",
+        "Dallas Cowboys at Seattle Seahawks (2026-REG-13)",
+        "Homepage Hero",
+        "Homepage Top Headlines",
+        "News: National Feature"
+      ],
+      "published_at": "2026-12-04T00:34:05+00:00",
+      "players": []
+    },
+    {
+      "id": "2afd37b4dece14e85a73",
+      "headline": "Nearly a third of Seahawks roster on Week 13 initial injury report",
+      "url": "https://www.fieldgulls.com/seattle-seahawks-news/181407/nearly-a-third-of-seattle-seahawks-roster-on-week-13-initial-injury-report",
+      "source_id": "news_sbn_sea",
+      "source": "Field Gulls (SB Nation)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "With the end of the regular season just over the horizon, the first injury report of the week ahead of the Seattle Seahawks matchup against the Dallas Cowboys was lengthy, but not as concerning as first glance might lead one to believe. Specifically, with 16 of the 53 members of the active roster listed on [\u2026]",
+      "categories": [
+        "Seattle Seahawks News",
+        "Seattle Seahawks Roster"
+      ],
+      "published_at": "2026-12-04T00:04:54+00:00",
+      "players": []
+    },
+    {
+      "id": "02a77e15042ce358e4f4",
+      "headline": "Coleman Shelton and Larrell Murchison among Rams' inactives for Thursday Night Football vs. Chiefs in Week 13",
+      "url": "https://www.therams.com/news/coleman-shelton-and-larrell-murchison-among-rams-inactives-for-thursday-night-football-vs-chiefs-in-week-13-2026",
+      "source_id": "news_official_lar",
+      "source": "Los Angeles Rams (official)",
+      "teams": [
+        "LAR"
+      ],
+      "feed_description": "Inactives for Thursday night's Week 13 regular season game between the Rams and the Chiefs at SoFi Stadium.",
+      "categories": [
+        "Football",
+        "Inactives",
+        "Kansas City Chiefs at Los Angeles Rams (2026-REG-13)",
+        "Ty Simpson",
+        "Larrell Murchison",
+        "Darryl Peterson III",
+        "Coleman Shelton",
+        "Desjuan Johnson"
+      ],
+      "published_at": "2026-12-04T00:01:18+00:00",
+      "players": []
+    },
+    {
+      "id": "84cf2253b2e3d73ab565",
+      "headline": "Chiefs-Rams Inactives: Harrison Butker officially scratched",
+      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218296/chiefs-rams-inactives-harrison-butker-officially-scratched",
+      "source_id": "news_sbn_kc",
+      "source": "Arrowhead Pride (SB Nation)",
+      "teams": [
+        "KC"
+      ],
+      "feed_description": "The Kansas City Chiefs have released their list of inactive players for Thursday\u2019s game against the Los Angeles Rams. The Chiefs will be without three key offensive linemen in Trey Smith, Jaylon Moore and Josh Ezeudu. Defensive linemen Omarr Norman-Lott and Peter Woods will also sit, as well as kicker Harrison Butker. Rookie Garrett Nussmeir [\u2026]",
+      "categories": [
+        "Kansas City Chiefs Injuries",
+        "Kansas City Chiefs News",
+        "Kansas City Chiefs Roster"
+      ],
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "players": []
+    },
+    {
+      "id": "e88c2fed3d84a27fdf68",
+      "headline": "Vikings-Panthers Second Injury Report",
+      "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/102401/vikings-panthers-second-injury-report",
+      "source_id": "news_sbn_min",
+      "source": "Daily Norseman (SB Nation)",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "The Minnesota Vikings and Carolina Panthers released their second injury reports in advance of their matchup on Sunday at U.S. Bank Stadium. Here they are: Minnesota Vikings Carolina Panthers Injury Report Terms and Glossary Injury designation definitions: Probable = the league defines a Probable injury designation as a 75% or greater chance of playing. Historically, [\u2026]",
+      "categories": [
+        "Minnesota Vikings Injuries"
+      ],
+      "published_at": "2026-12-03T23:37:34+00:00",
+      "players": []
+    },
+    {
+      "id": "0ba2a435371ced238dc0",
+      "headline": "Keaton Mitchell Injury, Chargers\u2019 Outlook so Poor They\u2019re Considering Najee Harris",
+      "url": "https://www.si.com/nfl/chargers/onsi/keaton-mitchell-injury-chargers-outlook-najee-harris",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "Things are bad for the Chargers, to say the least.",
+      "categories": [],
+      "published_at": "2026-12-03T23:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0038454",
+          "name": "Keaton Mitchell",
+          "team": "LAC",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "ba7de3b11a048b577647",
+      "headline": "Jeremiyah Love Highlights 7 Changes on Cardinals Injury Report",
+      "url": "https://www.si.com/nfl/cardinals/onsi/jeremiyah-love-highlights-7-changes-arizona-cardinals-injury-report",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "The Arizona Cardinals move into Friday with some questions on their injury report.",
+      "categories": [],
+      "published_at": "2026-12-03T23:22:43+00:00",
+      "players": [
+        {
+          "id": "00-0041027",
+          "name": "Jeremiyah Love",
+          "team": "ARI",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "07fbb82292741a15a2a7",
+      "headline": "Mike Evans and Deebo Samuel miss practice; Brock Purdy is trending in the right direction",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/166684/mike-evans-and-deebo-samuel-miss-practice-brock-purdy-is-trending-in-the-right-direction",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The San Francisco 49ers injury report is out for Thursday. The following players did not practice: WR Mike Evans (Achilles)RG Dominick Puni (knee)WR Deebo Samuel (shoulder)S Ji\u2019Ayir Brown (illness) No surprise regarding Puni. The veteran wideouts qualify as \u201cplayers who don\u2019t need to practice but can still play.\u201d Here is the limited list: DT DeForest [\u2026]",
+      "categories": [
+        "San Francisco 49ers Injuries"
+      ],
+      "published_at": "2026-12-03T23:15:21+00:00",
+      "players": [
+        {
+          "id": "00-0031408",
+          "name": "Mike Evans",
+          "team": "SF",
+          "position": "WR"
+        },
+        {
+          "id": "00-0037834",
+          "name": "Brock Purdy",
+          "team": "SF",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "d4e9566d28e14d66c64d",
+      "headline": "Vikings Thursday Injury Report: Key player regresses out of practicing, and it could have a major impact",
+      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-thursday-injury-report-key-player-regresses-out-of-practicing-myles-price-christian-darrisaw-blake-cashman-isaiah-rodgers/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "One Minnesota Vikings player takes a big step back with multiple starters still in a rough spot going into Sunday's game.",
+      "categories": [
+        "Minnesota Vikings News",
+        "NFL",
+        "Blake Cashman",
+        "Carolina Panthers",
+        "Christian Darrisaw",
+        "Isaiah Rodgers",
+        "Jordan Addison",
+        "Minnesota Vikings",
+        "Myles Price",
+        "Vikings Injury Report"
+      ],
+      "published_at": "2026-12-03T23:15:11+00:00",
+      "players": []
+    },
+    {
+      "id": "48b4d06c056cf69bd735",
+      "headline": "Why Drew Lock Went On Injured Reserve & Other Injury Updates From Mike Macdonald",
+      "url": "https://www.seahawks.com/news/why-drew-lock-went-on-injured-reserve-other-injury-updates-from-mike-macdonald",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Seahawks coach Mike Macdonald discussed the decision to place Drew Lock on injured reserve this week.",
+      "categories": [
+        "category/News:",
+        "Dallas Cowboys at Seattle Seahawks (2026-REG-13)",
+        "Homepage Hero",
+        "Homepage Top Headlines",
+        "Drew Lock",
+        "Quenton Nelson"
+      ],
+      "published_at": "2026-12-03T23:04:18+00:00",
+      "players": [
+        {
+          "id": "00-0035704",
+          "name": "Drew Lock",
+          "team": "SEA",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "0446bd660e01e6aee23e",
+      "headline": "Chargers Injury Report: Justin Herbert full participant on Thursday",
+      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67532/chargers-injury-report-justin-herbert-full-participant-on-thursday",
+      "source_id": "news_sbn_lac",
+      "source": "Bolts From The Blue (SB Nation)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "Chargers fans got something to celebrate on Thursday. Quarterback Justin Herbert, who missed last Sunday\u2019s game against the Patriots, returned to practice on Thursday as a full participant. This comes one day after he was a DNP on Wednesday. He was joined as a full participant on the report with Khalil Mack (rest day on [\u2026]",
+      "categories": [
+        "Chargers Injury Reports",
+        "Los Angeles Chargers Injuries"
+      ],
+      "published_at": "2026-12-03T23:03:41+00:00",
+      "players": [
+        {
+          "id": "00-0036355",
+          "name": "Justin Herbert",
+          "team": "LAC",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "fb143c6434e12d40b262",
+      "headline": "With More Evaluation To Come, Cardinals Open Practice Window For Jeremiyah Love",
+      "url": "https://www.azcardinals.com/news/with-more-evaluation-to-come-cardinals-open-practice-window-for-jeremiyah-love",
+      "source_id": "news_official_ari",
+      "source": "Arizona Cardinals (official)",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "Rookie running back has been on IR since Week 8 injury",
+      "categories": [
+        "Transactions",
+        "News",
+        "Featured Articles",
+        "Home Page - News Headlines",
+        "Darren Urban",
+        "Philadelphia Eagles at Arizona Cardinals (2026-REG-13)",
+        "Mega Feed",
+        "Red Sea Member HQ Content",
+        "Jeremiyah Love"
+      ],
+      "published_at": "2026-12-03T23:01:00+00:00",
+      "players": [
+        {
+          "id": "00-0041027",
+          "name": "Jeremiyah Love",
+          "team": "ARI",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "a6935f4413f39a8745bd",
       "headline": "Texans Without Marvin Harrison Jr. vs. Steelers? Injury Report Has Bad News",
@@ -568,6 +876,29 @@
       "categories": [],
       "published_at": "2026-12-03T23:00:54+00:00",
       "players": []
+    },
+    {
+      "id": "429e7abbb870540b8ad7",
+      "headline": "Art Rooney II expresses confidence in direction of Steelers",
+      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/178999/art-rooney-ii-expresses-confidence-in-direction-of-steelers",
+      "source_id": "news_sbn_pit",
+      "source": "Behind the Steel Curtain (SB Nation)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "The Pittsburgh Steelers were in the headlines across the sports world last week for all of the wrong reasons. After a very public dispute between the head coach and quarterback, the Steelers released Aaron Rodgers just days before they faced the Denver Broncos on Black Friday. While many believe the Steelers\u2019 problems and drama are [\u2026]",
+      "categories": [
+        "Pittsburgh Steelers News"
+      ],
+      "published_at": "2026-12-03T23:00:47+00:00",
+      "players": [
+        {
+          "id": "00-0023459",
+          "name": "Aaron Rodgers",
+          "team": "PIT",
+          "position": "QB"
+        }
+      ]
     },
     {
       "id": "729fb9bc78e77d3d17ed",
@@ -671,6 +1002,37 @@
       "players": []
     },
     {
+      "id": "c6a9118dabf831e76d10",
+      "headline": "Eagles at Cardinals Injury Report",
+      "url": "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-injury-report-2026-week-13",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Tank Bigsby was limited again on Thursday, but DeVonta Smith returned to practice.",
+      "categories": [
+        "All News-archived",
+        "NFL.com Feature",
+        "2026 Week 13 at Cardinals"
+      ],
+      "published_at": "2026-12-03T22:35:00+00:00",
+      "players": [
+        {
+          "id": "00-0036912",
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "position": "WR"
+        },
+        {
+          "id": "00-0038555",
+          "name": "Tank Bigsby",
+          "team": "PHI",
+          "position": "RB"
+        }
+      ]
+    },
+    {
       "id": "b61e8612614649d12a93",
       "headline": "Chargers vs. Buccaneers Injury Report: Justin Herbert & Tuli Tuipulotu Practice in Full on Thursday Ahead of Week 13",
       "url": "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026",
@@ -695,6 +1057,29 @@
           "name": "Justin Herbert",
           "team": "LAC",
           "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "a139d68f294727565c95",
+      "headline": "Buffalo Bills Week 13 injury report: James Cook misses practice",
+      "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146889/buffalo-bills-week-13-injury-report-james-cook-misses-practice",
+      "source_id": "news_sbn_buf",
+      "source": "Buffalo Rumblings (SB Nation)",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "Day two and not much has changed in Orchard Park. This is a good thing for the Buffalo Bills who are preparing for Sunday\u2019s rematch with the New England Patriots. Everyone except James Cook practiced today. Cook was absent with an illness, but that\u2019s not bothersome. He\u2019ll be back. He\u2019ll be in uniform. Cook [\u2026]",
+      "categories": [
+        "Buffalo Bills Injuries"
+      ],
+      "published_at": "2026-12-03T22:31:35+00:00",
+      "players": [
+        {
+          "id": "00-0037248",
+          "name": "James Cook",
+          "team": "BUF",
+          "position": "RB"
         }
       ]
     },
@@ -725,6 +1110,23 @@
           "position": "WR"
         }
       ]
+    },
+    {
+      "id": "e10f4dba1a48289aa73f",
+      "headline": "Patriots vs. Bills Thursday injury report: Will Campbell, Carlton Davis III return",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/146046/patriots-vs-bills-thursday-injury-report-will-campbell-carlton-davis-iii-return-limited-participants",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots continued Buffalo Bills prep with two starters back on hand. Offensive tackle Will Campbell and cornerback Carlton Davis III returned for Thursday\u2019s practice after being sidelined by respective ankle and knee injuries. The latter has not seen a defensive snap since the second week of November, while the former has stayed [\u2026]",
+      "categories": [
+        "New England Patriots Injuries",
+        "New England Patriots News"
+      ],
+      "published_at": "2026-12-03T22:07:56+00:00",
+      "players": []
     },
     {
       "id": "eab378bab797e269e301",
@@ -788,6 +1190,23 @@
         "Packers Injury Updates"
       ],
       "published_at": "2026-12-03T21:59:56+00:00",
+      "players": []
+    },
+    {
+      "id": "856a7b5f34a83b05edd9",
+      "headline": "Packers Injury Report: Javon Bullard and Keisean Nixon added on Thursday",
+      "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90457/packers-injury-report-javon-bullard-and-keisean-nixon-added-on-thursday",
+      "source_id": "news_sbn_gb",
+      "source": "Acme Packing Company (SB Nation)",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "Going into Thursday, the Green Bay Packers had every member of their 53-man roster practice last week against the Los Angeles Rams, with only guard Kevin Zeitler missing Wednesday\u2019s practice. The team seemed to be turning the corner on the injury bug that bit them early in the season. On Thursday, though, a few new [\u2026]",
+      "categories": [
+        "Green Bay Packers injuries",
+        "Green Bay Packers News"
+      ],
+      "published_at": "2026-12-03T21:53:57+00:00",
       "players": []
     },
     {
@@ -1025,6 +1444,23 @@
           "position": "RB"
         }
       ]
+    },
+    {
+      "id": "06585792a14a081cec38",
+      "headline": "Lions, Falcons Week 13 injury report: Tate Ratledge returns to practice on Thursday",
+      "url": "https://www.prideofdetroit.com/detroit-lions-news/183500/detroit-lions-injury-report-tate-ratledge-returns-practice-atlanta-falcons",
+      "source_id": "news_sbn_det",
+      "source": "Pride Of Detroit (SB Nation)",
+      "teams": [
+        "DET"
+      ],
+      "feed_description": "The Detroit Lions (8-3) and Atlanta Falcons (3-8) were back on the field Thursday, and the Lions got some good news: starting right guard Tate Ratledge returned to practice and is trending in the right direction to play on Sunday. Note: Any changes from the most recent injury report will be bolded. No practice The [\u2026]",
+      "categories": [
+        "Detroit Lions Injuries",
+        "Detroit Lions News"
+      ],
+      "published_at": "2026-12-03T21:06:42+00:00",
+      "players": []
     },
     {
       "id": "cc3052699562db6388a9",
@@ -1299,37 +1735,6 @@
       "feed_description": "We're so close to a Jeremiyah Love return.",
       "categories": [],
       "published_at": "2026-12-03T19:54:13+00:00",
-      "players": [
-        {
-          "id": "00-0041027",
-          "name": "Jeremiyah Love",
-          "team": "ARI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "fb143c6434e12d40b262",
-      "headline": "With More Evaluation To Come, Cardinals Open Practice Window For Jeremiyah Love",
-      "url": "https://www.azcardinals.com/news/with-more-evaluation-to-come-cardinals-open-practice-window-for-jeremiyah-love",
-      "source_id": "news_official_ari",
-      "source": "Arizona Cardinals (official)",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "Rookie running back has been on IR since Week 8 injury",
-      "categories": [
-        "Transactions",
-        "News",
-        "Featured Articles",
-        "Home Page - News Headlines",
-        "Darren Urban",
-        "Philadelphia Eagles at Arizona Cardinals (2026-REG-13)",
-        "Mega Feed",
-        "Red Sea Member HQ Content",
-        "Jeremiyah Love"
-      ],
-      "published_at": "2026-12-03T19:25:33+00:00",
       "players": [
         {
           "id": "00-0041027",
@@ -2600,31 +3005,6 @@
       ]
     },
     {
-      "id": "c6a9118dabf831e76d10",
-      "headline": "Eagles at Cardinals Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-injury-report-2026-week-13",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Tank Bigsby returned to practice for the first time on Wednesday since the Week 4 games against the Rams in early October. Meanwhile, the Cardinals are likely going to be without their latest starting quarterback.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "2026 Week 13 at Cardinals"
-      ],
-      "published_at": "2026-12-02T23:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0038555",
-          "name": "Tank Bigsby",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
       "id": "3076dc1a9d10cb47edc4",
       "headline": "Injury Report: RB RJ Harvey a full participant in return to Broncos practice",
       "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-rb-rj-harvey-a-full-participant-in-return-to-broncos-practice",
@@ -3684,436 +4064,6 @@
       ],
       "published_at": "2026-12-02T19:29:20+00:00",
       "players": []
-    },
-    {
-      "id": "0a8c87efeb5aaa715f6d",
-      "headline": "Cardinals' Carson Beck Injury Takes Troubling Turn",
-      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-carson-beck-injury-takes-troubling-turn",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "The Arizona Cardinals still are unsure of when they'll see Carson Beck.",
-      "categories": [],
-      "published_at": "2026-12-02T19:28:01+00:00",
-      "players": [
-        {
-          "id": "00-0041561",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "7a915799d1144eb07940",
-      "headline": "Dallas Goedert injury: Eagles tight end will miss Cardinals game while \u201cweek-to-week\u201d",
-      "url": "https://www.bleedinggreennation.com/news/192220/dallas-goedert-injury-eagles-tight-end-will-miss-cardinals-game-while-week-to-week",
-      "source_id": "news_sbn_phi",
-      "source": "Bleeding Green Nation (SB Nation)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Philadelphia Eagles tight end Dallas Goedert will miss the team\u2019s Week 13 game against the Arizona Cardinals while being described as \u201cweek-to-week\u201d after suffering a shoulder injury on Thanksgiving, according to a report from NFL insider Ian Rapoport. Goedert only managed to play nine snaps in the Eagles\u2019 win over the Dallas Cowboys before being [\u2026]",
-      "categories": [
-        "Philadelphia Eagles News"
-      ],
-      "published_at": "2026-12-02T18:59:43+00:00",
-      "players": [
-        {
-          "id": "00-0034351",
-          "name": "Dallas Goedert",
-          "team": "PHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "7cc7352fb47681e11aec",
-      "headline": "Commanders injury update: Antonio Williams back in weeks, not months",
-      "url": "https://www.hogshaven.com/washington-commanders-news/459316/commanders-injury-update-antonio-williams-meniscus-surgery",
-      "source_id": "news_sbn_was",
-      "source": "Hogs Haven (SB Nation)",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "Commanders receiver Antonio Williams had successful meniscus surgery on Tuesday and emerged with a positive prognosis that suggests he could return this season. Head coach Dan Quinn relayed that information to on-site reporters during his Wednesday press conference, saying that Williams should return in \u201cweeks and not months.\u201d That\u2019s a real plus for Washington, [\u2026]",
-      "categories": [
-        "Washington Commanders Injuries",
-        "Washington Commanders News"
-      ],
-      "published_at": "2026-12-02T18:56:00+00:00",
-      "players": [
-        {
-          "id": "00-0041040",
-          "name": "Antonio Williams",
-          "team": "WAS",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "64ee8e4390572f5523da",
-      "headline": "ESPN analyst calls for Kansas City Chiefs to make an unorthodox change to keep Emmett Johnson on the field after Kenneth Walker returns",
-      "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/espn-analyst-dan-orlovsky-chiefs-should-give-xavier-worthy-snap-to-emmett-johnson-kenneth-walker-return/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "ESPN's Dan Orlovsky has a plan to keep Emmett Johnson involved when Kenneth Walker returns to the lineup in Week 13. Hopefully Kansas City Chiefs HC Andy Reid is listening.",
-      "categories": [
-        "Kansas City Chiefs News",
-        "Dan Orlovsky",
-        "Emmett Johnson",
-        "Kansas City Chiefs",
-        "Kenneth Walker",
-        "Xavier Worthy"
-      ],
-      "published_at": "2026-12-02T18:39:29+00:00",
-      "players": [
-        {
-          "id": "00-0041013",
-          "name": "Emmett Johnson",
-          "team": "KC",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "44c51462f35d7f02cbf5",
-      "headline": "Dan Quinn delivers encouraging Antonio Williams injury update as Commanders get more good news at wide receiver",
-      "url": "https://atozsports.com/nfl/washington-commanders-news/dan-quinn-antonio-williams-injury-update-dyami-brown-commanders/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "Antonio Williams' recovery timeline offers Washington reason for optimism, while Dyami Brown's return to practice gives the depleted receiver room another potential boost.",
-      "categories": [
-        "Washington Commanders News",
-        "Commanders",
-        "Dan Quinn",
-        "Washington Commanders"
-      ],
-      "published_at": "2026-12-02T18:33:00+00:00",
-      "players": [
-        {
-          "id": "00-0036626",
-          "name": "Dyami Brown",
-          "team": "WAS",
-          "position": "WR"
-        },
-        {
-          "id": "00-0041040",
-          "name": "Antonio Williams",
-          "team": "WAS",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "63b82c43481fdae6d4ac",
-      "headline": "Browns, Bengals both have injury concerns with big-time weapons to start Week 13",
-      "url": "https://www.dawgsbynature.com/cleveland-browns-news/139646/browns-bengals-week-13-injuries-harold-fannin-tee-higgins",
-      "source_id": "news_sbn_cle",
-      "source": "Dawgs By Nature (SB Nation)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "With the Cleveland Browns playing on Sunday Night Football in Week 12, as well as the major injury to Deshaun Watson, turning the page to Week 13 seems quick and difficult. The difficult loss to the Las Vegas Raiders, along with some others this season, could linger as the AFC playoff chase continues. This week\u2019s [\u2026]",
-      "categories": [
-        "Cleveland Browns Injuries",
-        "Cleveland Browns News"
-      ],
-      "published_at": "2026-12-02T18:31:47+00:00",
-      "players": [
-        {
-          "id": "00-0033537",
-          "name": "Deshaun Watson",
-          "team": "CLE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "64c6629e68b51a32e29e",
-      "headline": "Chiefs-Rams Week 13 Final Injury Report: 4 Chiefs ruled out",
-      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218219/chiefs-rams-week-13-final-injury-report-4-chiefs-ruled-out",
-      "source_id": "news_sbn_kc",
-      "source": "Arrowhead Pride (SB Nation)",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "Each practice day this season, the Kansas City Chiefs release an official injury report ahead of the next game. In Week 13, the Chiefs play the Los Angeles Rams on \u201cThursday Night Football.\u201d Here is the Chiefs\u2019 final official injury report of the week, courtesy of the team\u2019s official website: Chiefs Rams Starting center Coleman Shelton [\u2026]",
-      "categories": [
-        "Kansas City Chiefs Injuries",
-        "Kansas City Chiefs News"
-      ],
-      "published_at": "2026-12-02T18:30:00+00:00",
-      "players": []
-    },
-    {
-      "id": "808707ce7f5a0a0929f7",
-      "headline": "Week 13 Injury Report | Titans vs Commanders",
-      "url": "https://www.tennesseetitans.com/news/week-13-injury-report-titans-vs-commanders",
-      "source_id": "news_official_ten",
-      "source": "Tennessee Titans (official)",
-      "teams": [
-        "TEN"
-      ],
-      "feed_description": "Who's in, who's out for the Titans in Week 13 vs the Washington Commanders",
-      "categories": [
-        "Team/Football News",
-        "homepage-centerpiece",
-        "Washington Commanders at Tennessee Titans (2026-REG-13)",
-        "2026-12-06-PREgame-STORIES-commanders-at-titans"
-      ],
-      "published_at": "2026-12-02T18:21:00+00:00",
-      "players": []
-    },
-    {
-      "id": "6f745329c84271bd2490",
-      "headline": "Week 13 Injury Report | Chiefs vs Rams",
-      "url": "https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026",
-      "source_id": "news_official_kc",
-      "source": "Kansas City Chiefs (official)",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "Injuries for the Chiefs Week 13 matchup against the Los Angeles Rams",
-      "categories": [
-        "Injury Report",
-        "all-content",
-        "Kansas City Chiefs at Los Angeles Rams (2026-REG-13)"
-      ],
-      "published_at": "2026-12-02T18:07:00+00:00",
-      "players": []
-    },
-    {
-      "id": "576646d042c3061ca08d",
-      "headline": "Detroit Lions return RB Isiah Pacheco to practice",
-      "url": "https://www.prideofdetroit.com/detroit-lions-news/183485/detroit-lions-return-rb-isiah-pacheco-to-practice",
-      "source_id": "news_sbn_det",
-      "source": "Pride Of Detroit (SB Nation)",
-      "teams": [
-        "DET"
-      ],
-      "feed_description": "On Wednesday, Detroit Lions coach Dan Campbell announced that veteran running back Isiah Pacheco\u2019s 21-day evaluation clock has started, meaning he will return to practice on Wednesday. Pacheco has missed the entire season after suffering an MCL injury in training camp, then suffering a serious back injury during his rehab. That required surgery and sidelined [\u2026]",
-      "categories": [
-        "Detroit Lions News"
-      ],
-      "published_at": "2026-12-02T18:03:49+00:00",
-      "players": [
-        {
-          "id": "00-0037197",
-          "name": "Isiah Pacheco",
-          "team": "DET",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "b1f867755d592ed0d15f",
-      "headline": "Zac Taylor Updates Practice Plan For Joe Burrow, Dalton Risner And Tee Higgins Ahead of Browns Matchup",
-      "url": "https://www.si.com/nfl/bengals/onsi/zac-taylor-updates-practice-plan-for-joe-burrow-dalton-risner-and-tee-higgins-ahead-of-browns-matchup-01m8vce1h05e",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "Zac Taylor Updates Practice Plan For Joe Burrow, Dalton Risner And Tee Higgins Ahead of Browns Matchup",
-      "categories": [],
-      "published_at": "2026-12-02T18:03:28+00:00",
-      "players": [
-        {
-          "id": "00-0036410",
-          "name": "Tee Higgins",
-          "team": "CIN",
-          "position": "WR"
-        },
-        {
-          "id": "00-0036442",
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "67b8495fc1fd80175c9e",
-      "headline": "Commanders open Dyami Brown\u2019s practice window to return off injured reserve",
-      "url": "https://www.hogshaven.com/washington-commanders-news/459297/commanders-dyami-brown-practice-window-injured-reserve-titans",
-      "source_id": "news_sbn_was",
-      "source": "Hogs Haven (SB Nation)",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "The Washington Commanders have opened the 21-day practice window for receiver Dyami Brown to return off injured reserve, the team announced on Wednesday afternoon. He was placed on IR back on Nov. 7 after suffering a significant calf injury. This was the first week he was eligible to return. Brown had nine catches [\u2026]",
-      "categories": [
-        "Washington Commanders Injuries",
-        "Washington Commanders News"
-      ],
-      "published_at": "2026-12-02T18:02:56+00:00",
-      "players": [
-        {
-          "id": "00-0036626",
-          "name": "Dyami Brown",
-          "team": "WAS",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "101001f98bb90feb5f90",
-      "headline": "Panthers place Xavier Legette on IR, activate Jonathon Brooks",
-      "url": "https://www.panthers.com/news/panthers-place-xavier-legette-on-ir-activate-jonathon-brooks",
-      "source_id": "news_official_car",
-      "source": "Carolina Panthers (official)",
-      "teams": [
-        "CAR"
-      ],
-      "feed_description": "The wide receiver was placed on injured reserve, clearing the roster spot for the running back to return.",
-      "categories": [
-        "Latest News",
-        "transactions",
-        "App News"
-      ],
-      "published_at": "2026-12-02T18:00:01+00:00",
-      "players": [
-        {
-          "id": "00-0039342",
-          "name": "Xavier Legette",
-          "team": "CAR",
-          "position": "WR"
-        },
-        {
-          "id": "00-0039344",
-          "name": "Jonathon Brooks",
-          "team": "CAR",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "a104279715415331d118",
-      "headline": "Justin Herbert Injury Updates: Latest on Chargers QB for Week 13 vs. Bucs",
-      "url": "https://www.si.com/nfl/chargers/onsi/justin-herbert-injury-updates-latest-chargers-week-13-bucs",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "Live updating Justin Herbert injury news before Chargers vs. Bucs in Week 13.",
-      "categories": [],
-      "published_at": "2026-12-02T18:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0036355",
-          "name": "Justin Herbert",
-          "team": "LAC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "ef7a4a8c0d8f9be628b9",
-      "headline": "NY Giants\u2019 Xavier Gipson earns NFL Special Teams Player of the Week honor",
-      "url": "https://www.bigblueview.com/new-york-giants-news/182318/xavier-gipson-earns-nfl-special-teams-player-of-the-week-honor",
-      "source_id": "news_sbn_nyg",
-      "source": "Big Blue View (SB Nation)",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "It\u2019s been quite a couple of weeks for New York Giants kick returner Xavier Gipson. Just a couple of weeks ago, he was languishing on the Philadelphia Eagles\u2019 practice squad and wondering if he would ever get another opportunity in an NFL game. Now, Gipson is the NFC Special Teams Player of the Week. Two [\u2026]",
-      "categories": [
-        "New York Giants News"
-      ],
-      "published_at": "2026-12-02T17:53:25+00:00",
-      "players": [
-        {
-          "id": "00-0038496",
-          "name": "Xavier Gipson",
-          "team": "NYG",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "d9c1474d637a15dac99c",
-      "headline": "Carnell Tate is the Titans\u2019 biggest bright spot amidst a lost 2026 season and the best part is there\u2019s plenty of room to grow",
-      "url": "https://atozsports.com/nfl/tennessee-titans-news/carnell-tate-is-the-titans-biggest-bright-spot-amidst-a-lost-2026-season-and-the-best-part-is-theres-plenty-of-room-to-grow/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "TEN"
-      ],
-      "feed_description": "Tennessee's fourth overall pick plays like a seasoned veteran, and his budding connection with Cam Ward is the clearest sign of progress the Titans have shown in a miserable 2026 season.",
-      "categories": [
-        "Tennessee Titans News",
-        "Carnell Tate",
-        "Robert Saleh"
-      ],
-      "published_at": "2026-12-02T16:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040676",
-          "name": "Cam Ward",
-          "team": "TEN",
-          "position": "QB"
-        },
-        {
-          "id": "00-0041438",
-          "name": "Carnell Tate",
-          "team": "TEN",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "7221bbebbb408a5b57a2",
-      "headline": "Vikings Lose WR Dillon Bell to Cleveland Browns",
-      "url": "https://www.dailynorseman.com/minnesota-vikings-roster/102338/minnesota-vikings-lose-wr-dillon-bell-cleveland-browns",
-      "source_id": "news_sbn_min",
-      "source": "Daily Norseman (SB Nation)",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "The Minnesota Vikings have seen a number of players get poached from their practice squad over the course of this season, and on Tuesday they lost one that had generated a bit of hype during the preseason. The Cleveland Browns signed wide receiver Dillon Bell away from the Vikings\u2019 practice squad on Tuesday afternoon. To [\u2026]",
-      "categories": [
-        "Minnesota Vikings Roster"
-      ],
-      "published_at": "2026-12-02T15:52:47+00:00",
-      "players": [
-        {
-          "id": "00-0041342",
-          "name": "Dillon Bell",
-          "team": "MIN",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "cdf721911ddf4cace3ff",
-      "headline": "Breaking Down Just How Bad Deshaun Watson\u2019s Contract Really Was For the Browns",
-      "url": "https://www.si.com/nfl/browns/onsi/breaking-down-just-how-bad-deshaun-watson-s-contract-really-was-for-the-browns-01m8t7kqancp",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "With Watson going down with yet another season-ending injury \u2014 this time a fractured left tibial plateau and torn ACL in his left knee during the fourth quarter",
-      "categories": [],
-      "published_at": "2026-12-02T15:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0033537",
-          "name": "Deshaun Watson",
-          "team": "CLE",
-          "position": "QB"
-        }
-      ]
     }
   ]
 }
