@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:23:47.826098+00:00",
+  "updated_at": "2026-12-04T11:00:50.024447+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T08:02:40+00:00",
+      "latest_entry_at": "2026-12-04T10:30:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T05:41:44+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T05:22:34+00:00",
+      "latest_entry_at": "2026-12-04T10:00:00+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T08:02:40+00:00",
+      "latest_entry_at": "2026-12-04T10:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T05:41:44+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T23:45:16+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-03T17:00:00+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T03:00:37+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T05:45:00+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T04:49:05+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-03T17:00:00+00:00",
+      "latest_entry_at": "2026-12-04T01:30:00+00:00",
       "stale": false
     },
     {
@@ -526,15 +526,15 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-03T14:00:00+00:00",
+      "latest_entry_at": "2026-12-04T11:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T05:10:00+00:00",
+      "latest_entry_at": "2026-12-04T05:38:32+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,30 @@
     }
   ],
   "items": [
+    {
+      "id": "dfb61d5d3f4b2e34be8e",
+      "headline": "Matthew Stafford will have shoulder injury examined",
+      "url": "https://www.turfshowtimes.com/los-angeles-rams-news/156648/rams-chiefs-matthew-stafford-injury-shoulder",
+      "source_id": "news_sbn_lar",
+      "source": "Turf Show Times (SB Nation)",
+      "teams": [
+        "LAR"
+      ],
+      "feed_description": "The Los Angeles Rams\u2019 playoff chances suffered a significant blow in Thursday night\u2019s loss to the Kansas City Chiefs. To make matters worse, quarterback Matthew Stafford injured his shoulder and will receive imaging to assess any potential damage. Stafford told reports he had not yet discussed the possibility of such with the team\u2019s training staff, [\u2026]",
+      "categories": [
+        "Los Angeles Rams Injuries",
+        "Los Angeles Rams News"
+      ],
+      "published_at": "2026-12-04T05:38:32+00:00",
+      "players": [
+        {
+          "id": "00-0026498",
+          "name": "Matthew Stafford",
+          "team": "LAR",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "e099d8c0ff6ad97d7b81",
       "headline": "Buccaneers vs. Chargers: Thursday injury report for Week 13",
@@ -4013,34 +4037,6 @@
           "position": "RB"
         }
       ]
-    },
-    {
-      "id": "68c9db8c21b61a6d3d8d",
-      "headline": "Injury Report, Week 13 vs. Chiefs: Coleman Shelton ruled out, Steve Avila good to go for Thursday Night Football",
-      "url": "https://www.therams.com/news/rams-injury-report-week-13-2026-vs-chiefs-coleman-shelton-ruled-out-steve-avila-good-to-go-for-thursday-night-football",
-      "source_id": "news_official_lar",
-      "source": "Los Angeles Rams (official)",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "Game statuses for Thursday night's Week 13 regular season game between the Rams and the Chiefs at SoFi Stadium.",
-      "categories": [
-        "Injury Report - Cedars Sinai",
-        "Football",
-        "Kansas City Chiefs at Los Angeles Rams (2026-REG-13)",
-        "Matthew Stafford",
-        "Colby Parkinson",
-        "Jaylen McCollough",
-        "Steve Avila",
-        "Tyler Higbee",
-        "Tyler Davis",
-        "Kyren Williams",
-        "Myles Garrett",
-        "Coleman Shelton",
-        "Kamren Curl"
-      ],
-      "published_at": "2026-12-02T19:51:41+00:00",
-      "players": []
     }
   ]
 }
