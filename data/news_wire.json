@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:00:55.392066+00:00",
+  "updated_at": "2026-12-05T00:12:14.385563+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -12,9 +12,9 @@
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T23:00:02+00:00",
+      "latest_entry_at": "2026-12-05T00:00:30+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:47:02+00:00",
+      "latest_entry_at": "2026-12-04T23:10:36+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:15:00+00:00",
+      "latest_entry_at": "2026-12-04T23:38:42+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-03T22:35:00+00:00",
+      "latest_entry_at": "2026-12-04T22:30:00+00:00",
       "stale": false
     },
     {
@@ -252,7 +252,7 @@
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 9,
+      "eligible": 7,
       "error": "",
       "latest_entry_at": "2026-12-04T21:42:35+00:00",
       "stale": false
@@ -260,7 +260,7 @@
     {
       "source_id": "news_official_sf",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-04T22:41:05+00:00",
       "stale": false
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 6,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T23:00:02+00:00",
+      "latest_entry_at": "2026-12-05T00:00:30+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:00:22+00:00",
+      "latest_entry_at": "2026-12-04T01:17:31+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T12:30:00+00:00",
+      "latest_entry_at": "2026-12-05T00:06:30+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:00:00+00:00",
+      "latest_entry_at": "2026-12-04T12:00:00+00:00",
       "stale": false
     },
     {
@@ -340,9 +340,9 @@
     {
       "source_id": "news_sbn_cin",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T16:00:00+00:00",
+      "latest_entry_at": "2026-12-04T03:08:14+00:00",
       "stale": false
     },
     {
@@ -356,9 +356,9 @@
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-04T20:28:14+00:00",
+      "latest_entry_at": "2026-12-04T16:50:28+00:00",
       "stale": false
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T14:59:00+00:00",
+      "latest_entry_at": "2026-12-04T00:31:59+00:00",
       "stale": false
     },
     {
@@ -374,7 +374,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T18:47:43+00:00",
+      "latest_entry_at": "2026-12-03T13:30:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T14:00:27+00:00",
+      "latest_entry_at": "2026-12-04T23:30:00+00:00",
       "stale": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "source_id": "news_sbn_den",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T18:30:05+00:00",
+      "latest_entry_at": "2026-12-04T04:04:18+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T19:48:00+00:00",
+      "latest_entry_at": "2026-12-04T23:43:00+00:00",
       "stale": false
     },
     {
@@ -428,9 +428,9 @@
     {
       "source_id": "news_sbn_dal",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:28:48+00:00",
+      "latest_entry_at": "2026-12-04T17:00:00+00:00",
       "stale": false
     },
     {
@@ -438,23 +438,23 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:23:00+00:00",
+      "latest_entry_at": "2026-12-05T00:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:45:26+00:00",
+      "latest_entry_at": "2026-12-04T21:07:07+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 4,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T20:02:32+00:00",
+      "latest_entry_at": "2026-12-04T15:36:39+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:00:00+00:00",
+      "latest_entry_at": "2026-12-04T23:00:00+00:00",
       "stale": false
     },
     {
@@ -500,9 +500,9 @@
     {
       "source_id": "news_sbn_car",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:00:00+00:00",
+      "latest_entry_at": "2026-12-03T15:00:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T20:36:04+00:00",
+      "latest_entry_at": "2026-12-04T13:00:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T19:03:37+00:00",
+      "latest_entry_at": "2026-12-04T23:59:00+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:30:00+00:00",
+      "latest_entry_at": "2026-12-04T18:01:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,32 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-04T20:59:24+00:00",
+      "latest_entry_at": "2026-12-04T04:12:03+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "dd4ffb7e236ac6f2b0b0",
+      "headline": "Jeremiyah Love Sends Message as Cardinals Return Nears",
+      "url": "https://www.si.com/nfl/cardinals/onsi/jeremiyah-love-sends-message-arizona-cardinals-return-nears",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "The Arizona Cardinals' top pick wants to return sooner rather than later.",
+      "categories": [],
+      "published_at": "2026-12-04T23:13:14+00:00",
+      "players": [
+        {
+          "id": "00-0041027",
+          "name": "Jeremiyah Love",
+          "team": "ARI",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "23fe64379fdd692bfb4d",
       "headline": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG",
@@ -666,6 +687,31 @@
           "name": "Shedeur Sanders",
           "team": "CLE",
           "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "c6a9118dabf831e76d10",
+      "headline": "Eagles at Cardinals Injury Report",
+      "url": "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-injury-report-2026-week-13",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Wide receiver DeVonta Smith is officially questionable for Sunday's game in Arizona. He spoke about his status with reporters after Friday's practice.",
+      "categories": [
+        "All News-archived",
+        "NFL.com Feature",
+        "2026 Week 13 at Cardinals"
+      ],
+      "published_at": "2026-12-04T22:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0036912",
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "position": "WR"
         }
       ]
     },
@@ -3183,37 +3229,6 @@
       ]
     },
     {
-      "id": "c6a9118dabf831e76d10",
-      "headline": "Eagles at Cardinals Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-injury-report-2026-week-13",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Tank Bigsby was limited again on Thursday, but DeVonta Smith returned to practice.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "2026 Week 13 at Cardinals"
-      ],
-      "published_at": "2026-12-03T22:35:00+00:00",
-      "players": [
-        {
-          "id": "00-0036912",
-          "name": "DeVonta Smith",
-          "team": "PHI",
-          "position": "WR"
-        },
-        {
-          "id": "00-0038555",
-          "name": "Tank Bigsby",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
       "id": "a139d68f294727565c95",
       "headline": "Buffalo Bills Week 13 injury report: James Cook misses practice",
       "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/146889/buffalo-bills-week-13-injury-report-james-cook-misses-practice",
@@ -3984,30 +3999,6 @@
           "id": "00-0039391",
           "name": "Kimani Vidal",
           "team": "LAC",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "a902f2af235259480382",
-      "headline": "Patriots News: Week 13 Pats-Bills keys to victory",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/146036/patriots-news-week-13-pats-bills-keys-victory",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "TEAM TALK Patriots-Bills Week 13 Injury Report. Game Preview, Patriots vs. Bills: Series breakdown, Tale of the tape, What to watch for, Players to watch, More. Patriots announced that RB Rhamondre Stevenson has been named AFC Offensive Player of the Week. Transcript: Mike Vrabel (Plus 14 min. video) Press Conferences: Christian Gonzalez, Dre\u2019Mont Jones, Kevin [\u2026]",
-      "categories": [
-        "New England Patriots daily news roundup",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-03T16:17:44+00:00",
-      "players": [
-        {
-          "id": "00-0036875",
-          "name": "Rhamondre Stevenson",
-          "team": "NE",
           "position": "RB"
         }
       ]
