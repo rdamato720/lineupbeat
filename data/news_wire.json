@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:00:44.617806+00:00",
+  "updated_at": "2026-12-05T03:00:55.025103+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:50:41+00:00",
+      "latest_entry_at": "2026-12-05T02:51:14+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:50:03+00:00",
+      "latest_entry_at": "2026-12-05T01:33:30+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:39:10+00:00",
+      "latest_entry_at": "2026-12-05T00:56:23+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:50:41+00:00",
+      "latest_entry_at": "2026-12-05T02:51:14+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:50:03+00:00",
+      "latest_entry_at": "2026-12-05T01:33:30+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:30:00+00:00",
+      "latest_entry_at": "2026-12-05T01:15:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:30:00+00:00",
+      "latest_entry_at": "2026-12-04T23:30:00+00:00",
       "stale": false
     },
     {
@@ -422,7 +422,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-04T21:04:20+00:00",
+      "latest_entry_at": "2026-12-03T23:03:41+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:23:00+00:00",
+      "latest_entry_at": "2026-12-05T00:00:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T23:00:00+00:00",
+      "latest_entry_at": "2026-12-05T01:00:00+00:00",
       "stale": false
     },
     {
@@ -492,17 +492,17 @@
     {
       "source_id": "news_sbn_atl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T13:00:00+00:00",
+      "latest_entry_at": "2026-12-05T01:21:19+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_car",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T15:00:00+00:00",
+      "latest_entry_at": "2026-12-04T22:00:00+00:00",
       "stale": false
     },
     {
@@ -516,9 +516,9 @@
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-04T12:00:00+00:00",
+      "latest_entry_at": "2026-12-05T02:32:05+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T19:03:37+00:00",
+      "latest_entry_at": "2026-12-04T23:59:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,94 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-04T20:59:24+00:00",
+      "latest_entry_at": "2026-12-05T00:35:14+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "57ff365852fdab5f7a29",
+      "headline": "Buccaneers vs. Chargers: Final injury report for Week 13",
+      "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70143/buccaneers-chargers-final-injury-report-for-week-13",
+      "source_id": "news_sbn_tb",
+      "source": "Bucs Nation (SB Nation)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "The Tampa Bay Buccaneers and Los Angeles Chargers released their final injury reports Friday ahead of their Week 13 matchup at Raymond James Stadium. For Tampa Bay, safety Antoine Winfield Jr. (ankle) and cornerback Josh Hayes (knee) have officially been ruled out. Winfield did not participate in practice all week, while Hayes, despite being a [\u2026]",
+      "categories": [
+        "Tampa Bay Buccaneers Injuries"
+      ],
+      "published_at": "2026-12-05T02:32:05+00:00",
+      "players": []
+    },
+    {
+      "id": "ba4e1a3e4d7f0ae43bac",
+      "headline": "Seahawks Injury Report Brings Bad News on Jadarian Price and More",
+      "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-brings-bad-news-on-jadarian-price-and-more",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The Seattle Seahawks don't have long left until their big Monday Night Football game versus the Dallas Cowboys, but they have new injury concerns on both sides of the field.",
+      "categories": [],
+      "published_at": "2026-12-05T02:19:12+00:00",
+      "players": [
+        {
+          "id": "00-0041512",
+          "name": "Jadarian Price",
+          "team": "SEA",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "4de86cf8379cb20e73c8",
+      "headline": "Falcons vs. Lions injury report: Michael Penix Jr. questionable to play",
+      "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/99061/falcons-vs-lions-injury-report-michael-penix-jr-questionable-to-play",
+      "source_id": "news_sbn_atl",
+      "source": "The Falcoholic (SB Nation)",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "Greetings, Falcoholics! Friday is here as the Atlanta Falcons and Detroit Lions both wrapped up their final practices of the week. We have been monitoring the health for both teams all week, but learned some major news on Friday that will impact the Falcons quarterback position, potentially going forward beyond this week. Let\u2019s take a [\u2026]",
+      "categories": [
+        "Atlanta Falcons injuries"
+      ],
+      "published_at": "2026-12-05T01:21:19+00:00",
+      "players": [
+        {
+          "id": "00-0039917",
+          "name": "Michael Penix Jr.",
+          "team": "ATL",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "46f6f096dd61ec9aa232",
+      "headline": "Seahawks-Cowboys Friday injury report: Quenton Nelson upgraded, Jadarian Price downgraded",
+      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181496/seahawks-cowboys-friday-injury-report-quenton-nelson-upgraded-jadarian-price-downgraded",
+      "source_id": "news_sbn_sea",
+      "source": "Field Gulls (SB Nation)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The Seattle Seahawks look to be getting their prized midseason acquisition back in the offensive line, but there are issues elsewhere for the reigning Super Bowl champions. All-Pro left guard Quenton Nelson was a full participant in Friday\u2019s practice, a strong indicator that he will be back in action after missing the last three games [\u2026]",
+      "categories": [
+        "Seattle Seahawks Injuries"
+      ],
+      "published_at": "2026-12-05T00:35:14+00:00",
+      "players": [
+        {
+          "id": "00-0041512",
+          "name": "Jadarian Price",
+          "team": "SEA",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "80de19d1f75f6ef447b9",
       "headline": "Week 13 Injury Report: Seahawks vs. Cowboys",
@@ -3901,91 +3984,6 @@
           "name": "J.K. Dobbins",
           "team": "DEN",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "b35aa950801c86b4d6bb",
-      "headline": "Cardinals RB Jeremiyah Love Officially Closer to Return",
-      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-rb-jeremiyah-love-officially-closer-to-return",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "We're so close to a Jeremiyah Love return.",
-      "categories": [],
-      "published_at": "2026-12-03T19:54:13+00:00",
-      "players": [
-        {
-          "id": "00-0041027",
-          "name": "Jeremiyah Love",
-          "team": "ARI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "f3ff7b523e284a157913",
-      "headline": "Week 13 Thursday Injury Report: Monroe Freeling still sidelined",
-      "url": "https://www.panthers.com/news/week-13-thursday-injury-report-monroe-freeling-still-sidelined",
-      "source_id": "news_official_car",
-      "source": "Carolina Panthers (official)",
-      "teams": [
-        "CAR"
-      ],
-      "feed_description": "The Panthers rookie right tackle didn't participate for the second straight day on Thursday. Plus a look at the rest of the injury report.",
-      "categories": [
-        "Injury Reports",
-        "Latest News",
-        "App News",
-        "Carolina Panthers at Minnesota Vikings (2026-REG-13)"
-      ],
-      "published_at": "2026-12-03T19:11:08+00:00",
-      "players": []
-    },
-    {
-      "id": "d5a6bef0a987abd13df6",
-      "headline": "UPDATED: Chicago Bears 16-Man Practice Squad",
-      "url": "https://www.windycitygridiron.com/chicago-bears-roster/121608/chicago-bears-2026-practice-squad-cut-waive-release",
-      "source_id": "news_sbn_chi",
-      "source": "Windy City Gridiron (SB Nation)",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "The Chicago Bears have a 16-man practice squad, but the list will be fluid, and we\u2019ll update it throughout the year. 12/3 UPDATES: Bears have signed veteran corner Isaac Yiadom to the practice squad, while placing UDFA guard Caden Barnett on practice squad/injured reserve. 12/2 UPDATES: The Bears have signed running back Salvon Ahmed from [\u2026]",
-      "categories": [
-        "Chicago Bears News",
-        "Chicago Bears Roster"
-      ],
-      "published_at": "2026-12-03T18:29:48+00:00",
-      "players": [
-        {
-          "id": "00-0036020",
-          "name": "Salvon Ahmed",
-          "team": "CHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "c92f94ab455ba2bd8cbd",
-      "headline": "49ers HC Kyle Shanahan Shares Latest Injury Update on De'Zhaun Stribling",
-      "url": "https://www.si.com/nfl/49ers/onsi/49ers-kyle-shanahan-shares-latest-injury-update-dezhaun-stribling",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "San Francisco 49ers head coach Kyle Shanahan has issued an injury update on rookie De'Zhaun Stribling.",
-      "categories": [],
-      "published_at": "2026-12-03T18:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0041035",
-          "name": "De'Zhaun Stribling",
-          "team": "SF",
-          "position": "WR"
         }
       ]
     }
