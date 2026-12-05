@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:44:33.372704+00:00",
+  "updated_at": "2026-12-05T11:00:49.307143+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T06:42:54+00:00",
+      "latest_entry_at": "2026-12-05T10:00:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T02:54:49+00:00",
+      "latest_entry_at": "2026-12-05T10:00:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-05T06:42:54+00:00",
+      "latest_entry_at": "2026-12-05T10:00:00+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T19:00:00+00:00",
+      "latest_entry_at": "2026-12-05T11:00:00+00:00",
       "stale": false
     },
     {
@@ -452,9 +452,9 @@
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-04T23:00:00+00:00",
+      "latest_entry_at": "2026-12-05T11:00:00+00:00",
       "stale": false
     },
     {
@@ -540,9 +540,9 @@
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:18:27+00:00",
+      "latest_entry_at": "2026-12-05T10:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,30 @@
     }
   ],
   "items": [
+    {
+      "id": "a67449eb724dd0d151f8",
+      "headline": "49ers News: The world is getting Purdy-ier",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-news/166755/49ers-news-brock-purdy-birth-new-york-giants-predictions-mac-jones-buckner-kocurek",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "Brock Purdy won\u2019t travel with the 49ers to New York\u201cThen, NFL Network\u2019s Mike Garafolo reported that Purdy\u2019s wife, Jenna, is expected to give birth to their second child. In Late July, the couple announced on social media that they were expecting. That would explain Purdy\u2019s questionable designation after being a full participant in practice after [\u2026]",
+      "categories": [
+        "Golden Nuggets: San Francisco 49ers daily news roundup",
+        "San Francisco 49ers News"
+      ],
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0037834",
+          "name": "Brock Purdy",
+          "team": "SF",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "57ff365852fdab5f7a29",
       "headline": "Buccaneers vs. Chargers: Final injury report for Week 13",
@@ -3963,27 +3987,6 @@
           "name": "Shedeur Sanders",
           "team": "CLE",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "a63cd101745223212139",
-      "headline": "Sean Payton Addresses Broncos' Decision to Part Ways With J.K. Dobbins",
-      "url": "https://www.si.com/nfl/broncos/onsi/sean-payton-addresses-broncos-decision-to-part-ways-with-j-k-dobbins",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "DEN"
-      ],
-      "feed_description": "Sean Payton may have been torn over his decision to release J.K. Dobbins, but it happened nonetheless.",
-      "categories": [],
-      "published_at": "2026-12-03T20:04:50+00:00",
-      "players": [
-        {
-          "id": "00-0036158",
-          "name": "J.K. Dobbins",
-          "team": "DEN",
-          "position": "RB"
         }
       ]
     }
