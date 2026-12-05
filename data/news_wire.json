@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:00:49.307143+00:00",
+  "updated_at": "2026-12-05T13:00:52.533367+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T10:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:53:16+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T01:33:30+00:00",
+      "latest_entry_at": "2026-12-05T12:59:38+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T10:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:18:17+00:00",
       "stale": false
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-04T20:30:02+00:00",
+      "latest_entry_at": "2026-12-05T12:00:14+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:30:00+00:00",
+      "latest_entry_at": "2026-12-05T13:00:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-05T10:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:53:16+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-05T01:33:30+00:00",
+      "latest_entry_at": "2026-12-05T12:59:38+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T16:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:00:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:17:19+00:00",
+      "latest_entry_at": "2026-12-05T11:30:00+00:00",
       "stale": false
     },
     {
@@ -374,7 +374,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T18:47:43+00:00",
+      "latest_entry_at": "2026-12-05T13:00:00+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:00:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T23:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:00:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-05T00:00:00+00:00",
+      "latest_entry_at": "2026-12-05T13:00:00+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-05T11:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:30:00+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-04T22:00:00+00:00",
+      "latest_entry_at": "2026-12-05T12:16:25+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,56 @@
     }
   ],
   "items": [
+    {
+      "id": "6329e408f026bedf8db3",
+      "headline": "Josh Oliver\u2019s Potential Vikings Return Could Have Bigger Impact Than Fans Realize",
+      "url": "https://www.si.com/nfl/vikings/onsi/josh-oliver-potential-vikings-return-could-have-bigger-impact-than-fans-realize-01m91j3d3q75",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "Getting tight end Josh Oliver back in the Vikings' lineup could be exactly what the Purple and Gold need to get their offense back on track.",
+      "categories": [],
+      "published_at": "2026-12-05T12:00:03+00:00",
+      "players": [
+        {
+          "id": "00-0035249",
+          "name": "Josh Oliver",
+          "team": "MIN",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "3063b14fc5baae6ec194",
+      "headline": "NY Giants news: Cam Skattebo out Sunday, Malik Nabers and Abdul Carter questionable, more",
+      "url": "https://www.bigblueview.com/new-york-giants-news/182562/ny-giants-news-cam-skattebo-out-sunday-malik-nabers-and-abdul-carter-questionable-more",
+      "source_id": "news_sbn_nyg",
+      "source": "Big Blue View (SB Nation)",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "Good morning, New York Giants fans! Here are the stories you need to know as the Giants get set to square off with the San Francsico 49ers tomorrow. Harbs Weekly: December football & lessons from 200 wins | Giants.com Q: This was the norm for your former Ravens. They\u2019re used to playing in these big [\u2026]",
+      "categories": [
+        "New York Giants News"
+      ],
+      "published_at": "2026-12-05T11:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0039337",
+          "name": "Malik Nabers",
+          "team": "NYG",
+          "position": "WR"
+        },
+        {
+          "id": "00-0040715",
+          "name": "Cam Skattebo",
+          "team": "NYG",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "a67449eb724dd0d151f8",
       "headline": "49ers News: The world is getting Purdy-ier",
@@ -3928,67 +3978,6 @@
       "categories": [],
       "published_at": "2026-12-03T20:36:36+00:00",
       "players": []
-    },
-    {
-      "id": "07dc48ab3376d5580e88",
-      "headline": "Falcons injury report: WR Jahan Dotson misses second consecutive Week 13 practice",
-      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-wr-jahan-dotson-misses-second-consecutive-week-13-practice",
-      "source_id": "news_official_atl",
-      "source": "Atlanta Falcons (official)",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "Matthew Bergeron, Zachariah Branch and DeMarcco Hellams continue through practice in limited fashion.",
-      "categories": [
-        "News",
-        "Emory Injury Report",
-        "Jahan Dotson",
-        "Matthew Bergeron",
-        "Zachariah Branch",
-        "DeMarcco Hellams"
-      ],
-      "published_at": "2026-12-03T20:16:20+00:00",
-      "players": [
-        {
-          "id": "00-0037741",
-          "name": "Jahan Dotson",
-          "team": "ATL",
-          "position": "WR"
-        },
-        {
-          "id": "00-0041044",
-          "name": "Zachariah Branch",
-          "team": "ATL",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "6926138e004f7263ed12",
-      "headline": "'The Season Is Over': Longtime Cleveland Sports Personality Has Little Faith in Browns",
-      "url": "https://www.si.com/nfl/browns/onsi/the-season-is-over-longtime-cleveland-sports-personality-has-little-faith-in-browns-01m8wrwvcccc",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "The Cleveland Browns are going to have to try and find success as the 2026 season comes to a close with second-year signal caller Shedeur Sanders under center. He will step in for injured quarterback Deshaun Watson.",
-      "categories": [],
-      "published_at": "2026-12-03T20:15:00+00:00",
-      "players": [
-        {
-          "id": "00-0033537",
-          "name": "Deshaun Watson",
-          "team": "CLE",
-          "position": "QB"
-        },
-        {
-          "id": "00-0040668",
-          "name": "Shedeur Sanders",
-          "team": "CLE",
-          "position": "QB"
-        }
-      ]
     }
   ]
 }
