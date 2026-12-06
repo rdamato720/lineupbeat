@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:00:53.173195+00:00",
+  "updated_at": "2026-12-06T03:56:14.103564+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-06T02:40:32+00:00",
+      "latest_entry_at": "2026-12-06T03:44:04+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-06T02:14:00+00:00",
+      "latest_entry_at": "2026-12-06T03:11:51+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-06T02:40:32+00:00",
+      "latest_entry_at": "2026-12-06T03:44:04+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-05T18:38:07+00:00",
+      "latest_entry_at": "2026-12-06T02:06:34+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T20:00:00+00:00",
+      "latest_entry_at": "2026-12-05T21:01:00+00:00",
       "stale": false
     },
     {
@@ -446,31 +446,31 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-05T21:33:52+00:00",
+      "latest_entry_at": "2026-12-05T18:28:47+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-05T12:30:00+00:00",
+      "latest_entry_at": "2026-12-05T21:07:08+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T17:00:00+00:00",
+      "latest_entry_at": "2026-12-06T00:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-04T20:35:10+00:00",
+      "latest_entry_at": "2026-12-05T21:36:02+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-06T02:34:30+00:00",
+      "latest_entry_at": "2026-12-06T03:36:58+00:00",
       "stale": false
     },
     {
@@ -1022,6 +1022,30 @@
       ]
     },
     {
+      "id": "7b2924cb27d90baf9a24",
+      "headline": "Patriots activate Romeo Doubs on eve of Bills game",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/146176/patriots-romeo-doubs-injured-reserve-bills-nfl-week-13",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots are getting a boost before their Week 13 game against the Buffalo Bills. Wide receiver Romeo Doubs was activated from injured reserve on Saturday. Tom Pelissero of The Ringer was first to report the news, which has since been made official by the Patriots. In a follow-up transaction, interior offensive lineman [\u2026]",
+      "categories": [
+        "New England Patriots News",
+        "New England Patriots Roster"
+      ],
+      "published_at": "2026-12-05T21:04:15+00:00",
+      "players": [
+        {
+          "id": "00-0037816",
+          "name": "Romeo Doubs",
+          "team": "NE",
+          "position": "WR"
+        }
+      ]
+    },
+    {
       "id": "23b3d8702fdbdebb19e8",
       "headline": "Devin Hester has a message for Bears rookie Zavion Thomas as the explosive returner inches closer to a breakthrough moment",
       "url": "https://atozsports.com/nfl/chicago-bears-news/bears-zavion-thomas-kickoff-return-touchdown-devin-hester/",
@@ -1425,30 +1449,6 @@
           "name": "Shedeur Sanders",
           "team": "CLE",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "7b2924cb27d90baf9a24",
-      "headline": "Patriots to activate Romeo Doubs on eve of Bills game",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/146176/patriots-romeo-doubs-injured-reserve-bills-nfl-week-13",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots are getting a boost before their Week 13 game against the Buffalo Bills. Wide receiver Romeo Doubs will be activated from injured reserve on Saturday. Tom Pelissero of The Ringer was first to report the news, which has yet to be made official by the Patriots. Once that happens, a follow-up [\u2026]",
-      "categories": [
-        "New England Patriots News",
-        "New England Patriots Roster"
-      ],
-      "published_at": "2026-12-05T18:38:07+00:00",
-      "players": [
-        {
-          "id": "00-0037816",
-          "name": "Romeo Doubs",
-          "team": "NE",
-          "position": "WR"
         }
       ]
     },
