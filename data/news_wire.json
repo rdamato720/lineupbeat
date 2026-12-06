@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:00:51.879715+00:00",
+  "updated_at": "2026-12-06T11:00:55.471236+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-06T04:59:25+00:00",
+      "latest_entry_at": "2026-12-06T10:31:06+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-06T03:11:51+00:00",
+      "latest_entry_at": "2026-12-06T10:00:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-06T04:59:25+00:00",
+      "latest_entry_at": "2026-12-06T10:31:06+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-05T21:01:00+00:00",
+      "latest_entry_at": "2026-12-05T20:00:00+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-05T21:30:00+00:00",
+      "latest_entry_at": "2026-12-06T10:00:00+00:00",
       "stale": false
     },
     {
@@ -540,9 +540,9 @@
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-06T00:11:25+00:00",
+      "latest_entry_at": "2026-12-06T10:30:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,35 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-06T00:54:11+00:00",
+      "latest_entry_at": "2026-12-05T22:18:08+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "1d189bf7b0a41ba04a0b",
+      "headline": "49ers News: GAME DAY",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-news/166783/49ers-news-brock-purdy-father-new-york-giants-landed-baby",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "49ers\u2019 Brock Purdy arrives in New Jersey, to play Sunday vs. Giants\u201cWhile the Niners confirmed that Purdy is in New Jersey and no longer questionable, they did not disclose any information about the birth of a child. Purdy boarded a private plane in San Jose and landed in New Jersey just after 6 p.m. ET [\u2026]",
+      "categories": [
+        "Golden Nuggets: San Francisco 49ers daily news roundup",
+        "San Francisco 49ers News"
+      ],
+      "published_at": "2026-12-06T10:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0037834",
+          "name": "Brock Purdy",
+          "team": "SF",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "ca168bbdb2962af87758",
       "headline": "Justin Herbert is Cleared, Additional Roster Shakeup Ahead of Chargers vs. Bucs",
@@ -4088,30 +4112,6 @@
           "id": "00-0035704",
           "name": "Drew Lock",
           "team": "SEA",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "0fa210af66563a2af472",
-      "headline": "Miami Dolphins news: Roster moves, Kyle McCord growing, and Jon-Eric Sullivan talks draft",
-      "url": "https://www.thephinsider.com/miami-dolphins-news/125609/miami-dolphins-news-roster-moves-kyle-mccord-growing-and-jon-eric-sullivan-talks-draft",
-      "source_id": "news_sbn_mia",
-      "source": "The Phinsider (SB Nation)",
-      "teams": [
-        "MIA"
-      ],
-      "feed_description": "The Miami Dolphins face the Denver Broncos on Sunday in the fourth start for quarterback Kyle McCord. The 2025 undrafted free agent made his NFL debut when he was thrust into the starting lineup as a replacement for the injured Malik Willis, and he is still getting used to the speed of the game. He [\u2026]",
-      "categories": [
-        "Miami Dolphins News",
-        "The Splash Zone"
-      ],
-      "published_at": "2026-12-04T12:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0038128",
-          "name": "Malik Willis",
-          "team": "MIA",
           "position": "QB"
         }
       ]
