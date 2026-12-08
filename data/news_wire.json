@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08T05:00:53.488106+00:00",
+  "updated_at": "2026-12-08T11:01:02.649795+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-08T02:14:22+00:00",
+      "latest_entry_at": "2026-12-08T03:14:00+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T05:00:00+00:00",
+      "latest_entry_at": "2026-12-08T11:00:04+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T04:06:45+00:00",
+      "latest_entry_at": "2026-12-08T10:52:23+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:57:20+00:00",
+      "latest_entry_at": "2026-12-08T10:00:00+00:00",
       "stale": false
     },
     {
@@ -76,7 +76,7 @@
     {
       "source_id": "news_official_car",
       "ok": true,
-      "eligible": 8,
+      "eligible": 7,
       "error": "",
       "latest_entry_at": "2026-12-07T21:05:09+00:00",
       "stale": false
@@ -252,9 +252,9 @@
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 6,
+      "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-08T04:15:17+00:00",
+      "latest_entry_at": "2026-12-08T07:41:22+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-08T05:00:00+00:00",
+      "latest_entry_at": "2026-12-08T11:00:04+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T04:06:45+00:00",
+      "latest_entry_at": "2026-12-08T10:52:23+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T01:03:56+00:00",
+      "latest_entry_at": "2026-12-08T10:00:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,95 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-08T04:05:28+00:00",
+      "latest_entry_at": "2026-12-08T07:41:04+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "f448ec4dd218e11c3177",
+      "headline": "Patriots Week 14 Injury Report: Getting Healthier Ahead of Vikings Matchup",
+      "url": "https://www.si.com/nfl/patriots/onsi/patriots-week-14-injury-report-getting-healthier-ahead-of-vikings-matchup",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots and Minnesota Vikings released their initial injury reports for this week's primetime matchup.",
+      "categories": [],
+      "published_at": "2026-12-08T11:00:04+00:00",
+      "players": []
+    },
+    {
+      "id": "c02f5c6d95372d52f13f",
+      "headline": "Steelers Finally Past Aaron Rodgers Drama",
+      "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-finally-past-aaron-rodgers-drama",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "The Pittsburgh Steelers are quickly putting the Aaron Rodgers debacle behind them as they return to their winning ways.",
+      "categories": [],
+      "published_at": "2026-12-08T11:00:03+00:00",
+      "players": [
+        {
+          "id": "00-0023459",
+          "name": "Aaron Rodgers",
+          "team": "PIT",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "1fda5dd36c7edbdfe5d2",
+      "headline": "Isaiah Likely Sets Career Highs, Earns Big Payday in Giants' Loss",
+      "url": "https://www.si.com/nfl/giants/onsi/giants-isaiah-likely-contract-incentives-49ers-01m974y3z44z",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "Isaiah Likely set career highs and cashed in $750,000 in incentives against the 49ers, but staying a top target in the Giants' crowded offense won't be easy.",
+      "categories": [],
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0037838",
+          "name": "Isaiah Likely",
+          "team": "NYG",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "2561eaeeb62e6603683c",
+      "headline": "Rashid Shaheed's Kick Return 'Really Shifted The Game' In Seahawks' Triumph Over Cowboys",
+      "url": "https://www.seahawks.com/news/rashid-shaheed-s-kick-return-really-shifted-the-game-in-seahawks-triumph-over-cowboys",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Rashid Shaheed gave the Seahawks an early spark with a big kick return to help swing momentum in Monday night\u2019s win over the Cowboys.",
+      "categories": [
+        "category/News:",
+        "News: National Feature",
+        "Dallas Cowboys at Seattle Seahawks (2026-REG-13)",
+        "Homepage Hero",
+        "Homepage Top Headlines",
+        "Dante Fowler Jr."
+      ],
+      "published_at": "2026-12-08T07:31:27+00:00",
+      "players": [
+        {
+          "id": "00-0037545",
+          "name": "Rashid Shaheed",
+          "team": "SEA",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "3be38e51880b1c068bec",
       "headline": "NFC East playoff picture: Commanders stay in second after Cowboys loss",
@@ -4025,105 +4109,6 @@
           "position": "QB"
         }
       ]
-    },
-    {
-      "id": "0faf63518b72671a7c19",
-      "headline": "Patriots Activate WR Romeo Doubs to the 53-Man Roster; Announce Additional Roster Moves",
-      "url": "https://www.patriots.com/news/patriots-activate-wr-romeo-doubs-to-the-53-man-roster-announce-additional-roster-moves",
-      "source_id": "news_official_ne",
-      "source": "New England Patriots (official)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The Patriots announced today that WR Romeo Doubs has been activated to the 53-man roster from injured reserve. \u200bAdditionally, the Patriots released OL Greg Van Roten and have elevated LB Benton Whitley to the active roster from the practice squad.",
-      "categories": [
-        "Transactions",
-        "hp-article",
-        "hp-featured"
-      ],
-      "published_at": "2026-12-05T21:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0037816",
-          "name": "Romeo Doubs",
-          "team": "NE",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "772d283229e8812afe7a",
-      "headline": "Sean Clifford Elevated Ahead of Week 13 | BENGALS ROSTER UPDATE",
-      "url": "https://www.bengals.com/news/sean-clifford-elevated-week-13-2026-bengals-roster-update",
-      "source_id": "news_official_cin",
-      "source": "Cincinnati Bengals (official)",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "The Bengals today elevated QB Sean Clifford from the practice squad to the active roster for tomorrow\u2019s game at Cleveland.",
-      "categories": [
-        "latest news",
-        "Press Release",
-        "Transactions",
-        "roster moves",
-        "2026",
-        "Sean Clifford",
-        "Cincinnati Bengals at Cleveland Browns (2026-REG-13)"
-      ],
-      "published_at": "2026-12-05T20:59:41+00:00",
-      "players": [
-        {
-          "id": "00-0038391",
-          "name": "Sean Clifford",
-          "team": "CIN",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "191fd0dcf0f4b3a94c93",
-      "headline": "Titans Activate G Fernando Carmona From Injured Reserve, Place WR/Returner Chimere Dike on IR",
-      "url": "https://www.tennesseetitans.com/news/titans-activate-g-fernando-carmona-from-injured-reserve-place-wr-returner-chimere-dike-on-ir",
-      "source_id": "news_official_ten",
-      "source": "Tennessee Titans (official)",
-      "teams": [
-        "TEN"
-      ],
-      "feed_description": "Additionally, defensive back Erick Hallett has been promoted to the team\u2019s 53-man roster, and defensive lineman Timmy Horne has been waived from the active roster.",
-      "categories": [
-        "Articles: Roster Moves",
-        "Team/Football News",
-        "homepage-centerpiece"
-      ],
-      "published_at": "2026-12-05T20:55:53+00:00",
-      "players": [
-        {
-          "id": "00-0040705",
-          "name": "Chimere Dike",
-          "team": "TEN",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "e391181992f6fe03c17e",
-      "headline": "Week 13 Injury Report | Bengals at Browns",
-      "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals",
-      "source_id": "news_official_cin",
-      "source": "Cincinnati Bengals (official)",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "Take a look at the injury reports of the Cincinnati Bengals and the Cleveland Browns leading into Week 13 of the 2026 season.",
-      "categories": [
-        "latest news",
-        "centerpiece",
-        "Injury Report",
-        "latest stories",
-        "Cincinnati Bengals at Cleveland Browns (2026-REG-13)"
-      ],
-      "published_at": "2026-12-05T20:55:00+00:00",
-      "players": []
     }
   ]
 }
