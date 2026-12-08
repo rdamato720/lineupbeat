@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T23:00:47.729368+00:00",
+  "updated_at": "2026-12-08T01:00:46.290395+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:21:17+00:00",
+      "latest_entry_at": "2026-12-07T23:49:10+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:58:38+00:00",
+      "latest_entry_at": "2026-12-08T00:55:46+00:00",
       "stale": false
     },
     {
@@ -28,17 +28,17 @@
     {
       "source_id": "atoz_sports_easton_freeze",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:23:56+00:00",
+      "latest_entry_at": "2026-12-08T00:37:43+00:00",
       "stale": false
     },
     {
       "source_id": "phillyvoice_jimmy_kempski",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:21:00+00:00",
+      "latest_entry_at": "2026-12-07T22:57:20+00:00",
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:59:32+00:00",
+      "latest_entry_at": "2026-12-07T23:11:00+00:00",
       "stale": false
     },
     {
@@ -60,9 +60,9 @@
     {
       "source_id": "news_official_bal",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:00:02+00:00",
+      "latest_entry_at": "2026-12-08T00:01:57+00:00",
       "stale": false
     },
     {
@@ -76,7 +76,7 @@
     {
       "source_id": "news_official_car",
       "ok": true,
-      "eligible": 9,
+      "eligible": 8,
       "error": "",
       "latest_entry_at": "2026-12-07T21:05:09+00:00",
       "stale": false
@@ -86,7 +86,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T01:04:49+00:00",
+      "latest_entry_at": "2026-12-07T23:18:24+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:51:02+00:00",
+      "latest_entry_at": "2026-12-07T23:30:38+00:00",
       "stale": false
     },
     {
@@ -164,9 +164,9 @@
     {
       "source_id": "news_official_lac",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-07T16:00:36+00:00",
+      "latest_entry_at": "2026-12-08T00:30:00+00:00",
       "stale": false
     },
     {
@@ -196,17 +196,17 @@
     {
       "source_id": "news_official_min",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T12:00:00+00:00",
+      "latest_entry_at": "2026-12-08T00:08:04+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_ne",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:00:58+00:00",
+      "latest_entry_at": "2026-12-07T23:29:40+00:00",
       "stale": false
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:27:58+00:00",
+      "latest_entry_at": "2026-12-07T22:37:58+00:00",
       "stale": false
     },
     {
@@ -246,7 +246,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:45:00+00:00",
+      "latest_entry_at": "2026-12-07T23:00:00+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:14:39+00:00",
+      "latest_entry_at": "2026-12-08T00:05:58+00:00",
       "stale": false
     },
     {
@@ -262,13 +262,13 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-07T19:43:13+00:00",
+      "latest_entry_at": "2026-12-08T00:23:12+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_tb",
       "ok": true,
-      "eligible": 9,
+      "eligible": 8,
       "error": "",
       "latest_entry_at": "2026-12-07T20:47:27+00:00",
       "stale": false
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:58:38+00:00",
+      "latest_entry_at": "2026-12-08T00:55:46+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:23:56+00:00",
+      "latest_entry_at": "2026-12-08T00:37:43+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T19:14:03+00:00",
+      "latest_entry_at": "2026-12-08T00:12:45+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 0,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:34:43+00:00",
+      "latest_entry_at": "2026-12-08T00:19:13+00:00",
       "stale": false
     },
     {
@@ -342,23 +342,23 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T17:00:00+00:00",
+      "latest_entry_at": "2026-12-07T23:36:55+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T17:53:04+00:00",
+      "latest_entry_at": "2026-12-07T23:34:59+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-05T22:30:00+00:00",
+      "latest_entry_at": "2026-12-07T22:30:00+00:00",
       "stale": false
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T17:14:21+00:00",
+      "latest_entry_at": "2026-12-08T00:32:59+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T14:33:53+00:00",
+      "latest_entry_at": "2026-12-07T23:16:46+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T18:30:00+00:00",
+      "latest_entry_at": "2026-12-08T00:38:49+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:30:00+00:00",
+      "latest_entry_at": "2026-12-08T00:00:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T19:23:00+00:00",
+      "latest_entry_at": "2026-12-07T22:25:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:43:38+00:00",
+      "latest_entry_at": "2026-12-08T00:45:00+00:00",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T20:14:43+00:00",
+      "latest_entry_at": "2026-12-07T23:30:00+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T00:27:40+00:00",
+      "latest_entry_at": "2026-12-07T18:00:00+00:00",
       "stale": false
     },
     {
@@ -518,7 +518,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-07T18:59:39+00:00",
+      "latest_entry_at": "2026-12-07T01:03:46+00:00",
       "stale": false
     },
     {
@@ -532,17 +532,17 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T14:32:44+00:00",
+      "latest_entry_at": "2026-12-07T22:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T15:30:00+00:00",
+      "latest_entry_at": "2026-12-07T23:16:30+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,313 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T21:58:56+00:00",
+      "latest_entry_at": "2026-12-07T23:46:29+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "9c11f4f6f665a848c37a",
+      "headline": "Patriots vs. Vikings Monday injury report: DeMario Douglas, Marcus Jones among nine limited",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/146536/patriots-vs-vikings-monday-injury-report-demario-douglas-marcus-jones-nine-limited-participants",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "Less than 24 hours after sweeping the AFC\u2019s top seed, the New England Patriots held a walkthrough inside the WIN Waste Innovations Field House and set sights on the Minnesota Vikings. Only quarterback Drake Maye remained sidelined for it on Monday. Nine others went in a limited capacity, including wide receiver DeMario Douglas and cornerback [\u2026]",
+      "categories": [
+        "New England Patriots Injuries",
+        "New England Patriots News"
+      ],
+      "published_at": "2026-12-08T00:19:13+00:00",
+      "players": [
+        {
+          "id": "00-0038621",
+          "name": "DeMario Douglas",
+          "team": "NE",
+          "position": "WR"
+        },
+        {
+          "id": "00-0039851",
+          "name": "Drake Maye",
+          "team": "NE",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "33f6bbcd62405d718d4d",
+      "headline": "Dallas Cowboys' Week 13 Inactives: Once Promising Rookie Remains Healthy Scratch",
+      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-week-13-inactives-once-promising-rookie-remains-healthy-scratch",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "Jaishawn Barham looked the part of a playmaker early in the season, but has now been a healthy scratch two weeks in a row for the Dallas Cowboys.",
+      "categories": [],
+      "published_at": "2026-12-08T00:00:16+00:00",
+      "players": []
+    },
+    {
+      "id": "def5a10ac607386148c5",
+      "headline": "Bears' Attention to Detail on Full Display in Rome Odunze's Two-TD Performance",
+      "url": "https://www.si.com/nfl/bears/onsi/bears-attention-to-detail-on-full-display-in-rome-odunze-s-two-td-performance",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "The hidden details behind both of Bears wide receiver Rome Odunze's huge touchdown catches against the Jaguars is a great sign for Chicago.",
+      "categories": [],
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0039919",
+          "name": "Rome Odunze",
+          "team": "CHI",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "52ea3a18f7006a5946aa",
+      "headline": "Cowboys escape potential nightmare minutes before kickoff vs. Seahawks thanks to crucial inactives news",
+      "url": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-13-vs-seahawks/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "The Dallas Cowboys were one injury away from starting their third-string guard against the Seattle Seahawks. And for Dak Prescott, that scenario would have carried far more risk than a single bad game.",
+      "categories": [
+        "Dallas Cowboys News",
+        "American Football",
+        "Dallas Cowboys",
+        "Inactives",
+        "Tyler Booker"
+      ],
+      "published_at": "2026-12-07T23:47:16+00:00",
+      "players": [
+        {
+          "id": "00-0033077",
+          "name": "Dak Prescott",
+          "team": "DAL",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "d59aa92675a620be20c0",
+      "headline": "Abe Lucas, Jarran Reed among Seahawks inactives vs. Cowboys",
+      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181659/abe-lucas-jarran-reed-among-seahawks-inactives-vs-cowboys",
+      "source_id": "news_sbn_sea",
+      "source": "Field Gulls (SB Nation)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The Seattle Seahawks\u2019 inactives have been announced for their pivotal Monday Night Football showdown with the Dallas Cowboys. By not placing Jadarian Price or Anthony Bradford on injured reserve yet\u2014it will happen, just not Monday\u2014those two take up inactive spots. With Seattle only elevating long snapper Jacob Bobenmoyer from the practice squad, only six inactive [\u2026]",
+      "categories": [
+        "Seattle Seahawks Injuries",
+        "Seattle Seahawks News"
+      ],
+      "published_at": "2026-12-07T23:46:29+00:00",
+      "players": [
+        {
+          "id": "00-0041512",
+          "name": "Jadarian Price",
+          "team": "SEA",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "b7be07339bbd86367037",
+      "headline": "Vikings Injury Report: Monday brings improved news for one starter, with another taking a major step backward",
+      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-patriots-injury-report-blake-cashman-isaiah-rodgers-andrew-van-ginkel-christian-darrisaw/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "Blake Cashman showed improvement on Monday's estimated report",
+      "categories": [
+        "Minnesota Vikings News",
+        "NFL",
+        "Andrew Van Ginkel",
+        "Blake Cashman",
+        "Christian Darrisaw",
+        "Isaiah Rodgers",
+        "Minnesota Vikings",
+        "New England Patriots",
+        "Vikings Injury Report"
+      ],
+      "published_at": "2026-12-07T23:46:01+00:00",
+      "players": []
+    },
+    {
+      "id": "38ff252c1699980f1b30",
+      "headline": "Seahawks vs. Cowboys Week 13 Inactives",
+      "url": "https://www.seahawks.com/news/seahawks-vs-cowboys-week-13-inactives",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Looking at the inactive lists for the Seahawks and Cowboys ahead of their Week 13 game at Lumen Field.",
+      "categories": [
+        "News: Stories",
+        "News: National Feature",
+        "Homepage Hero",
+        "Homepage Top Headlines",
+        "Dallas Cowboys at Seattle Seahawks (2026-REG-13)"
+      ],
+      "published_at": "2026-12-07T23:44:16+00:00",
+      "players": []
+    },
+    {
+      "id": "bdd3d77f71cf2665acc4",
+      "headline": "Browns: Two key takeaways on Shedeur Sanders vs. the Bengals",
+      "url": "https://www.dawgsbynature.com/cleveland-browns-news/140199/browns-two-key-takeaways-on-shedeur-sanders-vs-the-bengals",
+      "source_id": "news_sbn_cle",
+      "source": "Dawgs By Nature (SB Nation)",
+      "teams": [
+        "CLE"
+      ],
+      "feed_description": "The Cleveland Browns put their annual home beating on the Cincinnati Bengals on Sunday for their seventh win over the Bengals in their last nine games in Cleveland. It was, as head coach Todd Monken said in his post-game press conference, a team win in every sense of the word. The defense took it to [\u2026]",
+      "categories": [
+        "Cleveland Browns News"
+      ],
+      "published_at": "2026-12-07T23:34:59+00:00",
+      "players": [
+        {
+          "id": "00-0040668",
+          "name": "Shedeur Sanders",
+          "team": "CLE",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "90b8f3bc095c8832a73a",
+      "headline": "Week 14 Injury Report: Patriots vs. Vikings",
+      "url": "https://www.patriots.com/news/week-14-injury-report-patriots-vs-vikings",
+      "source_id": "news_official_ne",
+      "source": "New England Patriots (official)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots and the Minnesota Vikings announce the following player injuries and practice participation ahead of their Week 14 game.",
+      "categories": [
+        "Injury Report",
+        "hp-article",
+        "hp-featured",
+        "Pregame-Content",
+        "Minnesota Vikings at New England Patriots (2026-REG-14)"
+      ],
+      "published_at": "2026-12-07T23:29:40+00:00",
+      "players": []
+    },
+    {
+      "id": "92a833644b0c8d8ebaf5",
+      "headline": "Patriots add quarterback Brandon Allen, re-sign offensive lineman to practice squad",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/146570/patriots-sign-greg-van-roten-brandon-allen-practice-squad",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "With a fractured fibula sidelining Drake Maye for the foreseeable future, a third QB has joined Tommy DeVito and Behren Morten in the room. The New England Patriots added quarterback Brandon Allen to the practice squad following a workout on Monday. The organization also re-signed offensive lineman Greg Van Roten to the practice squad 48 [\u2026]",
+      "categories": [
+        "New England Patriots News",
+        "New England Patriots Roster"
+      ],
+      "published_at": "2026-12-07T23:24:26+00:00",
+      "players": [
+        {
+          "id": "00-0038476",
+          "name": "Tommy DeVito",
+          "team": "NE",
+          "position": "QB"
+        },
+        {
+          "id": "00-0039851",
+          "name": "Drake Maye",
+          "team": "NE",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "59b4c3a53936d829e279",
+      "headline": "Initial Vikings at Patriots Injury Report for Week 14 of 2026",
+      "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season",
+      "source_id": "news_official_min",
+      "source": "Minnesota Vikings (official)",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "",
+      "categories": [
+        "Injury Report",
+        "News - Injury Report",
+        "News - Index",
+        "News - Team",
+        "vikings-at-patriots-2026-reg-14",
+        "Minnesota Vikings at New England Patriots (2026-REG-14)"
+      ],
+      "published_at": "2026-12-07T23:15:09+00:00",
+      "players": []
+    },
+    {
+      "id": "6b8155fcaf7d9ca65288",
+      "headline": "Sean Payton Addresses Sutton's Puzzling Disappearance From Broncos' Offense",
+      "url": "https://www.si.com/nfl/broncos/onsi/sean-payton-addresses-sutton-puzzling-disappearance-from-broncos-offense",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "It's been a long time since Courtland Sutton went an entire game without a target, but that's what happened against the Dolphins.",
+      "categories": [],
+      "published_at": "2026-12-07T23:07:32+00:00",
+      "players": [
+        {
+          "id": "00-0034348",
+          "name": "Courtland Sutton",
+          "team": "DEN",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "5319819420a61c44e5c2",
+      "headline": "An update on Jalen Hurts' medical condition",
+      "url": "https://www.phillyvoice.com/update-jalen-hurts-medical-condition-blood-clots/",
+      "source_id": "phillyvoice_jimmy_kempski",
+      "source": "PhillyVoice",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "It has been a while since there have been any public updates on Jalen Hurts' medical condition. On Monday, Hurts' agent, Nicole Lynn, released a brief statement on his blood clots via social media.",
+      "categories": [
+        "Sports",
+        "Eagles",
+        "NFL",
+        "Philadelphia",
+        "Jalen Hurts"
+      ],
+      "published_at": "2026-12-07T22:45:20+00:00",
+      "players": [
+        {
+          "id": "00-0036389",
+          "name": "Jalen Hurts",
+          "team": "PHI",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "691b5ce73630280a41da",
       "headline": "'It's a copycat league': Packers' run defense will keep getting tested",
@@ -579,6 +881,29 @@
           "name": "Josh Jacobs",
           "team": "GB",
           "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "4ac810a1cbd591195fc4",
+      "headline": "President Donald Trump praises Steelers QB Mason Rudolph after win vs. Texans",
+      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179173/president-donald-trump-praises-steelers-qb-mason-rudolph-after-win-vs-texans",
+      "source_id": "news_sbn_pit",
+      "source": "Behind the Steel Curtain (SB Nation)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "The Pittsburgh Steelers are 2-0 with Mason Rudolph as their starting quarterback. Despite a late-game interception, Rudolph put together a solid performance and spread the ball around to ten different receivers on Sunday. The quarterback played so well that even the sitting president had to share his thoughts on the game. After the victory, president [\u2026]",
+      "categories": [
+        "Pittsburgh Steelers News"
+      ],
+      "published_at": "2026-12-07T22:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0034771",
+          "name": "Mason Rudolph",
+          "team": "PIT",
+          "position": "QB"
         }
       ]
     },
@@ -1008,6 +1333,30 @@
       ]
     },
     {
+      "id": "9fe2846a631644118927",
+      "headline": "Michael Penix Jr. injury update: Falcons QB ruled out for Week 14 vs. Browns",
+      "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/99123/michael-penix-jr-injury-update-shoulder-back-backup-andy-dalton-lions-week-13",
+      "source_id": "news_sbn_atl",
+      "source": "The Falcoholic (SB Nation)",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "MONDAY UPDATE: During his Monday press conference, head coach Kevin Stefanski told the media that Michael Penix Jr. will NOT start this week against the Cleveland Browns. That was the only detail Stefanski shared. There was no update on the severity of the injury, whether he\u2019ll be out longer than this week, or what the [\u2026]",
+      "categories": [
+        "Atlanta Falcons injuries",
+        "Atlanta Falcons news"
+      ],
+      "published_at": "2026-12-07T17:47:23+00:00",
+      "players": [
+        {
+          "id": "00-0039917",
+          "name": "Michael Penix Jr.",
+          "team": "ATL",
+          "position": "QB"
+        }
+      ]
+    },
+    {
       "id": "5dcadae1b033fc555901",
       "headline": "Los Angeles Chargers news: Bolts earn \u2018C-\u2019 game grade vs. Bucs",
       "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67477/los-angeles-chargers-news-game-grade-bucs-justin-herbert",
@@ -1262,30 +1611,6 @@
           "id": "00-0039918",
           "name": "Caleb Williams",
           "team": "CHI",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "9fe2846a631644118927",
-      "headline": "Michael Penix Jr. injury update: Falcons QB will undergo MRI to see if he\u2019ll miss more time",
-      "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/99123/michael-penix-jr-injury-update-shoulder-back-backup-andy-dalton-lions-week-13",
-      "source_id": "news_sbn_atl",
-      "source": "The Falcoholic (SB Nation)",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "POSTGAME UPDATE: Kevin Stefanski told the media in his postgame press conference (available on the Falcons\u2019 YouTube page) that it \u201cwouldn\u2019t be fair\u201d to speculate on the severity of Penix\u2019s shoulder injury or whether he\u2019ll miss time until he\u2019s able to undergo an MRI. If Penix does miss time, Stefanski said Andy Dalton would be [\u2026]",
-      "categories": [
-        "Atlanta Falcons injuries",
-        "Atlanta Falcons news"
-      ],
-      "published_at": "2026-12-07T00:27:40+00:00",
-      "players": [
-        {
-          "id": "00-0039917",
-          "name": "Michael Penix Jr.",
-          "team": "ATL",
           "position": "QB"
         }
       ]
@@ -3803,328 +4128,6 @@
           "name": "Parker Washington",
           "team": "JAX",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "507b1d9827aa80fbd92e",
-      "headline": "Ty Johnson Joins Two Bills' Teammates On Cusp of Cash Bonuses in Week 13",
-      "url": "https://www.si.com/nfl/bills/onsi/contracts-ty-johnson-joins-two-bills-teammates-on-cusp-of-cash-bonuses-week-13",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "Three Buffalo Bills' players have contract incentives on the line, looking to cash in against the New England Patriots on Sunday.",
-      "categories": [],
-      "published_at": "2026-12-05T20:33:54+00:00",
-      "players": [
-        {
-          "id": "00-0035537",
-          "name": "Ty Johnson",
-          "team": "BUF",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "e6a4c5b324f7097ded86",
-      "headline": "Seahawks rookie running back Jadarian Price out for season with torn ACL",
-      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181535/seahawks-injury-update-rookie-jadarian-price-out-for-season-torn-acl",
-      "source_id": "news_sbn_sea",
-      "source": "Field Gulls (SB Nation)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The Seattle Seahawks\u2019 injury-riddled running back room has just taken a massive blow. First-round draft pick Jadarian Price, brought in more or less to help replace Kenneth Walker, is out for the year after a non-contact ACL tear in Thursday\u2019s practice. Price showed up on the Friday injury report as a non-participant, which was worrying [\u2026]",
-      "categories": [
-        "Seattle Seahawks Injuries",
-        "Seattle Seahawks News"
-      ],
-      "published_at": "2026-12-05T20:13:09+00:00",
-      "players": [
-        {
-          "id": "00-0041512",
-          "name": "Jadarian Price",
-          "team": "SEA",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "c2b6e5a5b24ff4633b73",
-      "headline": "The Vikings TE With the Most to Lose After Teasing Josh Oliver\u2019s Return",
-      "url": "https://www.si.com/nfl/vikings/onsi/vikings-te-with-most-to-lose-after-teasing-josh-oliver-s-return-01m923anfbgm",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "Minnesota Vikings tight end Josh Oliver is getting closer to his injury return, which will impact one teammate in particular.",
-      "categories": [],
-      "published_at": "2026-12-05T20:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0035249",
-          "name": "Josh Oliver",
-          "team": "MIN",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "ec3b9b658cefdfcd696c",
-      "headline": "Browns roster: Harold Fannin update, Shedeur Sanders gets familiar WR, plus 3 more moves",
-      "url": "https://www.dawgsbynature.com/cleveland-browns-news/139897/browns-roster-harold-fannin-jimmy-horn-moves-week-13-bengals",
-      "source_id": "news_sbn_cle",
-      "source": "Dawgs By Nature (SB Nation)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "The Cleveland Browns got some expected good news on Saturday, with TE Harold Fannin Jr. clearing concussion protocol, removing his questionable status for Week 13 versus the Cincinnati Bengals. QB Shedeur Sanders will need all the help he can get, including with a slight game plan adjustment, given the Bengals \u2018 high-powered offense coming to [\u2026]",
-      "categories": [
-        "Cleveland Browns News",
-        "Cleveland Browns Roster"
-      ],
-      "published_at": "2026-12-05T18:51:49+00:00",
-      "players": [
-        {
-          "id": "00-0040663",
-          "name": "Harold Fannin Jr.",
-          "team": "CLE",
-          "position": "TE"
-        },
-        {
-          "id": "00-0040668",
-          "name": "Shedeur Sanders",
-          "team": "CLE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "50aee02a20f0c0b3197d",
-      "headline": "Browns sign TE Carsen Ryan to the active roster",
-      "url": "https://www.clevelandbrowns.com/news/browns-sign-te-carsen-ryan-to-the-active-roster-week-13",
-      "source_id": "news_official_cle",
-      "source": "Cleveland Browns (official)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "Browns also waive DE Jamree Kromah and elevate WR Jimmy Horn Jr. and TE Zaire Mitchell-Paden",
-      "categories": [
-        "Transactions",
-        "adpartner=transactions",
-        "featured"
-      ],
-      "published_at": "2026-12-05T18:09:52+00:00",
-      "players": [
-        {
-          "id": "00-0041131",
-          "name": "Carsen Ryan",
-          "team": "CLE",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "c3bc3005c1cadf54beb8",
-      "headline": "49ers QB Brock Purdy Reveals How Turf Toe Injury Changed His Perspective on Playing",
-      "url": "https://www.si.com/nfl/49ers/onsi/49ers-brock-purdy-reveals-how-turf-toe-injury-changed-perspective-playing",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "San Francisco 49ers quarterback Brock Purdy admits last season's turf toe setback has changed his approach to the game.",
-      "categories": [],
-      "published_at": "2026-12-05T18:00:01+00:00",
-      "players": [
-        {
-          "id": "00-0037834",
-          "name": "Brock Purdy",
-          "team": "SF",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "acfd1ec9e5f2ae990b2e",
-      "headline": "Browns Get Positive Harold Fannin Jr. Injury News as Bengals Await Key Updates",
-      "url": "https://www.si.com/nfl/browns/onsi/browns-get-positive-harold-fannin-jr-injury-news-as-bengals-await-key-updates-01m93ffs6ryv",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "On Sunday, Dec. 6, Huntington Bank Field in Cleveland, Ohio, will host an in-state rivalry matchup between the Bengals and Browns. Leading up to such a contest, though, both teams have been trying to get healthy.",
-      "categories": [],
-      "published_at": "2026-12-05T18:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040663",
-          "name": "Harold Fannin Jr.",
-          "team": "CLE",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "243502e5a9e07bec52f5",
-      "headline": "Colts Shown No Love for Alec Pierce Deal",
-      "url": "https://www.si.com/nfl/colts/onsi/colts-shown-no-love-alec-pierce-deal",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "The Indianapolis Colts gave the bag to Alec Pierce, and now it's already looking like a questionable decision.",
-      "categories": [],
-      "published_at": "2026-12-05T17:43:33+00:00",
-      "players": [
-        {
-          "id": "00-0037664",
-          "name": "Alec Pierce",
-          "team": "IND",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "85397e2399f5418dc7e7",
-      "headline": "Bucs-Chargers Inactives | Jalen McMillan Returns to Action",
-      "url": "https://www.buccaneers.com/news/bucs-chargers-inactives-jalen-mcmillan-returns-action",
-      "source_id": "news_official_tb",
-      "source": "Tampa Bay Buccaneers (official)",
-      "teams": [
-        "TB"
-      ],
-      "feed_description": "WR Jalen McMillan is active for the Buccaneers for the first time since Week Three but S Antoine Winfield Jr. will miss his third game in a row with an ankle injury",
-      "categories": [
-        "Featured",
-        "Inactives Report",
-        "Week 13 2026 Chargers"
-      ],
-      "published_at": "2026-12-05T16:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0039855",
-          "name": "Jalen McMillan",
-          "team": "TB",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "4e19ad07031fd34237b8",
-      "headline": "Eagles Week 13 Injury Report: Breaking Down Who\u2019s Hurt & Who Must Step Up vs. Cardinals",
-      "url": "https://www.si.com/nfl/eagles/onsi/eagles-week-13-injury-report-breaking-down-who-s-hurt-who-must-step-up-cardinals-01m91ddenxmc",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "It will be a battle of the birds inside State Farm Stadium in Week 13. The Eagles will visit the Cardinals with the aim of earning their third straight victory.",
-      "categories": [],
-      "published_at": "2026-12-05T16:00:01+00:00",
-      "players": []
-    },
-    {
-      "id": "f6e3c3326936f4d04be9",
-      "headline": "Browns QB Coach Reveals What Shedeur Sanders Must Do To Succeed As Starter",
-      "url": "https://www.si.com/nfl/browns/onsi/browns-qb-coach-reveals-what-shedeur-sanders-must-do-to-succeed-as-starter-01m90w5vqskj",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "The Cleveland Browns are turning the keys of the offense over to starting quarterback Shedeur Sanders after an injury ended Deshaun Watson's season. Here is what he needs to do to succeed as the starter.",
-      "categories": [],
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0033537",
-          "name": "Deshaun Watson",
-          "team": "CLE",
-          "position": "QB"
-        },
-        {
-          "id": "00-0040668",
-          "name": "Shedeur Sanders",
-          "team": "CLE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "ec907d791850db01e827",
-      "headline": "Jets Have One Obvious Contract Extension to Sign Before 2026 Season Ends",
-      "url": "https://www.si.com/nfl/jets/onsi/jets-have-one-obvious-contract-extension-sign-before-2026-season-ends-01m90vtzfsra",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYJ"
-      ],
-      "feed_description": "The Jets need to extend several players on the current roster, but Geno Smith's importance puts him at the top of any list at this point.",
-      "categories": [],
-      "published_at": "2026-12-05T16:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0030565",
-          "name": "Geno Smith",
-          "team": "NYJ",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "af05cb7c071d1550ba35",
-      "headline": "Bengals Must Make Rookie Jack Endries Their Starting Tight End",
-      "url": "https://www.si.com/nfl/bengals/onsi/bengals-must-make-rookie-jack-endries-their-starting-tight-end-01m8vgcryy11",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "The Cincinnati Bengals Must Make Rookie Jack Endries Their Starting Tight End",
-      "categories": [],
-      "published_at": "2026-12-05T15:09:51+00:00",
-      "players": [
-        {
-          "id": "00-0041116",
-          "name": "Jack Endries",
-          "team": "CIN",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "de9b332f8a6cc1938b1e",
-      "headline": "Eli Raridon's first NFL touchdown delivered sign he prayed for before loss of his son",
-      "url": "https://www.patriots.com/news/eli-raridon-s-first-nfl-touchdown-delivered-sign-he-prayed-for-before-loss-of-his-son",
-      "source_id": "news_official_ne",
-      "source": "New England Patriots (official)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "As the nation watched Eli Raridon score his first NFL touchdown for the New England Patriots in the season opener, few knew what he was going through. As the NFL celebrates its My Cause My Cleats initiative, the rookie tight end will represent the nonprofit that helped him through the loss of his baby boy.",
-      "categories": [
-        "Lifestyle",
-        "Lifestyle - Player Feature",
-        "Lifestyle - Player News",
-        "Lifestyle - Player in the Community",
-        "hp-article",
-        "hp-featured",
-        "My Cause My Cleats",
-        "Eli Raridon"
-      ],
-      "published_at": "2026-12-05T15:05:28+00:00",
-      "players": [
-        {
-          "id": "00-0041395",
-          "name": "Eli Raridon",
-          "team": "NE",
-          "position": "TE"
         }
       ]
     }
