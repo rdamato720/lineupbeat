@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:11:06.117408+00:00",
+  "updated_at": "2026-12-08T05:00:53.488106+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T02:55:27+00:00",
+      "latest_entry_at": "2026-12-08T05:00:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T02:58:35+00:00",
+      "latest_entry_at": "2026-12-08T04:06:45+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-08T00:05:58+00:00",
+      "latest_entry_at": "2026-12-08T04:15:17+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T02:55:27+00:00",
+      "latest_entry_at": "2026-12-08T05:00:00+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T02:58:35+00:00",
+      "latest_entry_at": "2026-12-08T04:06:45+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-08T00:15:00+00:00",
+      "latest_entry_at": "2026-12-08T04:13:14+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T23:36:55+00:00",
+      "latest_entry_at": "2026-12-08T03:27:03+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T02:45:00+00:00",
+      "latest_entry_at": "2026-12-08T05:00:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T00:45:00+00:00",
+      "latest_entry_at": "2026-12-08T03:18:47+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:00:00+00:00",
+      "latest_entry_at": "2026-12-08T05:00:00+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:01:46+00:00",
+      "latest_entry_at": "2026-12-08T04:12:25+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-08T00:36:13+00:00",
+      "latest_entry_at": "2026-12-08T03:10:39+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-07T22:45:00+00:00",
+      "latest_entry_at": "2026-12-08T04:15:11+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,35 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-08T00:30:00+00:00",
+      "latest_entry_at": "2026-12-08T04:05:28+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "3be38e51880b1c068bec",
+      "headline": "NFC East playoff picture: Commanders stay in second after Cowboys loss",
+      "url": "https://www.hogshaven.com/nfl-playoff-picture/460589/nfc-east-playoff-picture-commanders-cowboys-giants-nfl-week-13",
+      "source_id": "news_sbn_was",
+      "source": "Hogs Haven (SB Nation)",
+      "teams": [
+        "WAS"
+      ],
+      "feed_description": "The Commanders had a great chance to make up ground in the NFC East, but failed to do so. They lost to the Tennessee Titans on Sunday afternoon, a shocking development that few expected even after Jayden Daniels left the game with an ankle injury. Washington fell 27-20 just the same. To make matters worse, [\u2026]",
+      "categories": [
+        "NFC East News",
+        "Washington Commanders News"
+      ],
+      "published_at": "2026-12-08T04:12:31+00:00",
+      "players": [
+        {
+          "id": "00-0039910",
+          "name": "Jayden Daniels",
+          "team": "WAS",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "6b187799abebe5e3a3c3",
       "headline": "Vikings-Patriots First Injury Report",
@@ -783,7 +807,7 @@
       "teams": [
         "NE"
       ],
-      "feed_description": "With a fractured fibula sidelining Drake Maye for the foreseeable future, a third QB has joined Tommy DeVito and Behren Morten in the room. The New England Patriots added quarterback Brandon Allen to the practice squad following a workout on Monday. The organization also re-signed offensive lineman Greg Van Roten to the practice squad 48 [\u2026]",
+      "feed_description": "With a fractured fibula sidelining Drake Maye for the foreseeable future, a third QB has joined Tommy DeVito and Behren Morton in the room. The New England Patriots added quarterback Brandon Allen to the practice squad following a workout on Monday. The organization also re-signed offensive lineman Greg Van Roten to the practice squad 48 [\u2026]",
       "categories": [
         "New England Patriots News",
         "New England Patriots Roster"
@@ -799,6 +823,12 @@
         {
           "id": "00-0039851",
           "name": "Drake Maye",
+          "team": "NE",
+          "position": "QB"
+        },
+        {
+          "id": "00-0041123",
+          "name": "Behren Morton",
           "team": "NE",
           "position": "QB"
         }
@@ -4094,37 +4124,6 @@
       ],
       "published_at": "2026-12-05T20:55:00+00:00",
       "players": []
-    },
-    {
-      "id": "83fac2fb2f06420c5cba",
-      "headline": "NFL adds insult to injury for the Saints and QB Tyler Shough after Week 12, but New Orleans might get the last laugh",
-      "url": "https://atozsports.com/nfl/new-orleans-saints-news/nfl-adds-insult-to-injury-saints-tyler-shough-kellen-moore-doug-nussmeier-fined/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "NO"
-      ],
-      "feed_description": "The NFL has fined Tyler Shough, Kellen Moore, Doug Nussmeier, and the New Orleans Saints a collective $550K after the Week 12 loss to the Cincinnati Bengals.",
-      "categories": [
-        "New Orleans Saints News",
-        "Cincinnati Bengals",
-        "Doug Nussmeier",
-        "Kellen Moore",
-        "New Orleans Saints",
-        "NFL",
-        "NFL Fines",
-        "Spencer Rattler",
-        "Tyler Shough"
-      ],
-      "published_at": "2026-12-05T20:45:04+00:00",
-      "players": [
-        {
-          "id": "00-0040743",
-          "name": "Tyler Shough",
-          "team": "NO",
-          "position": "QB"
-        }
-      ]
     }
   ]
 }
