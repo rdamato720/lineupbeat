@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:00:58.248891+00:00",
+  "updated_at": "2026-12-09T05:00:53.978210+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T03:00:00+00:00",
+      "latest_entry_at": "2026-12-09T05:00:00+00:00",
       "stale": false
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-08T22:22:28+00:00",
+      "latest_entry_at": "2026-12-09T02:30:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T03:00:00+00:00",
+      "latest_entry_at": "2026-12-09T05:00:00+00:00",
       "stale": false
     },
     {
@@ -332,9 +332,9 @@
     {
       "source_id": "news_sbn_bal",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-08T22:56:47+00:00",
+      "latest_entry_at": "2026-12-09T03:14:46+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T17:00:00+00:00",
+      "latest_entry_at": "2026-12-09T03:44:21+00:00",
       "stale": false
     },
     {
@@ -358,23 +358,23 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-08T21:19:24+00:00",
+      "latest_entry_at": "2026-12-08T19:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_hou",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T00:32:59+00:00",
+      "latest_entry_at": "2026-12-08T13:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-07T00:43:16+00:00",
+      "latest_entry_at": "2026-12-09T03:20:39+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T20:01:00+00:00",
+      "latest_entry_at": "2026-12-08T22:45:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T01:00:00+00:00",
+      "latest_entry_at": "2026-12-08T23:49:59+00:00",
       "stale": false
     },
     {
@@ -452,9 +452,9 @@
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-08T23:34:16+00:00",
+      "latest_entry_at": "2026-12-08T20:30:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T21:47:29+00:00",
+      "latest_entry_at": "2026-12-09T03:13:02+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T15:42:48+00:00",
+      "latest_entry_at": "2026-12-08T12:00:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T02:30:00+00:00",
+      "latest_entry_at": "2026-12-08T15:00:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,35 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T01:08:11+00:00",
+      "latest_entry_at": "2026-12-09T03:32:05+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "252cc98d18511e466131",
+      "headline": "Ravens reunite with WR/KR Devin Duvernay",
+      "url": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88571/ravens-reunite-with-wr-kr-devin-duvernay",
+      "source_id": "news_sbn_bal",
+      "source": "Baltimore Beatdown (SB Nation)",
+      "teams": [
+        "BAL"
+      ],
+      "feed_description": "The Baltimore Ravens reunited with 2020 third-round pick Devin Duvernay on Monday, per the NFL\u2019s daily personnel notice. The veteran wide receiver joined the practice squad and could offer another returning option following the departure of LaJohntay Wester. Duvernay, 29, was released by the Arizona Cardinals on December 1 after losing a fumble on a [\u2026]",
+      "categories": [
+        "Baltimore Ravens News",
+        "Baltimore Ravens Roster"
+      ],
+      "published_at": "2026-12-09T03:14:46+00:00",
+      "players": [
+        {
+          "id": "00-0040075",
+          "name": "LaJohntay Wester",
+          "team": "BAL",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "aa09fcb2a53580471628",
       "headline": "Vikings Tuesday Injury Report: Questions still remain about multiple starters, with some signs of improvement",
@@ -4052,31 +4076,6 @@
           "name": "Josh Jacobs",
           "team": "GB",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "e7e761a852be37137aec",
-      "headline": "Bucs Activate Jalen McMillan from Injured Reserve",
-      "url": "https://www.buccaneers.com/news/bucs-activate-jalen-mcmillan-from-injured-reserve",
-      "source_id": "news_official_tb",
-      "source": "Tampa Bay Buccaneers (official)",
-      "teams": [
-        "TB"
-      ],
-      "feed_description": "The Buccaneers regain a valuable weapon in their passing attack in Week 13 as they activate third-year WR Jalen McMillan, who has produced significant numbers when healthy since being drafted in 2024",
-      "categories": [
-        "Featured",
-        "Roster Moves",
-        "Week 13 2026 Chargers"
-      ],
-      "published_at": "2026-12-06T11:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0039855",
-          "name": "Jalen McMillan",
-          "team": "TB",
-          "position": "WR"
         }
       ]
     }
