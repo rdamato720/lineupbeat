@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:44:49.447776+00:00",
+  "updated_at": "2026-12-10T05:00:46.975004+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T03:26:31+00:00",
+      "latest_entry_at": "2026-12-10T04:32:47+00:00",
       "stale": false
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-10T01:45:36+00:00",
+      "latest_entry_at": "2026-12-10T04:35:50+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 5,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-10T03:26:31+00:00",
+      "latest_entry_at": "2026-12-10T04:32:47+00:00",
       "stale": false
     },
     {
@@ -348,17 +348,17 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T12:00:00+00:00",
+      "latest_entry_at": "2026-12-09T23:32:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T22:21:28+00:00",
+      "latest_entry_at": "2026-12-09T19:03:03+00:00",
       "stale": false
     },
     {
@@ -420,9 +420,9 @@
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-08T16:54:54+00:00",
+      "latest_entry_at": "2026-12-10T03:26:36+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-08T23:00:00+00:00",
+      "latest_entry_at": "2026-12-09T23:00:00+00:00",
       "stale": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T00:40:11+00:00",
+      "latest_entry_at": "2026-12-10T01:47:42+00:00",
       "stale": false
     },
     {
@@ -476,9 +476,9 @@
     {
       "source_id": "news_sbn_gb",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T16:30:00+00:00",
+      "latest_entry_at": "2026-12-10T00:12:56+00:00",
       "stale": false
     },
     {
@@ -508,17 +508,17 @@
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T18:00:00+00:00",
+      "latest_entry_at": "2026-12-09T21:58:54+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-09T12:00:00+00:00",
+      "latest_entry_at": "2026-12-10T03:04:00+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T20:31:51+00:00",
+      "latest_entry_at": "2026-12-09T17:12:41+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,39 @@
     }
   ],
   "items": [
+    {
+      "id": "b04fb833bb33cabca00b",
+      "headline": "Chargers Injury Report: Logan Taylor limited to begin Raiders prep",
+      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67733/chargers-injury-report-logan-taylor-travis-burke-david-njoku",
+      "source_id": "news_sbn_lac",
+      "source": "Bolts From The Blue (SB Nation)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "The Chargers may get their starting left guard back this week as rookie Logan Taylor logged a limited practice on Wednesday to begin prep for the Raiders. Taylor missed the road trip to Tampa Bay and his absence was felt immediately in the lack of consistency in the run game. Cole Strange was forced to [\u2026]",
+      "categories": [
+        "Chargers Injury Reports",
+        "Los Angeles Chargers Injuries"
+      ],
+      "published_at": "2026-12-10T03:26:36+00:00",
+      "players": []
+    },
+    {
+      "id": "78810211df80998e4622",
+      "headline": "Buccaneers vs. Ravens: Wednesday injury report",
+      "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70240/buccaneers-ravens-wednesday-nfl-injury-report",
+      "source_id": "news_sbn_tb",
+      "source": "Bucs Nation (SB Nation)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "The Tampa Bay Buccaneers were back on the practice field Wednesday as they prepare for their Week 14 matchup against the Baltimore Ravens. Coming off a win over the Los Angeles Chargers, the Bucs are looking to put together consecutive victories and keep their postseason hopes alive. However, Tampa Bay has some injury concerns heading [\u2026]",
+      "categories": [
+        "Tampa Bay Buccaneers Injuries"
+      ],
+      "published_at": "2026-12-10T03:04:00+00:00",
+      "players": []
+    },
     {
       "id": "03085444af98416dcdc8",
       "headline": "Ravens sign WR Ihmir Smith- Marsette to practice squad",
@@ -3967,52 +4000,6 @@
           "name": "Jayden Daniels",
           "team": "WAS",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "69c8ef6b86b49521fe61",
-      "headline": "Did Kedon Slovis show enough to remain the Cardinals\u2019 starter?",
-      "url": "https://arizonasports.com/nfl/arizona-cardinals/did-kedon-slovis-show-enough-to-remain-the-cardinals-starter",
-      "source_id": "arizona_sports_tyler_drake",
-      "source": "Arizona Sports",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "The Cardinals' comeback win and Kedon Slovis' impressive outing have suddenly added more intrigue to Arizona's quarterback situation.",
-      "categories": [
-        "Arizona Cardinals"
-      ],
-      "published_at": "2026-12-07T02:33:20+00:00",
-      "players": [
-        {
-          "id": "00-0039577",
-          "name": "Kedon Slovis",
-          "team": "ARI",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "1db79837d434de9c1a90",
-      "headline": "Buffalo Bills WR Keon Coleman benched for disciplinary reasons in Week 13",
-      "url": "https://www.buffalorumblings.com/buffalo-bills-news/147076/buffalo-bills-wr-keon-coleman-benched-for-disciplinary-reasons-in-week-13",
-      "source_id": "news_sbn_buf",
-      "source": "Buffalo Rumblings (SB Nation)",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "In the aftermath of the Buffalo Bills\u2019 loss to the New England Patriots in Week 13, it\u2019s easy to second-guess head coach Joe Brady\u2019s decision to bench wide receiver Keon Coleman. Watching the offense misfire on almost every snap of the first half, it sure seemed as though Coleman might have helped the offense on [\u2026]",
-      "categories": [
-        "Buffalo Bills News"
-      ],
-      "published_at": "2026-12-07T01:40:06+00:00",
-      "players": [
-        {
-          "id": "00-0039901",
-          "name": "Keon Coleman",
-          "team": "BUF",
-          "position": "WR"
         }
       ]
     }
