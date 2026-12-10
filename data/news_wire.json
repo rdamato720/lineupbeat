@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:00:53.895730+00:00",
+  "updated_at": "2026-12-10T03:44:49.447776+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T02:46:17+00:00",
+      "latest_entry_at": "2026-12-10T03:26:31+00:00",
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-09T17:00:18+00:00",
+      "latest_entry_at": "2026-12-10T03:38:01+00:00",
       "stale": false
     },
     {
@@ -68,9 +68,9 @@
     {
       "source_id": "news_official_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T17:18:50+00:00",
+      "latest_entry_at": "2026-12-10T02:59:24+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-10T02:46:17+00:00",
+      "latest_entry_at": "2026-12-10T03:26:31+00:00",
       "stale": false
     },
     {
@@ -332,9 +332,9 @@
     {
       "source_id": "news_sbn_bal",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-10T01:33:21+00:00",
+      "latest_entry_at": "2026-12-10T03:02:58+00:00",
       "stale": false
     },
     {
@@ -348,9 +348,9 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T23:32:00+00:00",
+      "latest_entry_at": "2026-12-09T12:00:00+00:00",
       "stale": false
     },
     {
@@ -420,9 +420,9 @@
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 0,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-09T19:16:53+00:00",
+      "latest_entry_at": "2026-12-08T16:54:54+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T23:00:00+00:00",
+      "latest_entry_at": "2026-12-08T23:00:00+00:00",
       "stale": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T01:47:42+00:00",
+      "latest_entry_at": "2026-12-10T00:40:11+00:00",
       "stale": false
     },
     {
@@ -460,9 +460,9 @@
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T21:00:00+00:00",
+      "latest_entry_at": "2026-12-10T02:18:07+00:00",
       "stale": false
     },
     {
@@ -476,9 +476,9 @@
     {
       "source_id": "news_sbn_gb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T00:12:56+00:00",
+      "latest_entry_at": "2026-12-09T16:30:00+00:00",
       "stale": false
     },
     {
@@ -508,9 +508,9 @@
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T22:36:30+00:00",
+      "latest_entry_at": "2026-12-09T18:00:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T02:27:06+00:00",
+      "latest_entry_at": "2026-12-10T03:12:43+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,30 @@
     }
   ],
   "items": [
+    {
+      "id": "03085444af98416dcdc8",
+      "headline": "Ravens sign WR Ihmir Smith- Marsette to practice squad",
+      "url": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88592/ravens-sign-wr-ihmir-smith-marsette-to-practice-squad",
+      "source_id": "news_sbn_bal",
+      "source": "Baltimore Beatdown (SB Nation)",
+      "teams": [
+        "BAL"
+      ],
+      "feed_description": "The Baltimore Ravens signed wide receiver Ihmir Smith-Marsette to their practice squad on Tuesday, giving special teams coordinator Anthony Levine Sr. yet another option in the return game. The Ravens waived 2025 seventh-round pick LaJohntay Wester after their Week 11 loss to the Carolina Panthers and installed former Brown Gage Larvadain as their returner in [\u2026]",
+      "categories": [
+        "Baltimore Ravens News",
+        "Baltimore Ravens Roster"
+      ],
+      "published_at": "2026-12-10T03:02:58+00:00",
+      "players": [
+        {
+          "id": "00-0040075",
+          "name": "LaJohntay Wester",
+          "team": "BAL",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "273b4cee3cf44c2ca407",
       "headline": "Week 14 Injury Report: Giants at Seahawks",
@@ -663,6 +687,23 @@
           "position": "RB"
         }
       ]
+    },
+    {
+      "id": "c1565b30958591df95fa",
+      "headline": "Bears vs. Dolphins Injury Report: Kyler Gordon Full Participant",
+      "url": "https://www.windycitygridiron.com/chicago-bears-injuries/129461/bears-vs-dolphins-injury-report-kyler-gordon-full-participant",
+      "source_id": "news_sbn_chi",
+      "source": "Windy City Gridiron (SB Nation)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "The Chicago Bears will take on the Miami Dolphins this Sunday afternoon, and we have both team\u2019s first official injury reports for the week. The Bears conducted a walk thru on Wednesday, so the report is an estimation. Overall, it was an extremely clean injury report for the team, especially this deep into the regular [\u2026]",
+      "categories": [
+        "Chicago Bears Game Information",
+        "Chicago Bears Injuries"
+      ],
+      "published_at": "2026-12-10T01:24:34+00:00",
+      "players": []
     },
     {
       "id": "0b737adcf532cef61f3a",
@@ -3972,48 +4013,6 @@
           "name": "Keon Coleman",
           "team": "BUF",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "63268a9adfe42bb7aed0",
-      "headline": "Steelers Don't Announce DK Metcalf With Starting Lineup vs. Texans",
-      "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-omit-dk-metcalf-from-starting-lineup-vs-texans",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "The Pittsburgh Steelers excluded DK Metcalf from the announced offensive starting lineup against the Houston Texans.",
-      "categories": [],
-      "published_at": "2026-12-07T01:25:40+00:00",
-      "players": [
-        {
-          "id": "00-0035640",
-          "name": "DK Metcalf",
-          "team": "PIT",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "74f2ff9856d3be185191",
-      "headline": "Michael Penix Jr. Injury Puts Andy Dalton in Middle of Falcons QB Dilemma",
-      "url": "https://www.si.com/nfl/falcons/onsi/michael-penix-jr-injury-puts-andy-dalton-in-middle-of-falcons-qb-dilemma",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "The Atlanta Falcons turned to Andy Dalton after Michael Penix Jr. exited the game after the first series against the Detroit Lions.",
-      "categories": [],
-      "published_at": "2026-12-07T01:01:00+00:00",
-      "players": [
-        {
-          "id": "00-0039917",
-          "name": "Michael Penix Jr.",
-          "team": "ATL",
-          "position": "QB"
         }
       ]
     }
