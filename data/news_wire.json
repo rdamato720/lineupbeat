@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:00:46.975004+00:00",
+  "updated_at": "2026-12-10T11:00:52.230379+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T04:32:47+00:00",
+      "latest_entry_at": "2026-12-10T11:00:03+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T00:51:53+00:00",
+      "latest_entry_at": "2026-12-10T10:00:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T04:32:47+00:00",
+      "latest_entry_at": "2026-12-10T11:00:03+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 3,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T00:24:44+00:00",
+      "latest_entry_at": "2026-12-09T19:07:50+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T20:49:25+00:00",
+      "latest_entry_at": "2026-12-09T19:00:00+00:00",
       "stale": false
     },
     {
@@ -348,17 +348,17 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T23:32:00+00:00",
+      "latest_entry_at": "2026-12-09T20:28:12+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T19:03:03+00:00",
+      "latest_entry_at": "2026-12-09T22:21:28+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T21:23:06+00:00",
+      "latest_entry_at": "2026-12-09T13:00:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T22:39:00+00:00",
+      "latest_entry_at": "2026-12-09T19:57:51+00:00",
       "stale": false
     },
     {
@@ -430,15 +430,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T23:00:00+00:00",
+      "latest_entry_at": "2026-12-09T21:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-09T21:24:38+00:00",
+      "latest_entry_at": "2026-12-09T16:12:08+00:00",
       "stale": false
     },
     {
@@ -460,9 +460,9 @@
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T02:18:07+00:00",
+      "latest_entry_at": "2026-12-09T21:00:00+00:00",
       "stale": false
     },
     {
@@ -484,9 +484,9 @@
     {
       "source_id": "news_sbn_min",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T02:23:03+00:00",
+      "latest_entry_at": "2026-12-10T05:28:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T21:58:54+00:00",
+      "latest_entry_at": "2026-12-09T22:36:30+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-09T17:12:41+00:00",
+      "latest_entry_at": "2026-12-09T20:31:51+00:00",
       "stale": false
     },
     {
@@ -548,9 +548,9 @@
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T02:28:05+00:00",
+      "latest_entry_at": "2026-12-09T20:00:00+00:00",
       "stale": false
     }
   ],
@@ -1638,30 +1638,6 @@
       "players": []
     },
     {
-      "id": "84216a8ad4e196ac1b78",
-      "headline": "Brock Bowers is practicing, Maxx Crosby is not",
-      "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148480/raiders-news-practice-brock-bowers-imaxx-crosby",
-      "source_id": "news_sbn_lv",
-      "source": "Silver And Black Pride (SB Nation)",
-      "teams": [
-        "LV"
-      ],
-      "feed_description": "The Las Vegas Raiders returned to practice Wednesday after their bye week and in preparation of Sunday\u2019s home game against the Los Angeles Chargers with most of their injured players back on the field, but with a key piece unexpectedly missing. Leading the returning players was start tight end Brock Bowers. However, star defensive end [\u2026]",
-      "categories": [
-        "Las Vegas Raiders Injuries",
-        "Las Vegas Raiders News"
-      ],
-      "published_at": "2026-12-09T21:21:39+00:00",
-      "players": [
-        {
-          "id": "00-0039338",
-          "name": "Brock Bowers",
-          "team": "LV",
-          "position": "TE"
-        }
-      ]
-    },
-    {
       "id": "7ce8fa97bd0162ecb1ad",
       "headline": "Vikings-Patriots Final Injury Report",
       "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/102692/vikings-patriots-final-injury-report",
@@ -1966,6 +1942,30 @@
           "name": "Travis Hunter",
           "team": "JAX",
           "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "84216a8ad4e196ac1b78",
+      "headline": "Brock Bowers is practicing, Maxx Crosby is not",
+      "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148480/raiders-news-practice-brock-bowers-imaxx-crosby",
+      "source_id": "news_sbn_lv",
+      "source": "Silver And Black Pride (SB Nation)",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "The Las Vegas Raiders returned to practice Wednesday after their bye week and in preparation of Sunday\u2019s home game against the Los Angeles Chargers with most of their injured players back on the field, but with a key piece unexpectedly missing. Leading the returning players was start tight end Brock Bowers. However, star defensive end [\u2026]",
+      "categories": [
+        "Las Vegas Raiders Injuries",
+        "Las Vegas Raiders News"
+      ],
+      "published_at": "2026-12-09T19:57:51+00:00",
+      "players": [
+        {
+          "id": "00-0039338",
+          "name": "Brock Bowers",
+          "team": "LV",
+          "position": "TE"
         }
       ]
     },
