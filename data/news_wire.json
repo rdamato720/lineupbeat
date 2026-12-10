@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T18:57:50.728103+00:00",
+  "updated_at": "2026-12-10T19:01:31.723042+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T16:12:14+00:00",
+      "latest_entry_at": "2026-12-10T18:59:43+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T18:41:22+00:00",
+      "latest_entry_at": "2026-12-10T19:00:02+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T18:52:49+00:00",
+      "latest_entry_at": "2026-12-10T19:00:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T18:14:11+00:00",
+      "latest_entry_at": "2026-12-10T17:41:15+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-10T18:41:22+00:00",
+      "latest_entry_at": "2026-12-10T19:00:02+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T18:52:49+00:00",
+      "latest_entry_at": "2026-12-10T19:00:00+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T14:05:00+00:00",
+      "latest_entry_at": "2026-12-10T17:00:00+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T16:29:33+00:00",
+      "latest_entry_at": "2026-12-10T18:30:00+00:00",
       "stale": false
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T00:02:59+00:00",
+      "latest_entry_at": "2026-12-10T13:50:00+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T17:00:00+00:00",
+      "latest_entry_at": "2026-12-10T19:00:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T17:00:00+00:00",
+      "latest_entry_at": "2026-12-10T19:00:00+00:00",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-09T20:53:27+00:00",
+      "latest_entry_at": "2026-12-10T19:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,27 @@
     }
   ],
   "items": [
+    {
+      "id": "61335a444e86f96dfa89",
+      "headline": "Why David Montgomery May Have Played His Final Snap for the Texans",
+      "url": "https://www.si.com/nfl/texans/onsi/why-david-montgomery-may-have-played-his-final-snap-for-the-texans",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "Is this it for David Montgomery's time with the Houston Texans? Here's why it might be.",
+      "categories": [],
+      "published_at": "2026-12-10T19:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0035685",
+          "name": "David Montgomery",
+          "team": "HOU",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "1b82a284410ef59d5c43",
       "headline": "Detroit Lions Star RB Does Not Practice Thursday",
@@ -3946,33 +3967,6 @@
           "id": "00-0036410",
           "name": "Tee Higgins",
           "team": "CIN",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "3dc8286eca4e475b43da",
-      "headline": "Xavier Restrepo keeps defying NFL physics, and his career day makes a bigger Titans role impossible to ignore",
-      "url": "https://atozsports.com/nfl/tennessee-titans-news/xavier-restrepo-defying-nfl-physics-career-day-makes-bigger-titans-role-impossible-ignore/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "TEN"
-      ],
-      "feed_description": "On paper, Xavier Restrepo has no business working in the NFL. His coach's postgame praise and the numbers from his first 106 NFL snaps tell a very different story.",
-      "categories": [
-        "NFL",
-        "Tennessee Titans News",
-        "American Football",
-        "Cam Ward",
-        "Xavier Restrepo"
-      ],
-      "published_at": "2026-12-07T21:19:25+00:00",
-      "players": [
-        {
-          "id": "00-0040522",
-          "name": "Xavier Restrepo",
-          "team": "TEN",
           "position": "WR"
         }
       ]
