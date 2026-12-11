@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-10T23:00:59.606824+00:00",
+  "updated_at": "2026-12-11T01:00:55.598021+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T20:35:48+00:00",
+      "latest_entry_at": "2026-12-10T22:17:45+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:55:19+00:00",
+      "latest_entry_at": "2026-12-11T01:00:14+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:47:27+00:00",
+      "latest_entry_at": "2026-12-11T00:41:03+00:00",
       "stale": false
     },
     {
@@ -38,13 +38,13 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T19:57:49+00:00",
+      "latest_entry_at": "2026-12-10T23:20:04+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_ari",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-10T15:05:00+00:00",
       "stale": false
@@ -62,7 +62,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:01:52+00:00",
+      "latest_entry_at": "2026-12-10T23:08:26+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-10T19:55:35+00:00",
+      "latest_entry_at": "2026-12-10T23:15:22+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:11:15+00:00",
+      "latest_entry_at": "2026-12-11T00:51:31+00:00",
       "stale": false
     },
     {
@@ -148,9 +148,9 @@
     {
       "source_id": "news_official_jax",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:05:59+00:00",
+      "latest_entry_at": "2026-12-11T00:17:58+00:00",
       "stale": false
     },
     {
@@ -166,13 +166,13 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:35:00+00:00",
+      "latest_entry_at": "2026-12-10T23:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_lar",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-10T15:00:00+00:00",
       "stale": false
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:56:00+00:00",
+      "latest_entry_at": "2026-12-10T22:50:00+00:00",
       "stale": false
     },
     {
@@ -196,17 +196,17 @@
     {
       "source_id": "news_official_min",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T21:30:02+00:00",
+      "latest_entry_at": "2026-12-10T23:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_ne",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T21:00:00+00:00",
+      "latest_entry_at": "2026-12-10T23:45:53+00:00",
       "stale": false
     },
     {
@@ -244,17 +244,17 @@
     {
       "source_id": "news_official_pit",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:03:08+00:00",
+      "latest_entry_at": "2026-12-11T00:03:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 6,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:46:20+00:00",
+      "latest_entry_at": "2026-12-11T00:49:00+00:00",
       "stale": false
     },
     {
@@ -284,25 +284,25 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 7,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:55:19+00:00",
+      "latest_entry_at": "2026-12-11T01:00:14+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:47:27+00:00",
+      "latest_entry_at": "2026-12-11T00:41:03+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:03:45+00:00",
+      "latest_entry_at": "2026-12-11T00:30:00+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T21:23:45+00:00",
+      "latest_entry_at": "2026-12-11T00:25:22+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T15:49:13+00:00",
+      "latest_entry_at": "2026-12-10T23:10:18+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T16:13:50+00:00",
+      "latest_entry_at": "2026-12-11T00:21:12+00:00",
       "stale": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "source_id": "news_sbn_den",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T15:00:00+00:00",
+      "latest_entry_at": "2026-12-11T00:00:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T20:09:00+00:00",
+      "latest_entry_at": "2026-12-10T23:39:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T21:00:00+00:00",
+      "latest_entry_at": "2026-12-10T23:00:00+00:00",
       "stale": false
     },
     {
@@ -444,17 +444,17 @@
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-10T20:43:38+00:00",
+      "latest_entry_at": "2026-12-11T00:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-10T21:23:38+00:00",
+      "latest_entry_at": "2026-12-10T22:32:03+00:00",
       "stale": false
     },
     {
@@ -468,9 +468,9 @@
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T21:10:22+00:00",
+      "latest_entry_at": "2026-12-10T23:30:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T14:00:00+00:00",
+      "latest_entry_at": "2026-12-11T00:45:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T20:31:25+00:00",
+      "latest_entry_at": "2026-12-10T18:31:00+00:00",
       "stale": false
     },
     {
@@ -542,37 +542,391 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T21:01:00+00:00",
+      "latest_entry_at": "2026-12-10T22:57:10+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-10T19:34:57+00:00",
+      "latest_entry_at": "2026-12-11T00:59:29+00:00",
       "stale": false
     }
   ],
   "items": [
     {
-      "id": "fd190cb732e7c6b61684",
-      "headline": "Raiders-Chargers Week 14 Injury Report",
-      "url": "https://www.raiders.com/news/raiders-chargers-week-14-injury-report",
-      "source_id": "news_official_lv",
-      "source": "Las Vegas Raiders (official)",
+      "id": "273b4cee3cf44c2ca407",
+      "headline": "Week 14 Injury Report: Giants at Seahawks",
+      "url": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Official practice reports and injury designations going into the Seahawks\u2019 Week 14 game against the New York Giants.",
+      "categories": [
+        "News: Injury Report",
+        "category/News:",
+        "Homepage Hero",
+        "Homepage Top Headlines",
+        "New York Giants at Seattle Seahawks (2026-REG-14)",
+        "News: National Feature"
+      ],
+      "published_at": "2026-12-11T00:49:00+00:00",
+      "players": []
+    },
+    {
+      "id": "f5d6b85b3ad349ef5f39",
+      "headline": "Raiders Get More Good News on Thursday Injury Report",
+      "url": "https://www.si.com/nfl/raiders/onsi/las-vegas-get-more-good-news-thursday-injury-report",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
       "teams": [
         "LV"
       ],
-      "feed_description": "Take a look at the Raiders' injury report as the team prepares to face the Los Angeles Chargers.",
-      "categories": [
-        "Home Centerpiece",
-        "Home Latest Stories",
-        "News - Injury Report",
-        "Los Angeles Chargers at Las Vegas Raiders (2026-REG-14)"
-      ],
-      "published_at": "2026-12-10T22:56:00+00:00",
+      "feed_description": "The Las Vegas Raiders are still dealing with some injury-related issues, but things look alright heading into the Chargers matchup.",
+      "categories": [],
+      "published_at": "2026-12-11T00:46:19+00:00",
       "players": []
+    },
+    {
+      "id": "856551c23f8b2b0fa5b4",
+      "headline": "Las Vegas Raiders\u2019 Thursday injury report for matchup vs. Los Angeles Chargers has some alarming designations",
+      "url": "https://atozsports.com/nfl/las-vegas-raiders-news/thursday-injury-report-for-matchup-vs-los-angeles-chargers-maxx-crosby-brock-bowers/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "The Las Vegas Raiders come out of the bye week with several names on the injury report before hosting a divisional rival with playoff hopes on the line.",
+      "categories": [
+        "Las Vegas Raiders News",
+        "NFL",
+        "Brock Bowers",
+        "injury report",
+        "Klint Kubiak",
+        "Los Angeles Chargers",
+        "Maxx Crosby"
+      ],
+      "published_at": "2026-12-11T00:41:03+00:00",
+      "players": []
+    },
+    {
+      "id": "f71ff7cf61a60e12552a",
+      "headline": "Seahawks Injury Report Has Very Bad News on Quenton Nelson",
+      "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-has-very-bad-news-quenton-nelson",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "It could be simple load management, but for the moment, fans of the Seattle Seahawks must nervously anticipate the final injury report tomorrow.",
+      "categories": [],
+      "published_at": "2026-12-11T00:30:52+00:00",
+      "players": []
+    },
+    {
+      "id": "ab77e61cc861cc4d8b65",
+      "headline": "Patriots inactives today vs. Vikings on Thursday Night Football",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/146908/patriots-vs-vikings-inactives-nfl-week-14-thursday-night-football",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "With the exception of quarterback Drake Maye, who remains sidelined with a fractured fibula, the New England Patriots had cleared out their injury list heading into Thursday\u2019s game with the Minnesota Vikings. This means that all of their inactives would be healthy scratches. Among those, surprisingly, is wide receiver Kyle Williams. The former third-round draft [\u2026]",
+      "categories": [
+        "New England Patriots Injuries",
+        "New England Patriots News",
+        "New England Patriots Roster"
+      ],
+      "published_at": "2026-12-11T00:25:22+00:00",
+      "players": [
+        {
+          "id": "00-0039851",
+          "name": "Drake Maye",
+          "team": "NE",
+          "position": "QB"
+        },
+        {
+          "id": "00-0040131",
+          "name": "Kyle Williams",
+          "team": "NE",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "5e0c4149090dcc74cd36",
+      "headline": "Falcons Receive Concerning Kyle Pitts Injury Update Ahead of Browns Matchup",
+      "url": "https://www.si.com/nfl/falcons/onsi/falcons-receive-concerning-kyle-pitts-injury-update-ahead-of-browns-matchup",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "Atlanta Falcons tight end Kyle Pitts Sr. is in the midst of a disappointing 2026, and it could get worse before it gets better.",
+      "categories": [],
+      "published_at": "2026-12-11T00:22:36+00:00",
+      "players": [
+        {
+          "id": "00-0036970",
+          "name": "Kyle Pitts",
+          "team": "ATL",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "05520abb36d48bddb117",
+      "headline": "Seahawks-Giants Thursday injury report: Quenton Nelson downgraded, Michael Dickson still absent",
+      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/181941/seahawks-giants-thursday-injury-report-quenton-nelson-dnp-michael-dickson-absent",
+      "source_id": "news_sbn_sea",
+      "source": "Field Gulls (SB Nation)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "If the Seattle Seahawks\u2019 Wednesday injury report brought some welcome good news to the table, the report released Thursday was a disappointing return to reality. That starts with Seahawks\u2019 star guard Quenton Nelson, who was downgraded from limited on Wednesday to a non-participant with a knee injury on Thursday. Nelson made a notable impact in [\u2026]",
+      "categories": [
+        "Seattle Seahawks Injuries",
+        "Seattle Seahawks News"
+      ],
+      "published_at": "2026-12-11T00:21:06+00:00",
+      "players": []
+    },
+    {
+      "id": "ff775736ccc162a8d051",
+      "headline": "Thursday Quick Hits: Strange, Milum Clear Protocol",
+      "url": "https://www.jaguars.com/news/thursday-quick-hits-strange-milum-clear-protocol",
+      "source_id": "news_official_jax",
+      "source": "Jacksonville Jaguars (official)",
+      "teams": [
+        "JAX"
+      ],
+      "feed_description": "TE Brenton Strange, OL Wyatt Milum clear concussion protocol as the AFC South-leading Jaguars get positive news regarding multiple injured players \u2013 including WR Parker Washington and RB Bhayshul Tuten \u2013 as they prepare to play the AFC North-leading Pittsburgh Steelers at EverBank Stadium Monday",
+      "categories": [
+        "News - Jaguars News",
+        "Front Page Headline",
+        "News - Front Page Headline",
+        "News - Game Week",
+        "Pittsburgh Steelers at Jacksonville Jaguars (2026-REG-14)",
+        "Brenton Strange",
+        "Wyatt Milum"
+      ],
+      "published_at": "2026-12-11T00:17:58+00:00",
+      "players": [
+        {
+          "id": "00-0038606",
+          "name": "Parker Washington",
+          "team": "JAX",
+          "position": "WR"
+        },
+        {
+          "id": "00-0038935",
+          "name": "Brenton Strange",
+          "team": "JAX",
+          "position": "TE"
+        },
+        {
+          "id": "00-0040719",
+          "name": "Bhayshul Tuten",
+          "team": "JAX",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "d116b51f4af7850d2911",
+      "headline": "Projecting What a Potential Geno Smith-Jets Contract Extension Could Look Like in 2027",
+      "url": "https://www.si.com/nfl/jets/onsi/projecting-potential-geno-smith-jets-contract-extension-could-look-like-2027-01m9gpdswzre",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NYJ"
+      ],
+      "feed_description": "Geno Smith has been having one of his best seasons in his return to New York. If the Jets are to re-sign the veteran, here\u2019s what the contract might look like.",
+      "categories": [],
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0030565",
+          "name": "Geno Smith",
+          "team": "NYJ",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "08906edb66f0b5ad32a8",
+      "headline": "Patriots Week 14 Inactives vs. Vikings: Young WR Healthy Scratch, Key Defenders Return",
+      "url": "https://www.si.com/nfl/patriots/onsi/patriots-week-14-inactives-vs-vikings-young-wr-healthy-scratch-key-defenders-return",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "Here are the New England Patriots and Minnesota Vikings who won't be suiting up for their Week 14 matchup.",
+      "categories": [],
+      "published_at": "2026-12-10T23:51:15+00:00",
+      "players": []
+    },
+    {
+      "id": "d7c02d7965d769cb86cc",
+      "headline": "Week 14 Inactives: Vikings at Patriots",
+      "url": "https://www.patriots.com/news/week-14-inactives-vikings-at-patriots",
+      "source_id": "news_official_ne",
+      "source": "New England Patriots (official)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots and Minnesota Vikings announce the following inactive players ahead of their NFL Week 14 game on December 10, 2026.",
+      "categories": [
+        "Inactives",
+        "hp-article",
+        "hp-featured",
+        "Pregame-Content",
+        "Minnesota Vikings at New England Patriots (2026-REG-14)"
+      ],
+      "published_at": "2026-12-10T23:45:53+00:00",
+      "players": []
+    },
+    {
+      "id": "d9991791e33fe4ee32b6",
+      "headline": "Vikings at Patriots Inactives for Week 14 of 2026",
+      "url": "https://www.vikings.com/news/inactives-patriots-week-14-2026",
+      "source_id": "news_official_min",
+      "source": "Minnesota Vikings (official)",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "",
+      "categories": [
+        "Inactives",
+        "News - Team",
+        "News - Index",
+        "vikings-at-patriots-2026-reg-14",
+        "Minnesota Vikings at New England Patriots (2026-REG-14)"
+      ],
+      "published_at": "2026-12-10T23:45:00+00:00",
+      "players": []
+    },
+    {
+      "id": "32f444ae5026037773e8",
+      "headline": "Jaguars-Steelers Injury Report: Brenton Strange's Return Isn't the Only Good News",
+      "url": "https://www.si.com/nfl/jaguars/onsi/jacksonville-steelers-injury-report-brenton-strange-s-return-isn-t-the-only-good-news",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "JAX"
+      ],
+      "feed_description": "The Jacksonville Jaguars' first injury report of the week brought plenty of good news, including the return of tight end Brenton Strange.",
+      "categories": [],
+      "published_at": "2026-12-10T23:08:51+00:00",
+      "players": [
+        {
+          "id": "00-0038935",
+          "name": "Brenton Strange",
+          "team": "JAX",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "e6cb2a9954ea8418b9ae",
+      "headline": "Settling into the new normal",
+      "url": "https://www.steelers.com/news/settling-into-the-new-normal",
+      "source_id": "news_official_pit",
+      "source": "Pittsburgh Steelers (official)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "From reverse psychology to the dynamics of being the starter, Steelers QB Mason Rudolph is on point",
+      "categories": [
+        "Quarterback - Weekday Article",
+        "Non-Sponsored",
+        "Brian Batko Content",
+        "Featured",
+        "Sights and Sounds"
+      ],
+      "published_at": "2026-12-10T23:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0034771",
+          "name": "Mason Rudolph",
+          "team": "PIT",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "3a313ccb31e7c218f99f",
+      "headline": "Eagles Injury Report: Riq Woolen among 3 cornerbacks missing from practice",
+      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193212/eagles-injury-report-riq-woolen-among-3-cornerbacks-missing-from-practice",
+      "source_id": "news_sbn_phi",
+      "source": "Bleeding Green Nation (SB Nation)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "The Philadelphia Eagles issued their second official injury report of the week on Thursday in advance of their Week 14 game against the Indianapolis Colts. The Eagles listed five players under DID NOT PARTICIPATE: Dallas Goedert, Riq Woolen, Jonathan Jones, Kelee Ringo, and Jeremiah Trotter Jr. These players are tracking to miss Sunday\u2019s game after [\u2026]",
+      "categories": [
+        "Philadelphia Eagles injuries"
+      ],
+      "published_at": "2026-12-10T22:58:23+00:00",
+      "players": [
+        {
+          "id": "00-0034351",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "f26510fa2169e27bb4d7",
+      "headline": "Broncos vs. Jets practice participation report: Thursday",
+      "url": "https://www.milehighreport.com/denver-broncos-injuries/195135/broncos-vs-jets-practice-participation-report-thursday",
+      "source_id": "news_sbn_den",
+      "source": "Mile High Report (SB Nation)",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "The Denver Broncos waived wide receiver Lil\u2019Jordan Humphrey today with the hopes that he\u2019ll be able to sign back to their practice squad. This likely means defensive lineman Eyioma Uwazurike will return to the active roster after being designated to return from injured reserve this week. The team is as healthy as it can be [\u2026]",
+      "categories": [
+        "Denver Broncos Injuries"
+      ],
+      "published_at": "2026-12-10T22:57:39+00:00",
+      "players": [
+        {
+          "id": "00-0035406",
+          "name": "Lil'Jordan Humphrey",
+          "team": "DEN",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "daf6d16fbfaa82935474",
+      "headline": "There was one notable difference in the 49ers\u2019 injury report",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167067/there-was-one-notable-difference-in-the-49ers-injury-report",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The San Francisco 49ers injury report for Thursday is out. After earning his first veteran\u2019s day off since we can remember, Fred Warner returned to practice. The same is true for his running mate Dre Greenlaw, left tackle Trent Williams, and running back Christian McCaffrey. One other change came from Wednesday\u2019s injury report. Wide receiver [\u2026]",
+      "categories": [
+        "San Francisco 49ers Injuries"
+      ],
+      "published_at": "2026-12-10T22:57:10+00:00",
+      "players": [
+        {
+          "id": "00-0033280",
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "position": "RB"
+        }
+      ]
     },
     {
       "id": "f335780d12d007d0f0d0",
@@ -594,6 +948,25 @@
           "position": "RB"
         }
       ]
+    },
+    {
+      "id": "fd190cb732e7c6b61684",
+      "headline": "Raiders-Chargers Week 14 Injury Report",
+      "url": "https://www.raiders.com/news/raiders-chargers-week-14-injury-report",
+      "source_id": "news_official_lv",
+      "source": "Las Vegas Raiders (official)",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "Take a look at the Raiders' injury report as the team prepares to face the Los Angeles Chargers.",
+      "categories": [
+        "Home Centerpiece",
+        "Home Latest Stories",
+        "News - Injury Report",
+        "Los Angeles Chargers at Las Vegas Raiders (2026-REG-14)"
+      ],
+      "published_at": "2026-12-10T22:50:00+00:00",
+      "players": []
     },
     {
       "id": "6c91519d6ca34e115461",
@@ -641,6 +1014,29 @@
       ]
     },
     {
+      "id": "af6504d8bf2d433169cf",
+      "headline": "Jayden Daniels has no limitations with ankle, must elevate Commanders",
+      "url": "https://www.hogshaven.com/washington-commanders-news/461357/jayden-daniels-has-no-limitations-with-ankle-must-elevate-commanders",
+      "source_id": "news_sbn_was",
+      "source": "Hogs Haven (SB Nation)",
+      "teams": [
+        "WAS"
+      ],
+      "feed_description": "Jayden Daniels\u2019 health was a major concern coming out of that Week 13 loss to the Tennessee Titans. The third-year Commanders quarterback left that game with an ankle injury, returned for a bit but couldn\u2019t stay. Daniels went back into the locker room two series late for a different tape technique, pleading with the trainers [\u2026]",
+      "categories": [
+        "Washington Commanders News"
+      ],
+      "published_at": "2026-12-10T22:32:03+00:00",
+      "players": [
+        {
+          "id": "00-0039910",
+          "name": "Jayden Daniels",
+          "team": "WAS",
+          "position": "QB"
+        }
+      ]
+    },
+    {
       "id": "e8e0fda5a9a2410cbe1b",
       "headline": "Kansas City Chiefs\u2019 second injury report for Week 14 vs. Cincinnati Bengals has the offensive line the healthiest it has been for weeks",
       "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-second-injury-report-week-14-bengals-thursday/",
@@ -677,6 +1073,25 @@
       ],
       "feed_description": "The Indianapolis Colts' availability for their first post-bye week matchup is coming into shape.",
       "categories": [],
+      "published_at": "2026-12-10T22:15:00+00:00",
+      "players": []
+    },
+    {
+      "id": "312f952ae3b0d364b8b4",
+      "headline": "Colts vs. Eagles Injury Report",
+      "url": "https://www.philadelphiaeagles.com/news/colts-vs-eagles-injury-report-2026-nfl-week-14-jeremiah-trotter-jr-riq-woolen-dallas-goedert",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Linebacker Jeremiah Trotter Jr. remains in the concussion protocol ahead of Sunday's matchup against the Colts.",
+      "categories": [
+        "Injury Report",
+        "2026 Week 14 vs. Colts",
+        "All News-archived",
+        "NFL.com Feature"
+      ],
       "published_at": "2026-12-10T22:15:00+00:00",
       "players": []
     },
@@ -764,7 +1179,7 @@
         "Clifton Brown",
         "Trey Hendrickson",
         "inline-news",
-        "Homepage Centerpiece"
+        "Homepage Latest Headlines"
       ],
       "published_at": "2026-12-10T22:01:52+00:00",
       "players": [
@@ -1799,27 +2214,6 @@
       ]
     },
     {
-      "id": "273b4cee3cf44c2ca407",
-      "headline": "Week 14 Injury Report: Giants at Seahawks",
-      "url": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks",
-      "source_id": "news_official_sea",
-      "source": "Seattle Seahawks (official)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "Official practice reports and injury designations going into the Seahawks\u2019 Week 14 game against the New York Giants.",
-      "categories": [
-        "News: Injury Report",
-        "category/News:",
-        "Homepage Hero",
-        "Homepage Top Headlines",
-        "New York Giants at Seattle Seahawks (2026-REG-14)",
-        "News: National Feature"
-      ],
-      "published_at": "2026-12-10T02:49:44+00:00",
-      "players": []
-    },
-    {
       "id": "97833d0ef9565ceb9442",
       "headline": "Seahawks Injury Report is Short, but Concern On Emanuel Wilson",
       "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-short-concern-emanuel-wilson",
@@ -2448,25 +2842,6 @@
           "position": "WR"
         }
       ]
-    },
-    {
-      "id": "312f952ae3b0d364b8b4",
-      "headline": "Colts vs. Eagles Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/colts-vs-eagles-injury-report-2026-nfl-week-14-jeremiah-trotter-jr-riq-woolen-dallas-goedert",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The Eagles held a walkthrough on Wednesday ahead of their matchup with the Indianapolis Colts.",
-      "categories": [
-        "Injury Report",
-        "2026 Week 14 vs. Colts",
-        "All News-archived",
-        "NFL.com Feature"
-      ],
-      "published_at": "2026-12-09T22:19:33+00:00",
-      "players": []
     },
     {
       "id": "bed71299a9c05bd66d32",
@@ -3520,420 +3895,6 @@
           "position": "QB"
         }
       ]
-    },
-    {
-      "id": "fa6869f573c846f60d2f",
-      "headline": "Patriots vs. Vikings Tuesday injury report: Seven limited, Tommy DeVito among the full participants",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/146665/patriots-vs-vikings-tuesday-injury-report-seven-limited-tommy-devito-full-participant",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots continued work on the Minnesota Vikings with seven limited participants. Fullback Reggie Gilliam, wide receiver DeMario Douglas, offensive tackle Morgan Moses, defensive tackle Christian Barmore, linebacker Christian Elliss and cornerbacks Carlton Davis III and Charles Woods stayed in the partial group for Tuesday\u2019s walkthrough practice. But quarterback Tommy DeVito was a [\u2026]",
-      "categories": [
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-09T00:29:58+00:00",
-      "players": [
-        {
-          "id": "00-0036187",
-          "name": "Reggie Gilliam",
-          "team": "NE",
-          "position": "RB"
-        },
-        {
-          "id": "00-0038476",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "position": "QB"
-        },
-        {
-          "id": "00-0038621",
-          "name": "DeMario Douglas",
-          "team": "NE",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "59b4c3a53936d829e279",
-      "headline": "Final Vikings at Patriots Injury Report for Week 14 of 2026",
-      "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season",
-      "source_id": "news_official_min",
-      "source": "Minnesota Vikings (official)",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "",
-      "categories": [
-        "Injury Report",
-        "News - Injury Report",
-        "News - Index",
-        "News - Team",
-        "vikings-at-patriots-2026-reg-14",
-        "Minnesota Vikings at New England Patriots (2026-REG-14)"
-      ],
-      "published_at": "2026-12-08T23:45:00+00:00",
-      "players": []
-    },
-    {
-      "id": "4225a9edba2975904614",
-      "headline": "What Eagles Re-Signing Carson Steele Means About RB Room the Rest of the Season",
-      "url": "https://www.si.com/nfl/eagles/onsi/what-eagles-re-signing-carson-steele-means-about-rb-room-the-rest-of-the-season-01m9bry1tdbr",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Carsone Steele is back with the Eagles' practice squad. Here's what the veteran RB's return could mean for the backfield down the stretch.",
-      "categories": [],
-      "published_at": "2026-12-08T22:52:20+00:00",
-      "players": [
-        {
-          "id": "00-0039325",
-          "name": "Carson Steele",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "3c0db357d29ecad0489a",
-      "headline": "NFL insider offers spark of \u2018belief\u2019 for the Cincinnati Bengals to return to normalcy against the Kansas City Chiefs",
-      "url": "https://atozsports.com/nfl/cincinnati-bengals-news/ian-rapoport-belief-tee-higgins-will-play-against-chiefs/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "The Cincinnati Bengals have been without wide receiver Tee Higgins for the last two weeks due to a tight hamstring. Hope is alive for his absence to end this weekend according to NFL insider Ian Rapoport.",
-      "categories": [
-        "Cincinnati Bengals News",
-        "Cincinnati Bengals",
-        "Tee Higgins",
-        "Zac Taylor"
-      ],
-      "published_at": "2026-12-08T22:50:02+00:00",
-      "players": [
-        {
-          "id": "00-0036410",
-          "name": "Tee Higgins",
-          "team": "CIN",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "fb969f48ea745e16d279",
-      "headline": "Seahawks work out two running backs, including Joe Mixon again",
-      "url": "https://www.fieldgulls.com/seattle-seahawks-news/181789/seahawks-work-out-two-running-backs-including-joe-mixon-again-nfl-news",
-      "source_id": "news_sbn_sea",
-      "source": "Field Gulls (SB Nation)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The running back position has been anything but stable for the Seattle Seahawks this season, and the carousel has shown no signs of slowing down. After rookie Jadarian Price tore his ACL last week, the Seahawks were once again left with little depth, only two healthy running backs on the 53-man roster. Their solution to [\u2026]",
-      "categories": [
-        "Seattle Seahawks News"
-      ],
-      "published_at": "2026-12-08T22:20:37+00:00",
-      "players": [
-        {
-          "id": "00-0041512",
-          "name": "Jadarian Price",
-          "team": "SEA",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "b6f2f3007e8d5f00967e",
-      "headline": "Colts claim T Easton Kilty off waivers from New Orleans Saints, waive WR Nick Westbrook-Ikhine",
-      "url": "https://www.colts.com/news/colts-claim-t-easton-kilty-off-waivers-from-new-orleans-saints-waive-wr-nick-westbrook-ikhine",
-      "source_id": "news_official_ind",
-      "source": "Indianapolis Colts (official)",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "The Colts made the roster move on Tuesday.",
-      "categories": [
-        "Roster Moves",
-        "Featured News",
-        "Featured"
-      ],
-      "published_at": "2026-12-08T21:35:31+00:00",
-      "players": [
-        {
-          "id": "00-0036182",
-          "name": "Nick Westbrook-Ikhine",
-          "team": "IND",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "6b9742f6425137de3272",
-      "headline": "Eagles roster news: Carson Steele is back, Gabe Hall waived",
-      "url": "https://www.bleedinggreennation.com/news/193048/eagles-roster-news-carson-steele-is-back-gabe-hall-waived",
-      "source_id": "news_sbn_phi",
-      "source": "Bleeding Green Nation (SB Nation)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The Philadelphia Eagles officially announced three transactions on Tuesday afternoon. Here\u2019s an overview: Let\u2019s sort through this news on a player-by-player basis. GABE HALL Hall spent most of the Eagles\u2019 season on the practice squad before the team temporarily elevated him for their matchup against the Pittsburgh Steelers. Hall notched his first career sack on [\u2026]",
-      "categories": [
-        "Philadelphia Eagles News"
-      ],
-      "published_at": "2026-12-08T21:32:54+00:00",
-      "players": [
-        {
-          "id": "00-0039325",
-          "name": "Carson Steele",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "d9b8610a3e17d669e611",
-      "headline": "Eagles sign RB Carson Steele to the practice squad",
-      "url": "https://www.philadelphiaeagles.com/news/eagles-sign-rb-carson-steele-to-the-practice-squad-week-14",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The team has also waived DT Gabe Hall from the active roster and released WR Justin Shorter from the practice squad.",
-      "categories": [
-        "All News-archived",
-        "Team Roster Content",
-        "NFL.com Feature",
-        "2026 Week 14 vs. Colts",
-        "Carson Steele",
-        "Gabe Hall",
-        "Justin Shorter"
-      ],
-      "published_at": "2026-12-08T21:23:56+00:00",
-      "players": [
-        {
-          "id": "00-0039325",
-          "name": "Carson Steele",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "67d48ada463b582c82dc",
-      "headline": "Dolphins make roster moves",
-      "url": "https://www.miamidolphins.com/news/dolphins-make-roster-moves-x0410",
-      "source_id": "news_official_mia",
-      "source": "Miami Dolphins (official)",
-      "teams": [
-        "MIA"
-      ],
-      "feed_description": "The Miami Dolphins announced today that they have signed inside linebacker Liam Anderson and edge Max Llewellyn to the active roster off the practice squad and placed cornerback Chris Johnson, edge Rodney McGraw, punter Bradley Pinion and tight end Seydou Traore on the injured reserve list.",
-      "categories": [
-        "Written Content - Latest Stories",
-        "Content - Feature",
-        "Written Content - Press Release",
-        "Content - Latest Content",
-        "Chicago Bears at Miami Dolphins (2026-REG-14)"
-      ],
-      "published_at": "2026-12-08T21:08:34+00:00",
-      "players": [
-        {
-          "id": "00-0041579",
-          "name": "Seydou Traore",
-          "team": "MIA",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "34f9eab7d85cccca8508",
-      "headline": "The Bears' Extension Decision on Rome Odunze is Getting Easier",
-      "url": "https://www.si.com/nfl/bears/onsi/bears-rome-odunze-contract-extension",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "Rome Odunze is playing his best football with just weeks to go before he becomes eligible for a contract extension.",
-      "categories": [],
-      "published_at": "2026-12-08T20:32:04+00:00",
-      "players": [
-        {
-          "id": "00-0039919",
-          "name": "Rome Odunze",
-          "team": "CHI",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "4183849dbe9ccc68a1ca",
-      "headline": "ESPN sends Emeka Egbuka a strong message about his immediate future with the Buccaneers and it can lead to good things if it happens",
-      "url": "https://atozsports.com/nfl/tampa-bay-buccaneers-news/espn-sends-emeka-egbuka-a-strong-message-about-his-immediate-future-with-the-buccaneers-and-it-can-lead-to-good-things-if-it-happens/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "TB"
-      ],
-      "feed_description": "The Buccaneers passing attack is showing signs of life and Emeka Egbuka is a big reason why.",
-      "categories": [
-        "Tampa Bay Buccaneers News",
-        "American Football",
-        "Baker Mayfield",
-        "Emeka Egbuka",
-        "espn"
-      ],
-      "published_at": "2026-12-08T20:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0040129",
-          "name": "Emeka Egbuka",
-          "team": "TB",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "065ac052f0026871326d",
-      "headline": "Mike Evans Sounds Off on his Decision to Sign with the 49ers",
-      "url": "https://www.si.com/nfl/49ers/onsi/mike-evans-sounds-off-decision-sign-49ers",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "San Francisco 49ers wide receiver Mike Evans believes he made the right choice to join the franchise this season.",
-      "categories": [],
-      "published_at": "2026-12-08T18:00:01+00:00",
-      "players": [
-        {
-          "id": "00-0031408",
-          "name": "Mike Evans",
-          "team": "SF",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "6f0d225fff9c4e442d11",
-      "headline": "Falcons Hope for Spark vs. Browns from 39-Year-Old Andy Dalton",
-      "url": "https://www.si.com/nfl/falcons/onsi/falcons-hope-for-spark-vs-browns-from-39-year-old-andy-dalton",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "The Atlanta Falcons turn to another quarterback on Sunday after Michael Penix Jr. was ruled out for the game against the Cleveland Browns.",
-      "categories": [],
-      "published_at": "2026-12-08T17:57:10+00:00",
-      "players": [
-        {
-          "id": "00-0039917",
-          "name": "Michael Penix Jr.",
-          "team": "ATL",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "1650fbd87c321fd11262",
-      "headline": "Cardinals Reveal Major Carson Beck, Jeremiyah Love Injury Updates",
-      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-reveal-major-carson-beck-jeremiyah-love-injury-updates",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "Where things stand with Arizona's top two rookies entering the bye week.",
-      "categories": [],
-      "published_at": "2026-12-08T16:14:18+00:00",
-      "players": [
-        {
-          "id": "00-0041027",
-          "name": "Jeremiyah Love",
-          "team": "ARI",
-          "position": "RB"
-        },
-        {
-          "id": "00-0041561",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "7a54bf192d55d6d37603",
-      "headline": "Bucs' Release Week 14 Depth Chart: Bucky Irving Shoulders Full Load",
-      "url": "https://www.buccaneers.com/news/bucs-release-week-14-depth-chart-bucky-irving-shoulders-full-load",
-      "source_id": "news_official_tb",
-      "source": "Tampa Bay Buccaneers (official)",
-      "teams": [
-        "TB"
-      ],
-      "feed_description": "With Kenny Gainwell on injured reserve, RB Bucky Irving played 80% of the Buccaneers' offensive snaps on Sunday against the Chargers, with Josh Williams offering the only relief on some third downs",
-      "categories": [
-        "Featured",
-        "Depth Chart Story",
-        "Week 14 2026 Ravens"
-      ],
-      "published_at": "2026-12-08T15:45:00+00:00",
-      "players": [
-        {
-          "id": "00-0039361",
-          "name": "Bucky Irving",
-          "team": "TB",
-          "position": "RB"
-        },
-        {
-          "id": "00-0040429",
-          "name": "Josh Williams",
-          "team": "TB",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "ed7f1fb669985d896dff",
-      "headline": "Will Colston Loveland Return in Week 14? Latest Injury Update on Chicago Bears TE",
-      "url": "https://www.si.com/nfl/bears/onsi/colston-loveland-return-week-14-injury-update-chicago-bears",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "Here's what we know about Chicago Bears tight end Colston Loveland's chances of returning in Week 14 against the Miami Dolphins.",
-      "categories": [],
-      "published_at": "2026-12-08T15:21:04+00:00",
-      "players": [
-        {
-          "id": "00-0040126",
-          "name": "Colston Loveland",
-          "team": "CHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "c4c63bd6280babeeb430",
-      "headline": "Breaking Down Initial Vikings Week 14 Injury Report: Van Ginkel Among Concerns Ahead of TNF vs. Patriots",
-      "url": "https://www.si.com/nfl/vikings/onsi/breaking-down-initial-vikings-week-14-injury-report-van-ginkel-among-concerns-tnf-vs-patriots-01m99m79pcsa",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "It's time to break down the Vikings' latest injury situation as they head into Thursday Night Football vs. the Patriots in Week 14.",
-      "categories": [],
-      "published_at": "2026-12-08T14:44:17+00:00",
-      "players": []
     }
   ]
 }
