@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T17:00:57.897362+00:00",
+  "updated_at": "2026-12-11T19:00:54.165461+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T08:19:17+00:00",
+      "latest_entry_at": "2026-12-11T17:10:58+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T17:00:03+00:00",
+      "latest_entry_at": "2026-12-11T18:45:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T17:00:00+00:00",
+      "latest_entry_at": "2026-12-11T18:54:55+00:00",
       "stale": false
     },
     {
@@ -38,13 +38,13 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:40:25+00:00",
+      "latest_entry_at": "2026-12-11T18:08:58+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_ari",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
       "latest_entry_at": "2026-12-10T15:05:00+00:00",
       "stale": false
@@ -52,9 +52,9 @@
     {
       "source_id": "news_official_atl",
       "ok": true,
-      "eligible": 8,
+      "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:22:04+00:00",
+      "latest_entry_at": "2026-12-11T18:06:42+00:00",
       "stale": false
     },
     {
@@ -62,23 +62,23 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:26:49+00:00",
+      "latest_entry_at": "2026-12-11T18:47:07+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_buf",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T13:00:38+00:00",
+      "latest_entry_at": "2026-12-11T18:24:55+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_car",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-11T15:35:48+00:00",
+      "latest_entry_at": "2026-12-11T18:16:13+00:00",
       "stale": false
     },
     {
@@ -142,7 +142,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-11T15:15:00+00:00",
+      "latest_entry_at": "2026-12-11T18:12:16+00:00",
       "stale": false
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-11T02:33:02+00:00",
+      "latest_entry_at": "2026-12-11T17:00:02+00:00",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T01:30:00+00:00",
+      "latest_entry_at": "2026-12-11T18:15:14+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:55:00+00:00",
+      "latest_entry_at": "2026-12-11T18:41:00+00:00",
       "stale": false
     },
     {
@@ -230,7 +230,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T20:15:00+00:00",
+      "latest_entry_at": "2026-12-11T21:30:00+00:00",
       "stale": false
     },
     {
@@ -246,7 +246,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:28:23+00:00",
+      "latest_entry_at": "2026-12-11T18:30:00+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-11T05:03:45+00:00",
+      "latest_entry_at": "2026-12-11T18:39:36+00:00",
       "stale": false
     },
     {
@@ -270,7 +270,7 @@
       "ok": true,
       "eligible": 10,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:19:00+00:00",
+      "latest_entry_at": "2026-12-11T19:30:00+00:00",
       "stale": false
     },
     {
@@ -278,23 +278,23 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T22:13:41+00:00",
+      "latest_entry_at": "2026-12-11T17:35:55+00:00",
       "stale": false
     },
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T17:00:03+00:00",
+      "latest_entry_at": "2026-12-11T18:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-11T17:00:00+00:00",
+      "latest_entry_at": "2026-12-11T18:54:55+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:16:01+00:00",
+      "latest_entry_at": "2026-12-11T18:30:00+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T12:00:00+00:00",
+      "latest_entry_at": "2026-12-11T16:09:27+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T03:12:05+00:00",
+      "latest_entry_at": "2026-12-11T17:00:00+00:00",
       "stale": false
     },
     {
@@ -348,9 +348,9 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T15:29:50+00:00",
+      "latest_entry_at": "2026-12-11T18:23:26+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T12:00:00+00:00",
+      "latest_entry_at": "2026-12-11T13:00:00+00:00",
       "stale": false
     },
     {
@@ -374,7 +374,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-11T13:00:00+00:00",
+      "latest_entry_at": "2026-12-11T14:00:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T00:21:12+00:00",
+      "latest_entry_at": "2026-12-11T14:53:10+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:36:34+00:00",
+      "latest_entry_at": "2026-12-11T03:17:09+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T11:00:00+00:00",
+      "latest_entry_at": "2026-12-11T16:14:52+00:00",
       "stale": false
     },
     {
@@ -406,15 +406,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:00:00+00:00",
+      "latest_entry_at": "2026-12-11T17:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lv",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-10T23:39:00+00:00",
+      "latest_entry_at": "2026-12-11T18:01:00+00:00",
       "stale": false
     },
     {
@@ -422,39 +422,39 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:50:00+00:00",
+      "latest_entry_at": "2026-12-11T16:56:42+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_dal",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T12:00:00+00:00",
+      "latest_entry_at": "2026-12-11T18:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T13:49:37+00:00",
+      "latest_entry_at": "2026-12-11T17:15:36+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T00:45:00+00:00",
+      "latest_entry_at": "2026-12-11T16:40:51+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 2,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T05:00:00+00:00",
+      "latest_entry_at": "2026-12-11T18:00:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T13:00:00+00:00",
+      "latest_entry_at": "2026-12-11T04:45:34+00:00",
       "stale": false
     },
     {
@@ -470,15 +470,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:30:00+00:00",
+      "latest_entry_at": "2026-12-11T15:10:55+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_gb",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:27:07+00:00",
+      "latest_entry_at": "2026-12-11T17:30:00+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T13:00:00+00:00",
+      "latest_entry_at": "2026-12-11T16:00:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:00:00+00:00",
+      "latest_entry_at": "2026-12-10T20:25:00+00:00",
       "stale": false
     },
     {
@@ -524,9 +524,9 @@
     {
       "source_id": "news_sbn_ari",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T12:00:00+00:00",
+      "latest_entry_at": "2026-12-11T18:53:31+00:00",
       "stale": false
     },
     {
@@ -534,27 +534,290 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:40:48+00:00",
+      "latest_entry_at": "2026-12-11T17:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:30:00+00:00",
+      "latest_entry_at": "2026-12-11T02:01:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:00:00+00:00",
+      "latest_entry_at": "2026-12-11T00:59:29+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "374e4c83cb851d7b89c3",
+      "headline": "Latest J.J. McCarthy report has a wild element that gives credence why the Vikings moved on",
+      "url": "https://atozsports.com/nfl/minnesota-vikings-news/latest-j-j-mccarthy-report-has-a-wild-element-that-gives-credence-why-the-vikings-moved-on/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "When you are supposed to be the starting quarterback of an NFL franchise, certain things are expected of you.",
+      "categories": [
+        "Minnesota Vikings News",
+        "NFL",
+        "J.J. McCarthy",
+        "Kevin O'Connell",
+        "Minnesota Vikings",
+        "New York Giants"
+      ],
+      "published_at": "2026-12-11T18:54:55+00:00",
+      "players": [
+        {
+          "id": "00-0039923",
+          "name": "J.J. McCarthy",
+          "team": "MIN",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "949815ebd2bfc3b0750d",
+      "headline": "John Harbaugh delivers injury update on Malik Nabers and 3 other Giants ahead of massive Seahawks matchup",
+      "url": "https://atozsports.com/nfl/new-york-giants-news/injury-update-week-14-seahawks-malik-nabers-cam-skattebo/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "The New York Giants face the defending champion Seattle Seahawks in one of their biggest games of the season. And Friday's injury report carried more weight than usual.",
+      "categories": [
+        "New York Giants News",
+        "American Football",
+        "Malik Nabers",
+        "New York Giants"
+      ],
+      "published_at": "2026-12-11T18:46:10+00:00",
+      "players": [
+        {
+          "id": "00-0039337",
+          "name": "Malik Nabers",
+          "team": "NYG",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "98d5e879566279aa3fb8",
+      "headline": "Packers Friday Practice Update: Tale of Two Edge Rushers Trending Opposite Ways",
+      "url": "https://www.si.com/nfl/packers/onsi/packers-friday-practice-update-tale-of-two-edge-rushers-trending-opposite",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "Straight from the practice field, here is the big news as the Green Bay Packers get ready to play the Buffalo Bills on Sunday night.",
+      "categories": [],
+      "published_at": "2026-12-11T18:26:39+00:00",
+      "players": []
+    },
+    {
+      "id": "9bccbb39d2bb55a1417b",
+      "headline": "Buffalo Bills injury report vs. Packers | Week 14",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-packers-week-14",
+      "source_id": "news_official_buf",
+      "source": "Buffalo Bills (official)",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "Joe Brady declares Greg Rousseau's game status vs. Packers",
+      "categories": [
+        "INJURY REPORT"
+      ],
+      "published_at": "2026-12-11T18:24:55+00:00",
+      "players": []
+    },
+    {
+      "id": "cc9b1b074da0447483a6",
+      "headline": "Three takeaways from Friday, including Ikem Ekwonu getting closer, injury updates, and more",
+      "url": "https://www.panthers.com/news/three-takeaways-from-friday-including-ikem-ekwonu-getting-closer-injury-updates-and-more-darren-waller-jonathon-brooks",
+      "source_id": "news_official_car",
+      "source": "Carolina Panthers (official)",
+      "teams": [
+        "CAR"
+      ],
+      "feed_description": "Dave Canales said the left tackle would not be activated this week, but had a good week of practice and is making positive steps. Plus more on Darren Waller's condition, and how Jonathon Brooks' role could develop.",
+      "categories": [
+        "Latest News",
+        "App News",
+        "Jonathon Brooks",
+        "Ikem Ekwonu",
+        "New Orleans Saints at Carolina Panthers (2026-REG-14)"
+      ],
+      "published_at": "2026-12-11T18:16:13+00:00",
+      "players": [
+        {
+          "id": "00-0039344",
+          "name": "Jonathon Brooks",
+          "team": "CAR",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "b7949949933253487e0f",
+      "headline": "Latest J.J. McCarthy report further explains why Vikings chose to move on, but it raises a much different question",
+      "url": "https://atozsports.com/nfl/minnesota-vikings-news/latest-j-j-mccarthy-report-further-explains-why-vikings-chose-to-move-on-but-it-raises-a-much-different-question/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "If the Minnesota Vikings knew all of this about J.J. McCarthy, why did they go into 2025 with him as the unquestioned starter?",
+      "categories": [
+        "Minnesota Vikings News",
+        "NFL",
+        "J.J. McCarthy",
+        "Kevin O'Connell",
+        "Minnesota Vikings",
+        "New York Giants"
+      ],
+      "published_at": "2026-12-11T18:13:02+00:00",
+      "players": [
+        {
+          "id": "00-0039923",
+          "name": "J.J. McCarthy",
+          "team": "MIN",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "00196ee62192f50134c5",
+      "headline": "Falcons injury report: DL Gervon Dexter, TE Kyle Pitts among 5 players who are questionable vs. Browns",
+      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-gervon-dexter-kyle-pitts-browns",
+      "source_id": "news_official_atl",
+      "source": "Atlanta Falcons (official)",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "Atlanta has ruled out three players for Sunday's game, including defensive lineman LaCale London.",
+      "categories": [
+        "News",
+        "Emory Injury Report",
+        "Kyle Pitts",
+        "LaCale London",
+        "Gervon Dexter Sr.",
+        "Jahan Dotson",
+        "Samson Ebukam",
+        "Will McFadden"
+      ],
+      "published_at": "2026-12-11T18:06:42+00:00",
+      "players": [
+        {
+          "id": "00-0036970",
+          "name": "Kyle Pitts",
+          "team": "ATL",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "de0e3152b3a32a5f546c",
+      "headline": "Tank Dell Eases Texans' Injury Concerns Ahead of Commanders Game",
+      "url": "https://www.si.com/nfl/texans/onsi/tank-dell-eases-texans-injury-concerns-ahead-of-commanders-game",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans got good news on their playmaking wideout heading into Week 14.",
+      "categories": [],
+      "published_at": "2026-12-11T18:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0038977",
+          "name": "Tank Dell",
+          "team": "HOU",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "9aae6f896270711bbe71",
+      "headline": "George Pickens, Joey Porter Jr. headline Cowboys 2027 pending free agents",
+      "url": "https://www.bloggingtheboys.com/dallas-cowboys-roster/229750/george-pickens-joey-porter-jr-free-agent-list-2027",
+      "source_id": "news_sbn_dal",
+      "source": "Blogging The Boys (SB Nation)",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "Typically, when the Dallas Cowboys bye week rolls around it\u2019s a time best spent resting up and recuperating in preparation for the remainder of the season. This year is different. Due to the abysmally bad defensive play this season, the Cowboys should already be starting preparations for the future and in all that encompasses. There\u2019s [\u2026]",
+      "categories": [
+        "Dallas Cowboys Free Agency",
+        "Dallas Cowboys Roster"
+      ],
+      "published_at": "2026-12-11T18:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0037247",
+          "name": "George Pickens",
+          "team": "DAL",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "11b1a3714ac0d6dcb091",
+      "headline": "Dan Quinn\u2019s cautious approach for Brandon Aiyuk\u2019s Commanders debut",
+      "url": "https://www.hogshaven.com/pressers/461364/dan-quinns-cautious-approach-brandon-aiyuks-commanders-debut",
+      "source_id": "news_sbn_was",
+      "source": "Hogs Haven (SB Nation)",
+      "teams": [
+        "WAS"
+      ],
+      "feed_description": "The Washington Commanders have had too many injuries during practice this season, and yesterday\u2019s session in Ashburn claimed another player. Head coach Dan Quinn ruled out three players for Sunday\u2019s home game against the Houston Texans. Wide receivers Antonio Williams (meniscus surgery) and Luke McCaffrey (stinger) are both missing their second games. Defensive end Charles [\u2026]",
+      "categories": [
+        "Pressers",
+        "Washington Commanders News"
+      ],
+      "published_at": "2026-12-11T18:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0039355",
+          "name": "Luke McCaffrey",
+          "team": "WAS",
+          "position": "WR"
+        },
+        {
+          "id": "00-0041040",
+          "name": "Antonio Williams",
+          "team": "WAS",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "61579621390b1c6587c4",
+      "headline": "Week 14 Friday Injury Report: Pat Jones out for Saints game",
+      "url": "https://www.panthers.com/news/week-14-friday-injury-report-pat-jones-out-for-saints-game",
+      "source_id": "news_official_car",
+      "source": "Carolina Panthers (official)",
+      "teams": [
+        "CAR"
+      ],
+      "feed_description": "The Panthers listed the veteran outside linebacker as out this week, after he re-aggravated an ankle injury. Plus the rest of the injury report.",
+      "categories": [
+        "Injury Reports",
+        "Latest News",
+        "App News",
+        "New Orleans Saints at Carolina Panthers (2026-REG-14)"
+      ],
+      "published_at": "2026-12-11T17:24:26+00:00",
+      "players": []
+    },
     {
       "id": "780e434b93ff3879b408",
       "headline": "Chargers Week 14 Injury Report: Immediate Test for Shane Day as New OC",
@@ -3650,245 +3913,6 @@
         "Week 14 2026 Ravens"
       ],
       "published_at": "2026-12-09T21:28:00+00:00",
-      "players": []
-    },
-    {
-      "id": "5cbb1058e8143dec59fb",
-      "headline": "NY Giants injury news: Abdul Carter back to practice; Cam Skattebo still sidelined",
-      "url": "https://www.bigblueview.com/new-york-giants-injuries/183336/injury-news-abdul-carter-cam-0skattebo-malik-nabers-tyrone-tracy",
-      "source_id": "news_sbn_nyg",
-      "source": "Big Blue View (SB Nation)",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "Running back Cam Skattebo\u2019s status remains uncertain due to his calf injury. Skattebo did not practice on Wednesday. On other fronts, though, there was more encouraging news for the New York Giants when it came to injuries. Edge defender Abdul Carter (neck) and right guard Francis Mauigoa (neck) returned to practice. Head coach John Harbaugh [\u2026]",
-      "categories": [
-        "New York Giants injuries"
-      ],
-      "published_at": "2026-12-09T21:24:38+00:00",
-      "players": [
-        {
-          "id": "00-0040715",
-          "name": "Cam Skattebo",
-          "team": "NYG",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "05ebe2181057d9c3a933",
-      "headline": "Indianapolis Colts Injury Report: Week 14 Wednesday",
-      "url": "https://www.stampedeblue.com/indianapolis-colts-injuries/130800/indianapolis-colts-injury-report-week-14-wednesday",
-      "source_id": "news_sbn_ind",
-      "source": "Stampede Blue (SB Nation)",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "The Indianapolis Colts today released their Wednesday injury report for week 14 of the NFL season against the Philadelphia Eagles. Defensive end Michael Clemons (toe) was a full participant at practice today. Clemons has been designated to return from injured reserve and his 21 day practice wi Dow is now open. Defensive end Arden Key [\u2026]",
-      "categories": [
-        "Indianapolis Colts Injuries",
-        "Indianapolis Colts News"
-      ],
-      "published_at": "2026-12-09T21:23:06+00:00",
-      "players": []
-    },
-    {
-      "id": "84216a8ad4e196ac1b78",
-      "headline": "Brock Bowers is practicing, Maxx Crosby is not",
-      "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148480/raiders-news-practice-brock-bowers-imaxx-crosby",
-      "source_id": "news_sbn_lv",
-      "source": "Silver And Black Pride (SB Nation)",
-      "teams": [
-        "LV"
-      ],
-      "feed_description": "The Las Vegas Raiders returned to practice Wednesday after their bye week and in preparation of Sunday\u2019s home game against the Los Angeles Chargers with most of their injured players back on the field, but with a key piece unexpectedly missing. Leading the returning players was start tight end Brock Bowers. However, star defensive end [\u2026]",
-      "categories": [
-        "Las Vegas Raiders Injuries",
-        "Las Vegas Raiders News"
-      ],
-      "published_at": "2026-12-09T21:21:39+00:00",
-      "players": [
-        {
-          "id": "00-0039338",
-          "name": "Brock Bowers",
-          "team": "LV",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "7ce8fa97bd0162ecb1ad",
-      "headline": "Vikings-Patriots Final Injury Report",
-      "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/102692/vikings-patriots-final-injury-report",
-      "source_id": "news_sbn_min",
-      "source": "Daily Norseman (SB Nation)",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "The Minnesota Vikings and New England Patriots released their final injury reports with injury designations in advance of their matchup on Thursday night in Foxborough. Here they are: Minnesota Vikings New England Patriots Injury Report Terms and Glossary Injury designation definitions: Probable = the league defines a Probable injury designation as a 75% or greater [\u2026]",
-      "categories": [
-        "Minnesota Vikings Injuries"
-      ],
-      "published_at": "2026-12-09T21:08:22+00:00",
-      "players": []
-    },
-    {
-      "id": "0ffaaf055a825539b4c5",
-      "headline": "Week 14 Injury Report | Titans at Lions",
-      "url": "https://www.tennesseetitans.com/news/week-14-injury-report-titans-at-lions",
-      "source_id": "news_official_ten",
-      "source": "Tennessee Titans (official)",
-      "teams": [
-        "TEN"
-      ],
-      "feed_description": "Who's in, who's out for the Titans in Week 14 vs the Detroit Lions",
-      "categories": [
-        "Team/Football News",
-        "homepage-centerpiece",
-        "Tennessee Titans at Detroit Lions (2026-REG-14)",
-        "2026-12-13-PREgame-STORIES-titans-at-lions"
-      ],
-      "published_at": "2026-12-09T21:07:48+00:00",
-      "players": []
-    },
-    {
-      "id": "60f1a6c3e2f4b072acac",
-      "headline": "Patriots vs. Vikings Wednesday injury report: Christian Barmore, Carlton Davis III back for Week 14",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/146758/patriots-vs-vikings-wednesday-injury-report-christian-barmore-carlton-davis-iii-cleared-week-14-return",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots will carry no questionable game statuses into Thursday night against the Minnesota Vikings. Defensive tackle Christian Barmore and cornerback Carlton Davis III stand among those good to go after working back from November knee injuries. Both had been limited during prep for the 9-3 NFC North visitors before being upgraded to [\u2026]",
-      "categories": [
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-09T21:00:44+00:00",
-      "players": []
-    },
-    {
-      "id": "2abdb168f31d3da4c631",
-      "headline": "Jets Injury Report | Week 14 vs. Broncos - Wednesday",
-      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-14-vs-broncos-wednesday-12-09-2026",
-      "source_id": "news_official_nyj",
-      "source": "New York Jets (official)",
-      "teams": [
-        "NYJ"
-      ],
-      "feed_description": "WR Omar Cooper Jr. (Ankle/Groin) a Full Participant",
-      "categories": [
-        "Injury Report",
-        "News",
-        "Latest Headlines"
-      ],
-      "published_at": "2026-12-09T21:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0041511",
-          "name": "Omar Cooper",
-          "team": "NYJ",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "ccd5c5aa059165cb3d09",
-      "headline": "Vikings Fianl Injury Report: Multiple starters continue to be out, and it could be costly vs. Patriots",
-      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-fianl-injury-report-multiple-starters-continue-to-be-out-blake-cashman-isaiah-rodgers-myles-price-andrew-van-ginkel/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "The Vikings didn't get the good news they were hoping for heading into a crucial Thursday night game vs. the Patriots.",
-      "categories": [
-        "Minnesota Vikings News",
-        "NFL",
-        "Andrew Van Ginkel",
-        "Blake Cashman",
-        "Christian Darrisaw",
-        "Isaiah Rodgers",
-        "Minnesota Vikings",
-        "New England Patriots",
-        "Tommy Devito",
-        "Vikings Injury Report"
-      ],
-      "published_at": "2026-12-09T20:57:44+00:00",
-      "players": []
-    },
-    {
-      "id": "f3618aa20a72ff85dbd1",
-      "headline": "Lions, Titans Week 14 injury report: Jahmyr Gibbs doesn\u2019t practice, Derrick Moore returns",
-      "url": "https://www.prideofdetroit.com/detroit-lions-news/184251/lions-titans-week-14-injury-report-jahmyr-gibbs-doesnt-practice-derrick-moore-returns",
-      "source_id": "news_sbn_det",
-      "source": "Pride Of Detroit (SB Nation)",
-      "teams": [
-        "DET"
-      ],
-      "feed_description": "The Detroit Lions (9-3) are back at home in Week 13 and will square off against the 2-10 Tennessee Titans this Sunday. The Lions held a walkthrough practice on Wednesday, so all participation levels are estimates from the coaching staff based on how each player would have participated in a traditional practice. With that in [\u2026]",
-      "categories": [
-        "Detroit Lions Injuries",
-        "Detroit Lions News"
-      ],
-      "published_at": "2026-12-09T20:53:27+00:00",
-      "players": [
-        {
-          "id": "00-0039139",
-          "name": "Jahmyr Gibbs",
-          "team": "DET",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "738f2320fb1a8c13d943",
-      "headline": "Patriots injury updates: Mike Vrabel shares news on Tommy DeVito, Drake Maye and others",
-      "url": "https://www.patspulpit.com/new-england-patriots-injuries/146783/patriots-injury-updates-mike-vrabel-news-tommy-devito-drake-maye",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "Heading into a primetime game against the visiting Minnesota Vikings on a short week, the New England Patriots had 11 players listed on their injury report on Tuesday. Speaking to the media on Wednesday, head coach Mike Vrabel added further context to some of those players. Among them are the team\u2019s top two quarterbacks, starter [\u2026]",
-      "categories": [
-        "New England Patriots First Read",
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-09T20:47:17+00:00",
-      "players": [
-        {
-          "id": "00-0038476",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "position": "QB"
-        },
-        {
-          "id": "00-0039851",
-          "name": "Drake Maye",
-          "team": "NE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "f3dc53db43e9ecfa75e1",
-      "headline": "Practice Notebook: Micheal Clemons, Charvarius Ward Sr. return to practice",
-      "url": "https://www.colts.com/news/practice-notebook-micheal-clemons-charvarius-ward-sr-return-to-practice",
-      "source_id": "news_official_ind",
-      "source": "Indianapolis Colts (official)",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "Clemons has been on IR since September and Ward has been sidelined for the last two game.",
-      "categories": [
-        "Practice Notebook",
-        "Featured",
-        "Featured News"
-      ],
-      "published_at": "2026-12-09T20:46:04+00:00",
       "players": []
     }
   ]
