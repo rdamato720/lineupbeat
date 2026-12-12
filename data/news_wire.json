@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T23:00:58.239696+00:00",
+  "updated_at": "2026-12-12T01:01:07.835176+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T18:11:46+00:00",
+      "latest_entry_at": "2026-12-11T23:30:38+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:51:36+00:00",
+      "latest_entry_at": "2026-12-12T01:00:01+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:53:14+00:00",
+      "latest_entry_at": "2026-12-12T00:48:39+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:23:56+00:00",
+      "latest_entry_at": "2026-12-11T22:32:46+00:00",
       "stale": false
     },
     {
@@ -172,9 +172,9 @@
     {
       "source_id": "news_official_lar",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:53:53+00:00",
+      "latest_entry_at": "2026-12-11T23:17:02+00:00",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:02:00+00:00",
+      "latest_entry_at": "2026-12-12T00:10:00+00:00",
       "stale": false
     },
     {
@@ -254,15 +254,15 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:35:00+00:00",
+      "latest_entry_at": "2026-12-12T00:13:12+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_sf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:54:11+00:00",
+      "latest_entry_at": "2026-12-11T23:00:11+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 8,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:51:36+00:00",
+      "latest_entry_at": "2026-12-12T01:00:01+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:53:14+00:00",
+      "latest_entry_at": "2026-12-12T00:48:39+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T18:30:00+00:00",
+      "latest_entry_at": "2026-12-11T23:30:05+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:20:10+00:00",
+      "latest_entry_at": "2026-12-11T19:30:12+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:09:27+00:00",
+      "latest_entry_at": "2026-12-11T21:17:38+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T19:40:00+00:00",
+      "latest_entry_at": "2026-12-11T23:31:21+00:00",
       "stale": false
     },
     {
@@ -350,31 +350,31 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T21:08:16+00:00",
+      "latest_entry_at": "2026-12-11T18:23:26+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-11T13:00:00+00:00",
+      "latest_entry_at": "2026-12-11T21:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_hou",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T13:54:00+00:00",
+      "latest_entry_at": "2026-12-11T23:04:56+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:00:00+00:00",
+      "latest_entry_at": "2026-12-11T23:43:38+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:53:10+00:00",
+      "latest_entry_at": "2026-12-12T00:09:24+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T14:36:34+00:00",
+      "latest_entry_at": "2026-12-11T12:00:00+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T20:30:00+00:00",
+      "latest_entry_at": "2026-12-11T22:00:00+00:00",
       "stale": false
     },
     {
@@ -414,15 +414,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:24:00+00:00",
+      "latest_entry_at": "2026-12-11T21:02:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T20:08:09+00:00",
+      "latest_entry_at": "2026-12-11T22:34:37+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T18:00:00+00:00",
+      "latest_entry_at": "2026-12-12T00:00:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:40:51+00:00",
+      "latest_entry_at": "2026-12-11T21:32:15+00:00",
       "stale": false
     },
     {
@@ -468,9 +468,9 @@
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T20:57:47+00:00",
+      "latest_entry_at": "2026-12-11T18:24:01+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T02:11:17+00:00",
+      "latest_entry_at": "2026-12-11T21:30:00+00:00",
       "stale": false
     },
     {
@@ -500,9 +500,9 @@
     {
       "source_id": "news_sbn_car",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T16:00:00+00:00",
+      "latest_entry_at": "2026-12-11T23:00:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-10T20:25:00+00:00",
+      "latest_entry_at": "2026-12-11T19:58:44+00:00",
       "stale": false
     },
     {
@@ -524,9 +524,9 @@
     {
       "source_id": "news_sbn_ari",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T18:53:31+00:00",
+      "latest_entry_at": "2026-12-11T12:00:00+00:00",
       "stale": false
     },
     {
@@ -542,19 +542,223 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:55:17+00:00",
+      "latest_entry_at": "2026-12-12T00:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T17:00:00+00:00",
+      "latest_entry_at": "2026-12-11T21:41:33+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "3ca5814be04994bfc9fc",
+      "headline": "Bills' Final Week 14 Injury Report: One Key Piece Out for Sunday Night Football",
+      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-14-bills-final-one-key-piece-out-for-sunday-night-football",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "Fifty-two of 53 active players are ready to roll for the Buffalo Bills when they visit the Green Bay Packers for Sunday Night Football on December 13.",
+      "categories": [],
+      "published_at": "2026-12-12T00:50:00+00:00",
+      "players": []
+    },
+    {
+      "id": "9b22984fab8b529139ac",
+      "headline": "Seahawks Final Injury Report: Seattle suffers significant blow to offensive line ahead of pivotal matchup with New York Giants",
+      "url": "https://atozsports.com/nfl/seattle-seahawks-news/seahawks-final-injury-report-seattle-suffers-significant-blow-to-offensive-line-ahead-of-pivotal-matchup-with-new-york-giants/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The Seahawks are dealing with mounting injury concerns in the trenches, but one encouraging development offers some optimism ahead of Sunday's crucial matchup.",
+      "categories": [
+        "Seattle Seahawks News",
+        "American Football",
+        "Seahawks News",
+        "Seahawks Offensive Line",
+        "Seattle Seahawks",
+        "Wildcat"
+      ],
+      "published_at": "2026-12-12T00:08:29+00:00",
+      "players": []
+    },
+    {
+      "id": "ad3743c6b8ebc43bbbbb",
+      "headline": "49ers Final Injury Report: San Francisco receives mixed news on Deebo Samuel, Mike Evans ahead of crucial matchup with Los Angeles Rams",
+      "url": "https://atozsports.com/nfl/san-francisco-49ers-news/49ers-final-injury-report-san-francisco-receives-mixed-news-on-deebo-samuel-mike-evans-ahead-of-crucial-matchup-with-los-angeles-rams/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The 49ers have four players listed as questionable for Sunday's divisional showdown, but the Rams are dealing with a significant injury concern of their own.",
+      "categories": [
+        "San Francisco 49ers News",
+        "49ers Injuries",
+        "American Football",
+        "Deebo Samuel",
+        "Mike evans",
+        "San Francisco 49ers",
+        "Upton Stout",
+        "Wildcat"
+      ],
+      "published_at": "2026-12-11T23:58:00+00:00",
+      "players": [
+        {
+          "id": "00-0031408",
+          "name": "Mike Evans",
+          "team": "SF",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "bd066acdb2a3c38eb273",
+      "headline": "Jets Final Injury Report: New York receives encouraging news on two offensive rookies ahead of pivotal matchup with Denver Broncos",
+      "url": "https://atozsports.com/nfl/new-york-jets-news/jets-final-injury-report-new-york-receives-encouraging-news-on-two-offensive-rookies-ahead-of-pivotal-matchup-with-denver-broncos/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "NYJ"
+      ],
+      "feed_description": "The Jets are getting healthier on offense at a critical point in the season, but lingering defensive injury concerns remain ahead of Sunday's matchup with Denver.",
+      "categories": [
+        "New York Jets News",
+        "American Football",
+        "Jets Injury Updates",
+        "Jets News",
+        "New York Jets",
+        "Omar Cooper Jr.",
+        "Wildcat"
+      ],
+      "published_at": "2026-12-11T23:48:51+00:00",
+      "players": []
+    },
+    {
+      "id": "0d7f2882e6bfbc80e0d1",
+      "headline": "Indianapolis Colts Injury Report: Week 14 Who\u2019s In and Who\u2019s Out",
+      "url": "https://www.stampedeblue.com/indianapolis-colts-injuries/130835/indianapolis-colts-injury-report-week-14-whos-in-and-whos-out",
+      "source_id": "news_sbn_ind",
+      "source": "Stampede Blue (SB Nation)",
+      "teams": [
+        "IND"
+      ],
+      "feed_description": "The Indianapolis Colts today released their Friday injury report ahead of week 14 of the NFL season against the Philadelphia Eagles. Defensive end Arden Key (ankle) has been ruled OUT for Sundays game against the Eagles. Key has been unable to practice all week due to the ankle injury. With Key out this week expect [\u2026]",
+      "categories": [
+        "Indianapolis Colts Injuries",
+        "Indianapolis Colts News"
+      ],
+      "published_at": "2026-12-11T23:43:38+00:00",
+      "players": []
+    },
+    {
+      "id": "6a749bb9658f3f5b1b15",
+      "headline": "Rams Injury Report: Myles Garrett Expected to Play in Pivotal Week 14 Matchup vs. 49ers",
+      "url": "https://www.si.com/nfl/rams/onsi/rams-injury-report-myles-garrett-expected-to-play-49ers-week-14",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "LAR"
+      ],
+      "feed_description": "Myles Garrett is expected to play for the Rams against the 49ers after being upgraded to limited in practice Thursday. Omar Speights has been ruled out.",
+      "categories": [],
+      "published_at": "2026-12-11T23:38:53+00:00",
+      "players": []
+    },
+    {
+      "id": "d705a4a7695ff639d97d",
+      "headline": "How Rams offensive players are adapting to new two-running back personnel groupings",
+      "url": "https://www.therams.com/news/how-rams-offensive-players-are-adapting-to-new-two-running-back-personnel-groupings",
+      "source_id": "news_official_lar",
+      "source": "Los Angeles Rams (official)",
+      "teams": [
+        "LAR"
+      ],
+      "feed_description": "With injuries came the introduction of new personnel groupings with both Rams running backs Kyren Williams and Blake Corum on the field at the same time.",
+      "categories": [
+        "Football",
+        "Los Angeles Rams at San Francisco 49ers (2026-REG-14)",
+        "Blake Corum",
+        "Kyren Williams",
+        "Matthew Stafford",
+        "Konata Mumpfield"
+      ],
+      "published_at": "2026-12-11T23:17:02+00:00",
+      "players": [
+        {
+          "id": "00-0037840",
+          "name": "Kyren Williams",
+          "team": "LAR",
+          "position": "RB"
+        },
+        {
+          "id": "00-0039738",
+          "name": "Blake Corum",
+          "team": "LAR",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "5ab71c6c96d73337a6c2",
+      "headline": "Houston Texans vs. Washington Commanders: Injury Report",
+      "url": "https://www.battleredblog.com/houston-texans-injuries/79636/houston-texans-vs-washington-commanders-injury-report",
+      "source_id": "news_sbn_hou",
+      "source": "Battle Red Blog (SB Nation)",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans are on the verge of being eliminated from playoff contention following their loss to the Pittsburgh Steelers last weekend. They still have a very slim chance of making the playoffs, but they will need to win out and get some help from other teams around the league. Washington is another team that, [\u2026]",
+      "categories": [
+        "Houston Texans Injuries"
+      ],
+      "published_at": "2026-12-11T23:04:56+00:00",
+      "players": []
+    },
+    {
+      "id": "e1114d269d0f4875f6f9",
+      "headline": "No 49ers Ruled Out, Four Questionable vs. Rams | Practice Report #LARvsSF",
+      "url": "https://www.49ers.com/news/no-49ers-ruled-out-four-questionable-vs-rams-practice-report-larvssf",
+      "source_id": "news_official_sf",
+      "source": "San Francisco 49ers (official)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The San Francisco 49ers released their latest injury updates following Friday's practice headed into their divisional contest against the Los Angeles Rams.",
+      "categories": [
+        "Injury Report",
+        "Latest App",
+        "News",
+        "English",
+        "English Articles",
+        "Breaking News",
+        "Brooke Evans",
+        "Sutter Health",
+        "Deebo Samuel",
+        "Mike Evans",
+        "Dominick Puni",
+        "Mac Jones",
+        "Upton Stout",
+        "Dre Greenlaw",
+        "Siran Neal",
+        "Renardo Green",
+        "Los Angeles Rams at San Francisco 49ers (2026-REG-14)",
+        "Christian McCaffrey",
+        "Keenan Allen",
+        "Fred Warner",
+        "Trent Williams"
+      ],
+      "published_at": "2026-12-11T23:00:11+00:00",
+      "players": []
+    },
     {
       "id": "be674ef18125e6c14358",
       "headline": "Injury Report, Week 14 at 49ers: Myles Garrett questionable but trending toward playing, barring setback; Josh Wallace questionable",
@@ -652,6 +856,30 @@
       ],
       "published_at": "2026-12-11T22:35:00+00:00",
       "players": []
+    },
+    {
+      "id": "45403b14cb10141a14cc",
+      "headline": "Chargers Injury Report: Daiyan Henley OUT vs. Raiders",
+      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67775/chargers-injury-report-daiyan-henley-out-vs-raiders",
+      "source_id": "news_sbn_lac",
+      "source": "Bolts From The Blue (SB Nation)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "Starting linebacker Daiyan Henley will miss his fourth consecutive game with a knee injury as he\u2019s one of two Chargers ruled out for this week\u2019s matchup with the Raiders. Henley played one game following the botched trade to the Broncos and, per Jim Harbaugh, has not practiced since. Running back Kimani Vidal is the other [\u2026]",
+      "categories": [
+        "Chargers Injury Reports",
+        "Los Angeles Chargers Injuries"
+      ],
+      "published_at": "2026-12-11T22:34:37+00:00",
+      "players": [
+        {
+          "id": "00-0039391",
+          "name": "Kimani Vidal",
+          "team": "LAC",
+          "position": "RB"
+        }
+      ]
     },
     {
       "id": "387563abbf5fdb5e471f",
@@ -780,6 +1008,23 @@
           "position": "TE"
         }
       ]
+    },
+    {
+      "id": "c49cf3ce5a055c52fd24",
+      "headline": "Panthers Injury Report & Transactions \u2013 Week 14",
+      "url": "https://www.catscratchreader.com/carolina-panthers-injuries/62946/panthers-injury-report-transactions-week-14",
+      "source_id": "news_sbn_car",
+      "source": "Cat Scratch Reader (SB Nation)",
+      "teams": [
+        "CAR"
+      ],
+      "feed_description": "The Carolina Panthers front office is busy throughout the season with transactions, roster moves, and injury updates. Here\u2019s what\u2019s happening at Mint Street this week. Injuries As the Panthers prepare to host the New Orleans Saints in an NFC South matchup, Carolina\u2019s injury report looks pretty clean on the whole. Patrick Jones II is Out [\u2026]",
+      "categories": [
+        "Carolina Panthers Injuries",
+        "Carolina Panthers Roster"
+      ],
+      "published_at": "2026-12-11T22:00:00+00:00",
+      "players": []
     },
     {
       "id": "5a694a4f75b04b8346da",
@@ -951,6 +1196,30 @@
       ],
       "published_at": "2026-12-11T21:25:00+00:00",
       "players": []
+    },
+    {
+      "id": "d094e53f8f5e541bc264",
+      "headline": "Packers Injury Report: Green Bay lists 5 questionable, 2 out vs. the Bills",
+      "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90876/packers-injury-report-green-bay-lists-5-questionable-2-out-vs-the-bills",
+      "source_id": "news_sbn_gb",
+      "source": "Acme Packing Company (SB Nation)",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "The Green Bay Packers have officially ruled out receiver/returner Skyy Moore (rib) and edge defender Collin Oliver (calf) for Sunday\u2019s action against the Buffalo Bills. Moore has been the team\u2019s primary returner this season when healthy, while Oliver had his 21-day practice window open up earlier this week. Four players were also listed as questionable [\u2026]",
+      "categories": [
+        "Green Bay Packers injuries",
+        "Green Bay Packers News"
+      ],
+      "published_at": "2026-12-11T21:23:40+00:00",
+      "players": [
+        {
+          "id": "00-0038090",
+          "name": "Skyy Moore",
+          "team": "GB",
+          "position": "WR"
+        }
+      ]
     },
     {
       "id": "cb28f46a646bb20eafa1",
@@ -3679,292 +3948,6 @@
           "id": "00-0039337",
           "name": "Malik Nabers",
           "team": "NYG",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "86f1900189b0a0efd35c",
-      "headline": "Unexpected Texans RB Poised for Big Finish After David Montgomery Injury",
-      "url": "https://www.si.com/nfl/texans/onsi/unexpected-texans-rb-poised-for-big-finish-after-david-montgomery-injury",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "HOU"
-      ],
-      "feed_description": "The Houston Texans' running back room is bound to look a little different for the remainder of this season.",
-      "categories": [],
-      "published_at": "2026-12-10T15:45:14+00:00",
-      "players": [
-        {
-          "id": "00-0035685",
-          "name": "David Montgomery",
-          "team": "HOU",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "ba1d8949f0fec8e2aa7d",
-      "headline": "Patriots News: Week 14 Pats-Vikings matchups, keys to the game",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/146776/patriots-news-week-14-pats-vikings-matchups-keys",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "Big game tonight! Bill Belichick used to feast on rookie and backup quarterbacks. Vikings defensive coordinator and ex-Patriot Brian Flores would like to continue that tradition with Tommy DeVito as his next target. I would prefer he not be able to do that, so what should New England\u2019s game plan be? Lucky for us, there [\u2026]",
-      "categories": [
-        "New England Patriots daily news roundup",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-10T15:19:51+00:00",
-      "players": [
-        {
-          "id": "00-0038476",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "9917210b34bd32a996f7",
-      "headline": "Los Angeles Chargers news: Justin Herbert reverts back to normal shotgun stance",
-      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67692/los-angeles-chargers-news-justin-herbert-reverts-back-to-normal-shotgun-stance",
-      "source_id": "news_sbn_lac",
-      "source": "Bolts From The Blue (SB Nation)",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "Good morning, Chargers fans! Well that took all of 48 hours, but the first look at Justin Herbert during Wednesday\u2019s practice showed us that he wasted no time in shaking off Mike McDaniel\u2019s influence. When the Bolts opened up to begin their Raiders prep, Herbert could be seen during the portion open to the media [\u2026]",
-      "categories": [
-        "Los Angeles Chargers News"
-      ],
-      "published_at": "2026-12-10T14:50:00+00:00",
-      "players": [
-        {
-          "id": "00-0036355",
-          "name": "Justin Herbert",
-          "team": "LAC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "1e4eb31ab35925863720",
-      "headline": "Justin Herbert Wastes No Time Moving on From Mike McDaniel, Changes Seen at Practice",
-      "url": "https://www.si.com/nfl/chargers/onsi/justin-herbert-wastes-no-time-mike-mcdaniel-changes-practice",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "The 1-11 Chargers have handed the keys of the offense over to passing game coordinator Shane Day. See the immediate changes to Justin Herbert at practice.",
-      "categories": [],
-      "published_at": "2026-12-10T14:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0036355",
-          "name": "Justin Herbert",
-          "team": "LAC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "8da2a6f54f9188bd83fd",
-      "headline": "The Atlanta Falcons need to root for something beyond wins over the final 5 weeks, and the good news is it\u2019s already started",
-      "url": "https://atozsports.com/nfl/atlanta-falcons-news/the-atlanta-falcons-need-to-root-for-something-beyond-wins-over-the-final-5-weeks-and-the-good-news-is-its-already-started/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "Michael Penix Jr. is on injured reserve and Andy Dalton is starting. The Atlanta Falcons' new regime now has a rooting interest that matters beyond the standings.",
-      "categories": [
-        "Atlanta Falcons News",
-        "2027 NFL Draft",
-        "American Football",
-        "Atlanta Falcons",
-        "Falcons News",
-        "Michael Penix Jr.",
-        "NFL Draft",
-        "Wildcat"
-      ],
-      "published_at": "2026-12-10T14:04:29+00:00",
-      "players": [
-        {
-          "id": "00-0039917",
-          "name": "Michael Penix Jr.",
-          "team": "ATL",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "d9e84469442a6a9bb549",
-      "headline": "Seahawks News: Tory Horton needs more targets",
-      "url": "https://www.fieldgulls.com/seattle-seahawks-news/181907/seahawks-news-tory-horton-needs-more-targets",
-      "source_id": "news_sbn_sea",
-      "source": "Field Gulls (SB Nation)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "In Today\u2019s Links: sustainable positives from the MNF win against the Dallas Cowboys that the \u2018Hawks can build on, words from Coach Macdonald, several previews of Sunday\u2019s game versus the New York Football Giants, thoughts on the Joe Mixon signing, Quenton Nelson and his new life as a Seattle Seahawk, an AJ Barner deep dive, [\u2026]",
-      "categories": [
-        "Pre-Snap Reads",
-        "Seattle Seahawks News"
-      ],
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0039793",
-          "name": "AJ Barner",
-          "team": "SEA",
-          "position": "TE"
-        },
-        {
-          "id": "00-0040648",
-          "name": "Tory Horton",
-          "team": "SEA",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "d2b4fb7cc3445a576995",
-      "headline": "Seahawks Rookie Report: Injuries Plague 2026 Draft Class",
-      "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-rookie-report-injuries-plague-2026-draft-class",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "It is clear that the impact of this 2026 NFL Draft class for the Seattle Seahawks won't be felt until the 2027 NFL Season or beyond after Jadarian Price's brutal ACL tear.",
-      "categories": [],
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0041512",
-          "name": "Jadarian Price",
-          "team": "SEA",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "db40d7a1055352c85dfa",
-      "headline": "\u2018He looks like his normal self\u2019\u2014The latest Malik Willis update for the Miami Dolphins comes from someone who would certainly know the difference",
-      "url": "https://atozsports.com/nfl/miami-dolphins-news/he-looks-like-his-normal-self-the-latest-malik-willis-update-for-the-miami-dolphins-comes-from-someone-who-would-certainly-know-the-difference/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "MIA"
-      ],
-      "feed_description": "Malik Willis is back on the practice field after four weeks on injured reserve, and the Miami Dolphins quarterback who replaced him apparently liked what he saw.",
-      "categories": [
-        "Miami Dolphins News",
-        "Dolphins",
-        "Dolphins News",
-        "Malik Willis",
-        "Miami Dolphins"
-      ],
-      "published_at": "2026-12-10T13:42:40+00:00",
-      "players": [
-        {
-          "id": "00-0038128",
-          "name": "Malik Willis",
-          "team": "MIA",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "fac3095a87e6642a964b",
-      "headline": "Bills' Injury Report (Packers Week): Only Three Players Listed, But Key Pass Rusher Added",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-14-bills-packers-only-three-players-listed-but-key-pass-rusher-added",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "Two Buffalo Bills' starters were absent as the practice week kicked off ahead of Sunday Night Football against the Green Bay Packers.",
-      "categories": [],
-      "published_at": "2026-12-10T13:41:29+00:00",
-      "players": []
-    },
-    {
-      "id": "cba88361667076ac7d2b",
-      "headline": "Patriots\u2019 blockbuster A.J. Brown trade lands on a list no team wants to make, and a costly contract decision looms",
-      "url": "https://atozsports.com/nfl/new-england-patriots-news/blockbuster-aj-brown-trade-costly-contract-decision-looms/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The veteran wide receiver has played only four games since New England sent a 2028 first-round pick to acquire him from Philadelphia.",
-      "categories": [
-        "New England Patriots News",
-        "NFL",
-        "A.J. Brown",
-        "A.J. Brown Trade",
-        "American Football",
-        "NFL Roster Builder",
-        "Wildcat"
-      ],
-      "published_at": "2026-12-10T12:56:06+00:00",
-      "players": [
-        {
-          "id": "00-0035676",
-          "name": "A.J. Brown",
-          "team": "NE",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "692d7ae35ecaf5f4d8dd",
-      "headline": "Bills\u2019 injury report puts spotlight on major concern that could fundamentally alter how they play defense",
-      "url": "https://atozsports.com/nfl/buffalo-bills-news/greg-rousseau-knee-injury-update/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "Buffalo listed only three players on its first injury report of Week 14, and one of them is the NFL's leader in pressures.",
-      "categories": [
-        "Buffalo Bills News",
-        "NFL",
-        "American Football",
-        "Greg Rousseau",
-        "injury report",
-        "NFL Roster Builder",
-        "Wildcat"
-      ],
-      "published_at": "2026-12-10T12:31:32+00:00",
-      "players": []
-    },
-    {
-      "id": "ce8d031defd3512a2ae1",
-      "headline": "Rashod Bateman, Trey Hendrickson miss Ravens\u2019 1st practice of Week 14",
-      "url": "https://www.baltimorebeatdown.com/baltimore-ravens-injuries/88616/rashod-bateman-trey-hendrickson-miss-ravens-1st-practice-of-week-14",
-      "source_id": "news_sbn_bal",
-      "source": "Baltimore Beatdown (SB Nation)",
-      "teams": [
-        "BAL"
-      ],
-      "feed_description": "Baltimore Ravens outside linebacker Trey Hendrickson and wide receiver Rashod Bateman did not practice on Wednesday as the team began preparations for Sunday\u2019s matchup with the Tampa Bay Buccaneers. Hendrickson was listed with an elbow injury, one of several he has dealt with this year. He underwent surgery to repair multiple fractures in his finger [\u2026]",
-      "categories": [
-        "Baltimore Ravens Injuries",
-        "Baltimore Ravens News"
-      ],
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0036550",
-          "name": "Rashod Bateman",
-          "team": "BAL",
           "position": "WR"
         }
       ]
