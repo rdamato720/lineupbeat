@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:00:52.613809+00:00",
+  "updated_at": "2026-12-12T11:00:47.833127+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-12T04:46:35+00:00",
+      "latest_entry_at": "2026-12-12T11:00:03+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-12T02:14:24+00:00",
+      "latest_entry_at": "2026-12-12T05:12:32+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:32:46+00:00",
+      "latest_entry_at": "2026-12-12T10:00:00+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-12T04:46:35+00:00",
+      "latest_entry_at": "2026-12-12T11:00:03+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-12T02:14:24+00:00",
+      "latest_entry_at": "2026-12-12T05:12:32+00:00",
       "stale": false
     },
     {
@@ -436,17 +436,17 @@
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-11T21:05:37+00:00",
+      "latest_entry_at": "2026-12-11T21:30:48+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T21:32:15+00:00",
+      "latest_entry_at": "2026-12-11T22:42:09+00:00",
       "stale": false
     },
     {
@@ -468,9 +468,9 @@
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-11T18:24:01+00:00",
+      "latest_entry_at": "2026-12-11T20:57:47+00:00",
       "stale": false
     },
     {
@@ -532,9 +532,9 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-11T17:00:00+00:00",
+      "latest_entry_at": "2026-12-12T00:01:00+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-11T22:55:17+00:00",
+      "latest_entry_at": "2026-12-12T10:01:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,35 @@
     }
   ],
   "items": [
+    {
+      "id": "0a5b9ce523c48c25c2ce",
+      "headline": "Las Vegas Raiders\u2019 final injury report for Week 14 vs. Los Angeles Chargers features a few players set to play for the first time in weeks",
+      "url": "https://atozsports.com/nfl/las-vegas-raiders-news/raiders-final-injury-report-week-14-vs-los-angeles-chargers-brock-bowers/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "The Las Vegas Raiders are ready to go on Sunday against the Los Angeles Chargers, and could have Brock Bowers and Tonka Hemingway back.",
+      "categories": [
+        "Las Vegas Raiders News",
+        "NFL",
+        "Brock Bowers",
+        "injury report",
+        "Klint Kubiak",
+        "Los Angeles Chargers",
+        "Tonka Hemingway"
+      ],
+      "published_at": "2026-12-12T05:12:32+00:00",
+      "players": [
+        {
+          "id": "00-0039338",
+          "name": "Brock Bowers",
+          "team": "LV",
+          "position": "TE"
+        }
+      ]
+    },
     {
       "id": "f1af42287575ca9700e1",
       "headline": "Falcons vs. Browns injury report: Billy Bowman Jr., two others ruled out",
@@ -570,6 +599,35 @@
       ],
       "published_at": "2026-12-12T02:30:28+00:00",
       "players": []
+    },
+    {
+      "id": "4ec89939c2460f8aa76e",
+      "headline": "Minnesota Vikings breathe a sigh of relief with latest injury news, but there is still a tough road ahead",
+      "url": "https://atozsports.com/nfl/minnesota-vikings-news/minnesota-vikings-breathe-a-sigh-of-relief-with-latest-injury-news-but-there-is-still-a-tough-road-ahead/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "When Gavin Bartholomew left with a knee injury, concern was high that he would be out for the season.",
+      "categories": [
+        "Minnesota Vikings News",
+        "NFL",
+        "Ben Yurosek",
+        "Gavin Bartholomew",
+        "Minnesota Vikings",
+        "T.J. Hockenson",
+        "Vikings Injuries"
+      ],
+      "published_at": "2026-12-12T02:14:24+00:00",
+      "players": [
+        {
+          "id": "00-0040215",
+          "name": "Gavin Bartholomew",
+          "team": "MIN",
+          "position": "TE"
+        }
+      ]
     },
     {
       "id": "fd0f6affdf895fcba645",
@@ -825,7 +883,7 @@
     },
     {
       "id": "9a9232296a4257235ce3",
-      "headline": "It\u2019s time for Ty Simpson to be inactive on gamedays",
+      "headline": "It\u2019s time for Ty Simpson to be active on gamedays",
       "url": "https://www.turfshowtimes.com/los-angeles-rams-depth-chart/157200/ty-simpson-matthew-stafford-rams",
       "source_id": "news_sbn_lar",
       "source": "Turf Show Times (SB Nation)",
@@ -3885,54 +3943,6 @@
           "name": "Jahmyr Gibbs",
           "team": "DET",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "254e8f76031af799b8b4",
-      "headline": "Why the Browns Could Still Keep Deshaun Watson to Back Up Shedeur Sanders",
-      "url": "https://www.si.com/nfl/browns/onsi/why-the-browns-could-still-keep-deshaun-watson-to-back-up-shedeur-sanders-01m9g2rxw2qw",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "Cleveland could owe Watson $1.345 million even if it releases him. A low-cost extension could give the Browns more cap room in 2028 and a veteran backup if Sanders earns the starting job.",
-      "categories": [],
-      "published_at": "2026-12-10T18:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0033537",
-          "name": "Deshaun Watson",
-          "team": "CLE",
-          "position": "QB"
-        },
-        {
-          "id": "00-0040668",
-          "name": "Shedeur Sanders",
-          "team": "CLE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "6be238055b22d3c81214",
-      "headline": "Cole Kmet Explains How Bears Fans Turned Devastating Injury Into Memorable Moment",
-      "url": "https://www.si.com/nfl/bears/onsi/cole-kmet-explains-injury-memorable-moment",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "Chicago Bears tight end Cole Kmet was able to take a major positive out of his season-ending injury thanks to Bears fans.",
-      "categories": [],
-      "published_at": "2026-12-10T17:10:59+00:00",
-      "players": [
-        {
-          "id": "00-0036290",
-          "name": "Cole Kmet",
-          "team": "CHI",
-          "position": "TE"
         }
       ]
     }
