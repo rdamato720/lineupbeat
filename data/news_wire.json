@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:00:55.756417+00:00",
+  "updated_at": "2026-12-13T23:09:01.709680+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:45:17+00:00",
+      "latest_entry_at": "2026-12-13T23:00:02+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:36:10+00:00",
+      "latest_entry_at": "2026-12-13T23:08:18+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:45:17+00:00",
+      "latest_entry_at": "2026-12-13T23:00:02+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:36:10+00:00",
+      "latest_entry_at": "2026-12-13T23:08:18+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T00:45:32+00:00",
+      "latest_entry_at": "2026-12-13T22:39:55+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T17:30:00+00:00",
+      "latest_entry_at": "2026-12-13T21:37:32+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T16:44:10+00:00",
+      "latest_entry_at": "2026-12-13T16:46:45+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T17:30:00+00:00",
+      "latest_entry_at": "2026-12-13T21:33:24+00:00",
       "stale": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "source_id": "news_sbn_den",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-13T12:00:00+00:00",
+      "latest_entry_at": "2026-12-13T21:43:35+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:30:00+00:00",
+      "latest_entry_at": "2026-12-13T23:00:00+00:00",
       "stale": false
     },
     {
@@ -430,15 +430,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T17:45:00+00:00",
+      "latest_entry_at": "2026-12-13T22:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:06:59+00:00",
+      "latest_entry_at": "2026-12-12T21:57:28+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T19:09:15+00:00",
+      "latest_entry_at": "2026-12-13T22:41:19+00:00",
       "stale": false
     },
     {
@@ -502,15 +502,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-13T21:34:46+00:00",
+      "latest_entry_at": "2026-12-13T17:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T00:26:36+00:00",
+      "latest_entry_at": "2026-12-13T21:28:56+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,36 @@
     }
   ],
   "items": [
+    {
+      "id": "081b2f1e3ab4fed6d613",
+      "headline": "Kansas City Chiefs QB Patrick Mahomes provides update on apparent hamstring injury late in Week 14 loss to Bengals",
+      "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-patrick-mahomes-latest-update-apparent-hamstring-injury-week-14-loss-bengals/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "KC"
+      ],
+      "feed_description": "The Kansas City Chiefs QB Patrick Mahomes was seen grabbing at his left hamstring late in Week 14 against the Cincinnati Bengals. He spoke about the injury and Week 15 after the game.",
+      "categories": [
+        "Kansas City Chiefs News",
+        "Andy Reid",
+        "Chiefs Injuries",
+        "Cincinnati Bengals",
+        "Kansas City Chiefs",
+        "Monday Night Football",
+        "New England Patriots",
+        "Patrick Mahomes"
+      ],
+      "published_at": "2026-12-13T23:08:18+00:00",
+      "players": [
+        {
+          "id": "00-0033873",
+          "name": "Patrick Mahomes",
+          "team": "KC",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "f8558efb73d2045159d3",
       "headline": "Patrick Mahomes does not expect to miss time with hamstring injury",
@@ -3952,30 +3982,6 @@
       ],
       "published_at": "2026-12-11T19:20:29+00:00",
       "players": []
-    },
-    {
-      "id": "88d56b88ffaa129409c0",
-      "headline": "Final Saints vs. Panthers Injury Report: RB CJ Donaldson ruled out",
-      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/119231/final-saints-vs-panthers-injury-report-nfl-week-14",
-      "source_id": "news_sbn_no",
-      "source": "Canal Street Chronicles (SB Nation)",
-      "teams": [
-        "NO"
-      ],
-      "feed_description": "The New Orleans Saints have just wrapped up their 3rd and final practice ahead of their Week 14 matchup on the road against the Carolina Panthers So, where do things stand following today\u2019s workout? Let\u2019s take a look at which Saints players are questionable and who has been ruled out for Sunday\u2019s matchup at Bank [\u2026]",
-      "categories": [
-        "New Orleans Saints Injuries",
-        "New Orleans Saints News"
-      ],
-      "published_at": "2026-12-11T19:08:45+00:00",
-      "players": [
-        {
-          "id": "00-0041326",
-          "name": "C.J. Donaldson",
-          "team": "NO",
-          "position": "RB"
-        }
-      ]
     }
   ]
 }
