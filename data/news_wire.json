@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:44:10.020894+00:00",
+  "updated_at": "2026-12-14T11:00:55.641124+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -300,9 +300,9 @@
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-13T21:52:36+00:00",
+      "latest_entry_at": "2026-12-14T06:23:50+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:18:09+00:00",
+      "latest_entry_at": "2026-12-14T10:00:00+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-12T21:42:55+00:00",
+      "latest_entry_at": "2026-12-14T01:07:17+00:00",
       "stale": false
     },
     {
@@ -454,15 +454,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-14T05:00:00+00:00",
+      "latest_entry_at": "2026-12-14T11:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-14T05:17:32+00:00",
+      "latest_entry_at": "2026-12-14T11:00:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,35 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:02:56+00:00",
+      "latest_entry_at": "2026-12-14T07:27:29+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "f2093288500ca5da547a",
+      "headline": "Chiefs QB Patrick Mahomes nursing hamstring injury ahead of Patriots game",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/147267/chiefs-qb-patrick-mahomes-nursing-hamstring-injury-patriots-game",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "Tommy DeVito is not the only quarterback facing injury questions ahead of the New England Patriots\u2019 Week 15 game against the Kansas City Chiefs. Patrick Mahomes, DeVito\u2019s Chiefs counterpart, is nursing a hamstring ailment. The issue popped up in the fourth quarter of Kansas City\u2019s 30-20 loss to the Cincinnati Bengals on Sunday. \u201cI was [\u2026]",
+      "categories": [
+        "Around the NFL",
+        "New England Patriots News"
+      ],
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0038476",
+          "name": "Tommy DeVito",
+          "team": "NE",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "e5669cb02147eb653897",
       "headline": "Packers do not suspect Tucker Kraft of having an ACL tear",
@@ -3949,23 +3973,6 @@
           "position": "RB"
         }
       ]
-    },
-    {
-      "id": "8f1ac74f2e0fbb7f0a24",
-      "headline": "Lions vs. Titans injury report: Dec. 11",
-      "url": "https://www.detroitlions.com/news/lions-vs-titans-injury-report-dec-11-gibbs-sewell-moore",
-      "source_id": "news_official_det",
-      "source": "Detroit Lions (official)",
-      "teams": [
-        "DET"
-      ],
-      "feed_description": "Lions vs. Titans injury report and game designations for Friday, December 11.",
-      "categories": [
-        "NEWS - Injury Report",
-        "Homepage - Centerpiece Package"
-      ],
-      "published_at": "2026-12-11T20:45:16+00:00",
-      "players": []
     }
   ]
 }
