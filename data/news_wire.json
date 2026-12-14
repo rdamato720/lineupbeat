@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-14T01:00:46.297556+00:00",
+  "updated_at": "2026-12-14T03:01:08.967879+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T23:55:38+00:00",
+      "latest_entry_at": "2026-12-14T00:51:50+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:50:36+00:00",
+      "latest_entry_at": "2026-12-14T03:00:36+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:58:52+00:00",
+      "latest_entry_at": "2026-12-14T02:43:55+00:00",
       "stale": false
     },
     {
@@ -70,7 +70,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T23:49:19+00:00",
+      "latest_entry_at": "2026-12-14T01:00:00+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T23:59:03+00:00",
+      "latest_entry_at": "2026-12-14T01:55:12+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:26:15+00:00",
+      "latest_entry_at": "2026-12-14T02:44:29+00:00",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-13T23:50:00+00:00",
+      "latest_entry_at": "2026-12-14T05:00:00+00:00",
       "stale": false
     },
     {
@@ -166,7 +166,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:10:05+00:00",
+      "latest_entry_at": "2026-12-14T02:16:08+00:00",
       "stale": false
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:21:07+00:00",
+      "latest_entry_at": "2026-12-14T00:35:00+00:00",
       "stale": false
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:09:32+00:00",
+      "latest_entry_at": "2026-12-14T01:07:32+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:35:00+00:00",
+      "latest_entry_at": "2026-12-14T02:09:00+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:43:21+00:00",
+      "latest_entry_at": "2026-12-14T02:56:51+00:00",
       "stale": false
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:22:00+00:00",
+      "latest_entry_at": "2026-12-14T01:58:37+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:50:36+00:00",
+      "latest_entry_at": "2026-12-14T03:00:36+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:58:52+00:00",
+      "latest_entry_at": "2026-12-14T02:43:55+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:25:45+00:00",
+      "latest_entry_at": "2026-12-14T02:47:24+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:33:52+00:00",
+      "latest_entry_at": "2026-12-14T01:00:00+00:00",
       "stale": false
     },
     {
@@ -348,9 +348,9 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:29:25+00:00",
+      "latest_entry_at": "2026-12-14T01:13:35+00:00",
       "stale": false
     },
     {
@@ -374,7 +374,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:16:20+00:00",
+      "latest_entry_at": "2026-12-13T22:06:00+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:30:00+00:00",
+      "latest_entry_at": "2026-12-14T00:30:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T20:12:00+00:00",
+      "latest_entry_at": "2026-12-14T02:46:00+00:00",
       "stale": false
     },
     {
@@ -430,23 +430,23 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:41:19+00:00",
+      "latest_entry_at": "2026-12-14T01:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:53:29+00:00",
+      "latest_entry_at": "2026-12-14T02:33:58+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:55:00+00:00",
+      "latest_entry_at": "2026-12-14T02:55:27+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:17:55+00:00",
+      "latest_entry_at": "2026-12-14T01:41:34+00:00",
       "stale": false
     },
     {
@@ -462,23 +462,23 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:16:51+00:00",
+      "latest_entry_at": "2026-12-14T01:20:38+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:31:45+00:00",
+      "latest_entry_at": "2026-12-14T01:05:53+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_gb",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-13T23:55:42+00:00",
+      "latest_entry_at": "2026-12-14T02:07:22+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T21:36:43+00:00",
+      "latest_entry_at": "2026-12-14T02:54:13+00:00",
       "stale": false
     },
     {
@@ -518,7 +518,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-13T21:40:47+00:00",
+      "latest_entry_at": "2026-12-14T01:05:57+00:00",
       "stale": false
     },
     {
@@ -526,15 +526,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T14:00:00+00:00",
+      "latest_entry_at": "2026-12-13T11:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:48:32+00:00",
+      "latest_entry_at": "2026-12-14T02:30:00+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-14T00:22:19+00:00",
+      "latest_entry_at": "2026-12-14T01:25:59+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,194 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-13T22:02:56+00:00",
+      "latest_entry_at": "2026-12-14T02:45:05+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "a15d21538c5e8ed42d14",
+      "headline": "Bills Injury Update: DJ Moore, Connor McGovern Sidelined vs. Packers",
+      "url": "https://www.si.com/nfl/bills/onsi/bills-injury-update-dj-moore-connor-mcgovern-sidelined-vs-packers",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "The Buffalo Bills are trailing big against the Green Bay Packers and are dealing with injuries to DJ Moore and Connor McGovern as well.",
+      "categories": [],
+      "published_at": "2026-12-14T02:52:49+00:00",
+      "players": [
+        {
+          "id": "00-0034827",
+          "name": "DJ Moore",
+          "team": "BUF",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "a62c9e8b7826d107fa1d",
+      "headline": "Painful Start for Packers With Two Key Injuries in Showdown Game vs. Bills",
+      "url": "https://www.si.com/nfl/packers/onsi/painful-start-for-packers-with-two-key-injuries-in-showdown-game-vs-bills",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "The Green Bay Packers lost two starters, Tucker Kraft and Brandon Cisse, during the first quarter of their game against the Buffalo Bills.",
+      "categories": [],
+      "published_at": "2026-12-14T02:32:18+00:00",
+      "players": [
+        {
+          "id": "00-0038996",
+          "name": "Tucker Kraft",
+          "team": "GB",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "bcdd767ca8b6a9745d72",
+      "headline": "Tucker Kraft Injury Update Tracker: Packers star relives a nightmare after another concerning development",
+      "url": "https://atozsports.com/nfl/green-bay-packers-news/tucker-kraft-injury-update-tracker/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "Tight end was carted off the field and immediately listed as questionable to return with a knee injury.",
+      "categories": [
+        "Green Bay Packers News",
+        "NFL",
+        "NFL Roster Builder",
+        "Packers Injury Updates",
+        "Tracker",
+        "Tucker Kraft"
+      ],
+      "published_at": "2026-12-14T02:19:27+00:00",
+      "players": [
+        {
+          "id": "00-0038996",
+          "name": "Tucker Kraft",
+          "team": "GB",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "0da31cfe2a3d10038809",
+      "headline": "Packers\u2019 Brandon Cisse, Tucker Kraft drop out vs. Bills",
+      "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90911/packers-brandon-cisse-drops-out-vs-bills-with-ankle-injury",
+      "source_id": "news_sbn_gb",
+      "source": "Acme Packing Company (SB Nation)",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "On the first play for the Green Bay Packers\u2019 defense, which resulted in a fumble recovery by edge defender Micah Parsons, the Packers lost a key starter: rookie cornerback Brandon Cisse. Cisse is currently being listed by Green Bay as questionable to return with an ankle injury. The second-round rookie has been starting at right [\u2026]",
+      "categories": [
+        "Green Bay Packers injuries",
+        "Green Bay Packers News"
+      ],
+      "published_at": "2026-12-14T02:07:22+00:00",
+      "players": [
+        {
+          "id": "00-0038996",
+          "name": "Tucker Kraft",
+          "team": "GB",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "d777cb7e35bddea7efd5",
+      "headline": "NY Giants\u2019 WR Malik Nabers played vs. Seahawks with 7 stitches in his finger",
+      "url": "https://www.bigblueview.com/new-york-giants-news/183816/ny-giants-wr-malik-nabers-played-vs-seahawks-with-7-stitches-in-his-finger",
+      "source_id": "news_sbn_nyg",
+      "source": "Big Blue View (SB Nation)",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "New York Giants wide receiver Malik Nabers played in Sunday\u2019s game against the Seattle Seahawks with seven stitches in his right ring finger. Nabers did not practice on Friday, with the reasons listed as \u201cheel/finger.\u201d Nabers was seen at his locker after practice on Thursday with a bloody bandage on his right hand. While he [\u2026]",
+      "categories": [
+        "New York Giants injuries",
+        "New York Giants News"
+      ],
+      "published_at": "2026-12-14T01:47:43+00:00",
+      "players": [
+        {
+          "id": "00-0039337",
+          "name": "Malik Nabers",
+          "team": "NYG",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "26801967a1806bc31e17",
+      "headline": "Bears Have a Hard Time Explaining How They Struggled to Beat Miami",
+      "url": "https://www.si.com/nfl/bears/onsi/bears-have-a-hard-time-explaining-how-they-struggled-to-beat-miami",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Interceptions, penalties and injuries combined to keep Miami in the game with Chicago before Caleb Williams and Co. squeezed out a 29-23 win.",
+      "categories": [],
+      "published_at": "2026-12-14T01:40:00+00:00",
+      "players": [
+        {
+          "id": "00-0039918",
+          "name": "Caleb Williams",
+          "team": "CHI",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "417647103ad7e381663d",
+      "headline": "Chicago Bears Injury Updates",
+      "url": "https://www.windycitygridiron.com/chicago-bears-injuries/129639/chicago-bears-injury-update-cam-lewis-devin-bush-stephen-carlson",
+      "source_id": "news_sbn_chi",
+      "source": "Windy City Gridiron (SB Nation)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "The Chicago Bears lost a few players to injury during their game against the Miami Dolphins. Tight end Stephen Carlson hurt his knee early in the game and was ruled doubtful to return, but he remained on the sideline. Starting safety Cam Lewis injured his ankle making a tackle and was carted off the field. [\u2026]",
+      "categories": [
+        "Chicago Bears Injuries"
+      ],
+      "published_at": "2026-12-14T01:20:38+00:00",
+      "players": [
+        {
+          "id": "00-0035039",
+          "name": "Stephen Carlson",
+          "team": "CHI",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "e1e825a86edc4e32d452",
+      "headline": "Chiefs\u2019 Patrick Mahomes Reveals What Happened on Late-Game Hamstring Grab Against Bengals",
+      "url": "https://www.si.com/nfl/chiefs/onsi/chiefs-patrick-mahomes-reveals-what-happened-on-late-game-hamstring-grab-against-bengals-01m9s0kvqvd0",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "KC"
+      ],
+      "feed_description": "Performance aside, Kansas City Chiefs quarterback Patrick Mahomes had a disheartening sign of a potential injury late in a 30-20 loss to the Cincinnati Bengals",
+      "categories": [],
+      "published_at": "2026-12-14T01:12:46+00:00",
+      "players": [
+        {
+          "id": "00-0033873",
+          "name": "Patrick Mahomes",
+          "team": "KC",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "b24112a8de1a6b2456bd",
       "headline": "Buffalo Bills vs. Green Bay Packers Inactives: Who's In, Who's Out For Week 14 Game",
@@ -837,29 +1020,6 @@
           "name": "Justin Herbert",
           "team": "LAC",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "417647103ad7e381663d",
-      "headline": "Chicago Bears Injury Updates",
-      "url": "https://www.windycitygridiron.com/chicago-bears-injuries/129639/chicago-bears-injury-update-cam-lewis-devin-bush-stephen-carlson",
-      "source_id": "news_sbn_chi",
-      "source": "Windy City Gridiron (SB Nation)",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "The Chicago Bears lost a few players to injury during their game against the Miami Dolphins. Tight end Stephen Carlson hurt his knee early in the game and was ruled doubtful to return, but he has remained on the sideline. Starting safety Cam Lewis injured his ankle making a tackle and was carted off the [\u2026]",
-      "categories": [
-        "Chicago Bears Injuries"
-      ],
-      "published_at": "2026-12-13T20:27:37+00:00",
-      "players": [
-        {
-          "id": "00-0035039",
-          "name": "Stephen Carlson",
-          "team": "CHI",
-          "position": "TE"
         }
       ]
     },
@@ -3792,165 +3952,6 @@
       "categories": [],
       "published_at": "2026-12-11T20:34:38+00:00",
       "players": []
-    },
-    {
-      "id": "f890bb0d6ef7f2e1139a",
-      "headline": "Chiefs-Bengals Week 14 Final injury report: L\u2019Jarius Sneed won\u2019t return yet",
-      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/218997/chiefs-bengals-week-14-final-injury-report-ljarius-sneed-wont-return-yet",
-      "source_id": "news_sbn_kc",
-      "source": "Arrowhead Pride (SB Nation)",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "Each practice day this season, the Kansas City Chiefs release an official injury report ahead of the next game. In Week 14, the Chiefs play the Cincinnati Bengals on the road on Sunday afternoon. Here is the Chiefs\u2019 final official injury report of the week, courtesy of the team\u2019s official website: Chiefs The following players were [\u2026]",
-      "categories": [
-        "Kansas City Chiefs Injuries",
-        "Kansas City Chiefs News"
-      ],
-      "published_at": "2026-12-11T20:30:00+00:00",
-      "players": []
-    },
-    {
-      "id": "bd06295e2ad0fd4ed34d",
-      "headline": "TE Darnell Washington returns to Steelers practice Friday",
-      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-injuries/179368/te-darnell-washington-returns-to-steelers-practice-friday-injury-report-jaguars-week-14-jack-sawyer",
-      "source_id": "news_sbn_pit",
-      "source": "Behind the Steel Curtain (SB Nation)",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "After missing Thursday\u2019s practice with a knee issue, Steelers tight end Darnell Washington was back to full participation on Friday, according to the team\u2019s official injury report. Also full participants were running back Rico Dowdle (concussion) and cornerback Donte Kent (knee). Kent is still on the Steelers\u2019 physically unable to perform list, but is designated [\u2026]",
-      "categories": [
-        "Pittsburgh Steelers Injuries",
-        "Pittsburgh Steelers News"
-      ],
-      "published_at": "2026-12-11T20:26:57+00:00",
-      "players": [
-        {
-          "id": "00-0036139",
-          "name": "Rico Dowdle",
-          "team": "PIT",
-          "position": "RB"
-        },
-        {
-          "id": "00-0038558",
-          "name": "Darnell Washington",
-          "team": "PIT",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "eaecc68d1cb4f0a5d258",
-      "headline": "Raiders injury news: Brock Bowers is expected to play in Week 14",
-      "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148639/raiders-injury-news-brock-bowers-play-week",
-      "source_id": "news_sbn_lv",
-      "source": "Silver And Black Pride (SB Nation)",
-      "teams": [
-        "LV"
-      ],
-      "feed_description": "As has been the expectation since last week, it appears the Las Vegas Raiders will get superstar tight end Brock Bowers on Sunday when they host the Los Angels Chargers at Allegiant Stadium. Kickoff is set for 1:05 p.m. PT. Bowers has practiced all week after he missed the past two games with an ankle [\u2026]",
-      "categories": [
-        "Las Vegas Raiders Injuries",
-        "Las Vegas Raiders News"
-      ],
-      "published_at": "2026-12-11T20:21:59+00:00",
-      "players": [
-        {
-          "id": "00-0039338",
-          "name": "Brock Bowers",
-          "team": "LV",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "3e94a218253528b49f1c",
-      "headline": "Cam Skattebo Says He's 'Ready' to Return for Giants vs. Seahawks",
-      "url": "https://www.si.com/nfl/giants/onsi/giants-cam-skattebo-calf-injury-return-seahawks-01m9kbph87gc",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "Giants running back Cam Skattebo says he's ready to return from a calf injury Sunday in Seattle, and the numbers show how much New York's offense needs him.",
-      "categories": [],
-      "published_at": "2026-12-11T20:20:23+00:00",
-      "players": [
-        {
-          "id": "00-0040715",
-          "name": "Cam Skattebo",
-          "team": "NYG",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "c582c6c4b503271016d9",
-      "headline": "Week 14 Injury Report | Chiefs vs Bengals",
-      "url": "https://www.bengals.com/news/week-14-2026-injury-report-chiefs-bengals",
-      "source_id": "news_official_cin",
-      "source": "Cincinnati Bengals (official)",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "Take a look at the injury reports of the Cincinnati Bengals and the Kansas City Chiefs leading into Week 14 of the 2026 season.",
-      "categories": [
-        "latest news",
-        "centerpiece",
-        "Injury Report",
-        "latest stories",
-        "Kansas City Chiefs at Cincinnati Bengals (2026-REG-14)"
-      ],
-      "published_at": "2026-12-11T20:15:00+00:00",
-      "players": []
-    },
-    {
-      "id": "ee79fa1b2c2bd930d4c2",
-      "headline": "Buccaneers-Ravens Injury Report Dec.11: Winfield Jr. and Skule Ruled Out",
-      "url": "https://www.buccaneers.com/news/buccaneers-ravens-injury-report-dec-11-winfield-jr-and-skule-ruled-out",
-      "source_id": "news_official_tb",
-      "source": "Tampa Bay Buccaneers (official)",
-      "teams": [
-        "TB"
-      ],
-      "feed_description": "A look at Fridays injury report ahead of the Week 14 matchup",
-      "categories": [
-        "Featured",
-        "Injury Report",
-        "Week 14 2026 Ravens"
-      ],
-      "published_at": "2026-12-11T20:11:36+00:00",
-      "players": []
-    },
-    {
-      "id": "3e2d469b0e4e67e35925",
-      "headline": "Bears vs Dolphins Injury Report: D\u2019Andre Swift is Questionable",
-      "url": "https://www.windycitygridiron.com/chicago-bears-injuries/129565/bears-vs-dolphins-injury-report-dandre-swift-is-questionable-kyler-gordon",
-      "source_id": "news_sbn_chi",
-      "source": "Windy City Gridiron (SB Nation)",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "The Chicago Bears and the Miami Dolphins just released their final injury reports for Sunday\u2019s game, so let\u2019s get into them. No surprises for the Bears this week, as both players ruled out were expected to miss this week\u2019s game: tight end Colston Loveland (knee) and defensive back/special team ace Josh Blackwell (ankle). UPDATE: The [\u2026]",
-      "categories": [
-        "Chicago Bears Injuries"
-      ],
-      "published_at": "2026-12-11T20:09:13+00:00",
-      "players": [
-        {
-          "id": "00-0036275",
-          "name": "D'Andre Swift",
-          "team": "CHI",
-          "position": "RB"
-        },
-        {
-          "id": "00-0040126",
-          "name": "Colston Loveland",
-          "team": "CHI",
-          "position": "TE"
-        }
-      ]
     }
   ]
 }
