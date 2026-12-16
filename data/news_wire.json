@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:54:14.113638+00:00",
+  "updated_at": "2026-12-16T15:00:58.321932+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:36:03+00:00",
+      "latest_entry_at": "2026-12-16T14:45:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:20:06+00:00",
+      "latest_entry_at": "2026-12-16T14:54:21+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:34:55+00:00",
+      "latest_entry_at": "2026-12-16T14:54:21+00:00",
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T18:30:00+00:00",
+      "latest_entry_at": "2026-12-16T14:56:07+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-15T21:28:07+00:00",
+      "latest_entry_at": "2026-12-16T14:53:26+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:36:03+00:00",
+      "latest_entry_at": "2026-12-16T14:45:00+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:20:06+00:00",
+      "latest_entry_at": "2026-12-16T14:54:21+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T12:30:00+00:00",
+      "latest_entry_at": "2026-12-16T13:30:00+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T16:00:00+00:00",
+      "latest_entry_at": "2026-12-16T12:30:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:21:26+00:00",
+      "latest_entry_at": "2026-12-15T20:49:43+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T12:00:00+00:00",
+      "latest_entry_at": "2026-12-16T14:30:00+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T13:00:00+00:00",
+      "latest_entry_at": "2026-12-15T22:02:58+00:00",
       "stale": false
     },
     {
@@ -414,15 +414,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T22:38:00+00:00",
+      "latest_entry_at": "2026-12-16T14:39:34+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-15T20:27:26+00:00",
+      "latest_entry_at": "2026-12-16T02:50:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:00:00+00:00",
+      "latest_entry_at": "2026-12-16T14:30:00+00:00",
       "stale": false
     },
     {
@@ -2577,6 +2577,35 @@
       ]
     },
     {
+      "id": "85ae3e1af9d69cee341b",
+      "headline": "Los Angeles Chargers news: Daiyan Henley still not practicing",
+      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67858/los-angeles-chargers-news-daiyan-henley-still-not-practicing",
+      "source_id": "news_sbn_lac",
+      "source": "Bolts From The Blue (SB Nation)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "Good morning, Chargers fans! The Bolts finished up their second practice of the week a bit later than usual on Tuesday and it looks like little changed from their estimated report on Monday. For the second consecutive practice, Tre\u2019 Harris (back), Travis Burke (shoulder), Derwin James (hamstring), and David Njoku (shoulder) were all given a [\u2026]",
+      "categories": [
+        "Los Angeles Chargers News"
+      ],
+      "published_at": "2026-12-14T02:50:00+00:00",
+      "players": [
+        {
+          "id": "00-0033885",
+          "name": "David Njoku",
+          "team": "LAC",
+          "position": "TE"
+        },
+        {
+          "id": "00-0040727",
+          "name": "Tre Harris",
+          "team": "LAC",
+          "position": "WR"
+        }
+      ]
+    },
+    {
       "id": "a62c9e8b7826d107fa1d",
       "headline": "Three Packers Starters Injured and Out for Showdown Game vs. Bills",
       "url": "https://www.si.com/nfl/packers/onsi/painful-start-for-packers-with-two-key-injuries-in-showdown-game-vs-bills",
@@ -4035,37 +4064,6 @@
           "name": "Tank Bigsby",
           "team": "PHI",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "be68004c552f7cf4e520",
-      "headline": "Jets List 6 Players Inactive Against Denver Broncos",
-      "url": "https://www.newyorkjets.com/news/jets-vs-broncos-nfl-game-inactives-12-13-2026",
-      "source_id": "news_official_nyj",
-      "source": "New York Jets (official)",
-      "teams": [
-        "NYJ"
-      ],
-      "feed_description": "Jarvis Brownlee Jr., Blake Freeland, Jack Heflin, Tim Patrick, Trevin Wallace and Jelani Woods Inactive for Week 14",
-      "categories": [
-        "Inactives",
-        "Latest Headlines",
-        "News"
-      ],
-      "published_at": "2026-12-13T16:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0033375",
-          "name": "Tim Patrick",
-          "team": "NYJ",
-          "position": "WR"
-        },
-        {
-          "id": "00-0037755",
-          "name": "Jelani Woods",
-          "team": "NYJ",
-          "position": "TE"
         }
       ]
     }
