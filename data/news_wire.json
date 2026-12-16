@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:00:57.564507+00:00",
+  "updated_at": "2026-12-16T03:43:40.239267+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T02:59:43+00:00",
+      "latest_entry_at": "2026-12-16T03:32:21+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T00:13:17+00:00",
+      "latest_entry_at": "2026-12-16T03:43:18+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-16T02:59:43+00:00",
+      "latest_entry_at": "2026-12-16T03:32:21+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T00:13:17+00:00",
+      "latest_entry_at": "2026-12-16T03:43:18+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-15T11:07:52+00:00",
+      "latest_entry_at": "2026-12-15T22:44:06+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T16:00:00+00:00",
+      "latest_entry_at": "2026-12-15T12:00:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T23:35:57+00:00",
+      "latest_entry_at": "2026-12-15T18:40:18+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-15T22:15:14+00:00",
+      "latest_entry_at": "2026-12-15T17:35:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-15T23:00:00+00:00",
+      "latest_entry_at": "2026-12-16T03:00:00+00:00",
       "stale": false
     },
     {
@@ -548,13 +548,34 @@
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T02:36:44+00:00",
+      "latest_entry_at": "2026-12-15T02:50:28+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "6a437502c30acd04564d",
+      "headline": "Chiefs Heavily Represented With 13 Players Featured on Initial Pro Bowl Fan Voting Release",
+      "url": "https://www.si.com/nfl/chiefs/onsi/chiefs-heavily-represented-with-13-players-on-initial-pro-bowl-fan-voting-release-01m9ycxg2n78",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "KC"
+      ],
+      "feed_description": "Travis Kelce, Creed Humphrey and George Karlaftis headline a baker's dozen of Kansas City standouts inside the top 10.",
+      "categories": [],
+      "published_at": "2026-12-16T03:19:32+00:00",
+      "players": [
+        {
+          "id": "00-0030506",
+          "name": "Travis Kelce",
+          "team": "KC",
+          "position": "TE"
+        }
+      ]
+    },
     {
       "id": "9fbc253247c5472bce1a",
       "headline": "Seahawks Injury Report Features Progress for Abraham Lucas and Jarran Reed",
@@ -789,6 +810,36 @@
           "name": "Stephen Carlson",
           "team": "CHI",
           "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "3d5c4d7043ea9bad9a00",
+      "headline": "A.J. Brown\u2019s disappointing regular season comes to an unceremonious end",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/147504/aj-browns-regular-season-over-playoff-return-injury",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "A.J. Brown will not return to the New England Patriots this regular season. The big-ticket offseason addition will have to spend the next four games on injured reserve now that teammate TreVeyon Henderson has taken the Patriots\u2019 eighth and final IR-return spot. It is an unceremonious end to one of the most disappointing regular seasons [\u2026]",
+      "categories": [
+        "New England Patriots Injuries",
+        "New England Patriots News"
+      ],
+      "published_at": "2026-12-15T22:44:06+00:00",
+      "players": [
+        {
+          "id": "00-0035676",
+          "name": "A.J. Brown",
+          "team": "NE",
+          "position": "WR"
+        },
+        {
+          "id": "00-0040734",
+          "name": "TreVeyon Henderson",
+          "team": "NE",
+          "position": "RB"
         }
       ]
     },
@@ -4053,57 +4104,6 @@
           "name": "Omar Cooper",
           "team": "NYJ",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "706e87832ee1678babb9",
-      "headline": "Jaguars Saturday: Washington Ruled Out",
-      "url": "https://www.jaguars.com/news/jaguars-saturday-washington-ruled-out",
-      "source_id": "news_official_jax",
-      "source": "Jacksonville Jaguars (official)",
-      "teams": [
-        "JAX"
-      ],
-      "feed_description": "WR Parker Washington will miss a third consecutive game when the AFC South-leading Jaguars (8-4) play host to the AFC North-leading Pittsburgh Steelers (8-4) at EverBank Stadium Monday",
-      "categories": [
-        "News - Jaguars News",
-        "Front Page Headline",
-        "News - Front Page Headline",
-        "News - Game Week",
-        "Pittsburgh Steelers at Jacksonville Jaguars (2026-REG-14)",
-        "Parker Washington",
-        "J.K. Dobbins",
-        "Liam Coen"
-      ],
-      "published_at": "2026-12-12T21:39:43+00:00",
-      "players": [
-        {
-          "id": "00-0038606",
-          "name": "Parker Washington",
-          "team": "JAX",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "481ba49188d0f93252a7",
-      "headline": "10 Commanders Quotes Show Why Washington\u2019s Fix Starts Before the Snap",
-      "url": "https://www.si.com/nfl/commanders/onsi/commanders-top-10-quotes-texans-week-14",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "Jayden Daniels on the huddle, Daronte Jones on Tennessee\u2019s late screen, and Dan Quinn on what Washington has to get right against Houston.",
-      "categories": [],
-      "published_at": "2026-12-12T21:33:33+00:00",
-      "players": [
-        {
-          "id": "00-0039910",
-          "name": "Jayden Daniels",
-          "team": "WAS",
-          "position": "QB"
         }
       ]
     }
