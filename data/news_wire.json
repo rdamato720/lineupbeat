@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T01:00:47.934501+00:00",
+  "updated_at": "2026-12-16T03:00:57.564507+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-15T23:01:18+00:00",
+      "latest_entry_at": "2026-12-16T00:53:54+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T00:55:42+00:00",
+      "latest_entry_at": "2026-12-16T02:59:43+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T22:48:21+00:00",
+      "latest_entry_at": "2026-12-16T01:30:54+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-15T20:30:26+00:00",
+      "latest_entry_at": "2026-12-16T01:36:47+00:00",
       "stale": false
     },
     {
@@ -252,9 +252,9 @@
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-16T00:01:12+00:00",
+      "latest_entry_at": "2026-12-16T02:37:09+00:00",
       "stale": false
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-15T22:00:00+00:00",
+      "latest_entry_at": "2026-12-16T01:54:11+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-16T00:55:42+00:00",
+      "latest_entry_at": "2026-12-16T02:59:43+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-15T15:27:52+00:00",
+      "latest_entry_at": "2026-12-15T11:07:52+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T18:40:18+00:00",
+      "latest_entry_at": "2026-12-15T23:35:57+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T20:00:00+00:00",
+      "latest_entry_at": "2026-12-16T00:31:25+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T22:00:00+00:00",
+      "latest_entry_at": "2026-12-16T01:30:00+00:00",
       "stale": false
     },
     {
@@ -468,9 +468,9 @@
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 0,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-15T12:30:00+00:00",
+      "latest_entry_at": "2026-12-15T21:33:45+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-15T22:48:26+00:00",
+      "latest_entry_at": "2026-12-16T01:19:09+00:00",
       "stale": false
     },
     {
@@ -532,29 +532,87 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-15T17:45:00+00:00",
+      "latest_entry_at": "2026-12-15T23:46:43+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-15T20:33:26+00:00",
+      "latest_entry_at": "2026-12-15T22:47:37+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-15T22:50:59+00:00",
+      "latest_entry_at": "2026-12-16T02:36:44+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "9fbc253247c5472bce1a",
+      "headline": "Seahawks Injury Report Features Progress for Abraham Lucas and Jarran Reed",
+      "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-features-progress-abraham-lucas-jarran-reed",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The first injury report of the week for the Seattle Seahawks and Philadelphia Eagles is out, and there\u2019s some stuff to get excited about for Seahawk fans.",
+      "categories": [],
+      "published_at": "2026-12-16T02:38:13+00:00",
+      "players": []
+    },
+    {
+      "id": "7f31bd665e2ab3109b84",
+      "headline": "Week 15 Injury Report Seahawks at Eagles",
+      "url": "https://www.seahawks.com/news/week-15-injury-report-seahawks-at-eagles",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Official practice designations going into the Seahawks\u2019 Week 15 game at Philadelphia.",
+      "categories": [
+        "News: Injury Report",
+        "News: Stories",
+        "News: National Feature",
+        "Homepage Hero",
+        "Homepage Top Headlines"
+      ],
+      "published_at": "2026-12-16T02:37:09+00:00",
+      "players": []
+    },
+    {
+      "id": "d762ff7efdb95e8030cd",
+      "headline": "Seahawks-Eagles Tuesday injury report: Abraham Lucas limited, Rashid Shaheed sits walkthrough",
+      "url": "https://www.fieldgulls.com/seattle-seahawks-news/182459/seahawks-eagles-tuesday-injury-report-abraham-lucas-limited-rashid-shaheed-sits-nfl-news",
+      "source_id": "news_sbn_sea",
+      "source": "Field Gulls (SB Nation)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The Seattle Seahawks have another short week with a Saturday matchup on the road against the Philadelphia Eagles. With one less day to prepare, the practice schedule is compressed with Tuesday\u2019s practice conducted as a walkthrough. As such, the practice participation designations are an estimation. There was a bit of good news with both Abraham [\u2026]",
+      "categories": [
+        "Seattle Seahawks Injuries",
+        "Seattle Seahawks News"
+      ],
+      "published_at": "2026-12-16T02:36:44+00:00",
+      "players": [
+        {
+          "id": "00-0037545",
+          "name": "Rashid Shaheed",
+          "team": "SEA",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "9620a347f81ab3d8dca7",
       "headline": "Chargers vs. 49ers Injury Report: James Limited, Matlock Doesn't Practice Ahead of Week 15",
@@ -642,6 +700,29 @@
           "name": "Darius Cooper",
           "team": "PHI",
           "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "c7fdf0fdbf013bf146fa",
+      "headline": "Rams sign new tight end to practice squad",
+      "url": "https://www.turfshowtimes.com/los-angeles-rams-roster/157528/rams-transactions-zach-horton-practice-squad",
+      "source_id": "news_sbn_lar",
+      "source": "Turf Show Times (SB Nation)",
+      "teams": [
+        "LAR"
+      ],
+      "feed_description": "The Los Angeles Rams moved around developmental tight ends on Tuesday, signing Zach Horton to the practice squad and placing Dan Villari on the injured list. The moves involve both things that the Rams have an abundance of this year: Tight ends and injuries. Could we see Horton before the end of the season? Who [\u2026]",
+      "categories": [
+        "Los Angeles Rams Roster"
+      ],
+      "published_at": "2026-12-15T23:46:43+00:00",
+      "players": [
+        {
+          "id": "00-0041422",
+          "name": "Dan Villari",
+          "team": "LAR",
+          "position": "TE"
         }
       ]
     },
@@ -4023,99 +4104,6 @@
           "name": "Jayden Daniels",
           "team": "WAS",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "7d6265a9932ef2b16417",
-      "headline": "Commanders roster moves: Luke McCaffrey to IR, two elevated vs. Texans",
-      "url": "https://www.hogshaven.com/washington-commanders-roster/461339/commanders-roster-moves-luke-mccaffrey-injured-reserve-jaden-bradley-byron-cowart-houston-texans",
-      "source_id": "news_sbn_was",
-      "source": "Hogs Haven (SB Nation)",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "The Commanders have placed receiver and primary return man Luke McCaffrey on injured reserve with a neck injury, the team announced on Saturday amid a series of roster moves. Washington signed linebacker Austin Keys to the active roster, adding positional depth and special teams help after Ale Kaho (hamstring) was lost to IR. Jordan Magee [\u2026]",
-      "categories": [
-        "Washington Commanders Roster"
-      ],
-      "published_at": "2026-12-12T21:31:12+00:00",
-      "players": [
-        {
-          "id": "00-0039355",
-          "name": "Luke McCaffrey",
-          "team": "WAS",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "1b14751d543910364eb2",
-      "headline": "Injury Report: Week 14 Dolphins vs Bears",
-      "url": "https://www.miamidolphins.com/news/injury-report-week-14-dolphins-vs-bears",
-      "source_id": "news_official_mia",
-      "source": "Miami Dolphins (official)",
-      "teams": [
-        "MIA"
-      ],
-      "feed_description": "Check out the official Week 14 injury report for the Miami Dolphins.",
-      "categories": [
-        "Content - Feature",
-        "Written Content - Latest Stories",
-        "Chicago Bears at Miami Dolphins (2026-REG-14)"
-      ],
-      "published_at": "2026-12-12T21:25:00+00:00",
-      "players": []
-    },
-    {
-      "id": "ebdd4eb8ff179dda7a2f",
-      "headline": "Dolphins do not activate Malik Willis; Kyle McCord remains starting quarterback",
-      "url": "https://www.thephinsider.com/miami-dolphins-injuries/125986/malik-willis-injury-update-vs-bears-ir-kyle-mccord-start",
-      "source_id": "news_sbn_mia",
-      "source": "The Phinsider (SB Nation)",
-      "teams": [
-        "MIA"
-      ],
-      "feed_description": "Miami Dolphins starting quarterback Malik Willis remains on injured reserve as the team prepares for their Week 14 game against the Chicago Bears. Willis, who has been sidelined for the last four games with groin and core injuries, returned to practice this week as the team opened his 21-day practice window. The team did not [\u2026]",
-      "categories": [
-        "Miami Dolphins Injuries"
-      ],
-      "published_at": "2026-12-12T21:16:55+00:00",
-      "players": [
-        {
-          "id": "00-0038128",
-          "name": "Malik Willis",
-          "team": "MIA",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "d5439a41d332a5bfe30e",
-      "headline": "Packers confirm suspicion with one roster move amid a flurry of transactions ahead of Bills showdown",
-      "url": "https://atozsports.com/nfl/green-bay-packers-news/coleman-owen-roster-moves-week-14/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "GB"
-      ],
-      "feed_description": "Skyy Moore was ruled out with a rib injury after missing practice all week, leaving Green Bay with a void in the return game against Buffalo.",
-      "categories": [
-        "Green Bay Packers News",
-        "NFL",
-        "American Football",
-        "Coleman Owen",
-        "Practice Squad Elevations",
-        "Roster Moves",
-        "Skyy Moore"
-      ],
-      "published_at": "2026-12-12T21:06:51+00:00",
-      "players": [
-        {
-          "id": "00-0038090",
-          "name": "Skyy Moore",
-          "team": "GB",
-          "position": "WR"
         }
       ]
     }
