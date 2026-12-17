@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T03:00:52.060561+00:00",
+  "updated_at": "2026-12-17T05:00:41.251157+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:28:22+00:00",
+      "latest_entry_at": "2026-12-17T02:52:50+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T02:45:00+00:00",
+      "latest_entry_at": "2026-12-17T04:47:20+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:05:39+00:00",
+      "latest_entry_at": "2026-12-17T03:39:49+00:00",
       "stale": false
     },
     {
@@ -206,7 +206,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T21:00:00+00:00",
+      "latest_entry_at": "2026-12-17T03:32:08+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 4,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T02:45:00+00:00",
+      "latest_entry_at": "2026-12-17T04:47:20+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:05:39+00:00",
+      "latest_entry_at": "2026-12-17T03:39:49+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-16T23:36:27+00:00",
+      "latest_entry_at": "2026-12-17T05:00:00+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:00:00+00:00",
+      "latest_entry_at": "2026-12-16T17:00:00+00:00",
       "stale": false
     },
     {
@@ -516,9 +516,9 @@
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:22:30+00:00",
+      "latest_entry_at": "2026-12-16T17:44:40+00:00",
       "stale": false
     },
     {
@@ -532,9 +532,9 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:58:00+00:00",
+      "latest_entry_at": "2026-12-16T13:50:00+00:00",
       "stale": false
     },
     {
@@ -550,7 +550,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:55:53+00:00",
+      "latest_entry_at": "2026-12-17T03:17:14+00:00",
       "stale": false
     }
   ],
@@ -578,6 +578,29 @@
           "name": "Dallas Goedert",
           "team": "PHI",
           "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "d490e6e4c8c91b15ad51",
+      "headline": "Kedon Slovis grounded and staying in the moment ahead of 2nd career start",
+      "url": "https://arizonasports.com/nfl/arizona-cardinals/kedon-slovis-grounded-and-staying-in-the-moment-ahead-of-2nd-career-start",
+      "source_id": "arizona_sports_tyler_drake",
+      "source": "Arizona Sports",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "Arizona Cardinals quarterback Kedon Slovis is getting too far ahead of himself after getting the starting nod for a second straight game.",
+      "categories": [
+        "Arizona Cardinals"
+      ],
+      "published_at": "2026-12-17T02:31:50+00:00",
+      "players": [
+        {
+          "id": "00-0039577",
+          "name": "Kedon Slovis",
+          "team": "ARI",
+          "position": "QB"
         }
       ]
     },
@@ -3921,30 +3944,6 @@
           "name": "D'Andre Swift",
           "team": "CHI",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "f2093288500ca5da547a",
-      "headline": "Chiefs QB Patrick Mahomes nursing hamstring injury ahead of Patriots game",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/147267/chiefs-qb-patrick-mahomes-nursing-hamstring-injury-patriots-game",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "Tommy DeVito is not the only quarterback facing injury questions ahead of the New England Patriots\u2019 Week 15 game against the Kansas City Chiefs. Patrick Mahomes, DeVito\u2019s Chiefs counterpart, is nursing a hamstring ailment. The issue popped up in the fourth quarter of Kansas City\u2019s 30-20 loss to the Cincinnati Bengals on Sunday. \u201cI was [\u2026]",
-      "categories": [
-        "Around the NFL",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-14T10:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0038476",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "position": "QB"
         }
       ]
     }
