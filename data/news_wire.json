@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T01:00:48.032036+00:00",
+  "updated_at": "2026-12-17T02:49:54.220558+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-16T21:49:16+00:00",
+      "latest_entry_at": "2026-12-17T00:28:22+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:55:37+00:00",
+      "latest_entry_at": "2026-12-17T02:37:07+00:00",
       "stale": false
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-16T18:00:00+00:00",
+      "latest_entry_at": "2026-12-16T21:52:19+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-16T20:40:00+00:00",
+      "latest_entry_at": "2026-12-17T01:19:30+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-16T23:34:43+00:00",
+      "latest_entry_at": "2026-12-17T01:33:10+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 7,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:55:37+00:00",
+      "latest_entry_at": "2026-12-17T02:37:07+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-16T14:30:00+00:00",
+      "latest_entry_at": "2026-12-16T17:04:24+00:00",
       "stale": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-16T17:34:00+00:00",
+      "latest_entry_at": "2026-12-16T23:22:14+00:00",
       "stale": false
     },
     {
@@ -534,27 +534,85 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-16T21:33:18+00:00",
+      "latest_entry_at": "2026-12-17T00:58:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-16T21:05:11+00:00",
+      "latest_entry_at": "2026-12-16T21:46:22+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-16T18:06:20+00:00",
+      "latest_entry_at": "2026-12-17T00:55:53+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "1a7d1b948b234e2a21e9",
+      "headline": "Commanders Podium Notebook: High Snaps Can Cost Jayden Daniels More Than Yards",
+      "url": "https://www.si.com/nfl/commanders/onsi/commanders-podium-jayden-daniels-high-snaps",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "WAS"
+      ],
+      "feed_description": "Dan Quinn explains why Lucas Patrick\u2019s high snaps matter to Jayden Daniels and how the Commanders could use Andrew Wylie against the Falcons.",
+      "categories": [],
+      "published_at": "2026-12-17T02:24:24+00:00",
+      "players": [
+        {
+          "id": "00-0039910",
+          "name": "Jayden Daniels",
+          "team": "WAS",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "833b6d70be6d4e23d461",
+      "headline": "Seahawks Injury Report Has Lots of Good News, Abe Lucas, Jarran Reed, More",
+      "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-has-lots-good-news-abe-lucas-jarran-reed-more",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The second injury report of the week for the Seattle Seahawks is just what the Doctor ordered if you want this team to be getting close to full power.",
+      "categories": [],
+      "published_at": "2026-12-17T01:17:58+00:00",
+      "players": []
+    },
+    {
+      "id": "0c891db7ad8c5024c63a",
+      "headline": "Seahawks-Eagles Wednesday injury report: Abe Lucas, Jarran Reed take big steps toward return",
+      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/182506/seahawks-eagles-wednesday-injury-report-abe-lucas-jarran-reed-big-steps-toward-return",
+      "source_id": "news_sbn_sea",
+      "source": "Field Gulls (SB Nation)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "It\u2019s a much better looking Week 15 injury report for the Seattle Seahawks on Wednesday than we saw on Tuesday. Rashid Shaheed, Jarran Reed, and Abe Lucas were all notable full participants after either being limited or non-participants in Tuesday\u2019s walkthrough. Reed and Lucas have both been out for the past three weeks with their [\u2026]",
+      "categories": [
+        "Seattle Seahawks Injuries"
+      ],
+      "published_at": "2026-12-17T00:55:53+00:00",
+      "players": [
+        {
+          "id": "00-0037545",
+          "name": "Rashid Shaheed",
+          "team": "SEA",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "b93cfb9aac54272e7ec4",
       "headline": "Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC",
@@ -765,6 +823,29 @@
           "id": "00-0038606",
           "name": "Parker Washington",
           "team": "JAX",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "0dbc1619c704a1af2eeb",
+      "headline": "Eagles Injury Report: Riq Woolen among 4 players who did not practice",
+      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193956/eagles-injury-report-riq-woolen-among-4-players-who-did-not-practice",
+      "source_id": "news_sbn_phi",
+      "source": "Bleeding Green Nation (SB Nation)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "The Philadelphia Eagles issued their second official injury report of the week on Wednesday in advance of their Week 15 Saturday game against the Seattle Seahawks. The Eagles listed four players under DID NOT PARTICIPATE: Darius Cooper, Drew Kendall, Riq Woolen, and Kelee Ringo. All four players were listed under DNP for the second day [\u2026]",
+      "categories": [
+        "Philadelphia Eagles injuries"
+      ],
+      "published_at": "2026-12-16T23:22:14+00:00",
+      "players": [
+        {
+          "id": "00-0040024",
+          "name": "Darius Cooper",
+          "team": "PHI",
           "position": "WR"
         }
       ]
@@ -3864,103 +3945,6 @@
           "name": "Tommy DeVito",
           "team": "NE",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "e5669cb02147eb653897",
-      "headline": "Packers do not suspect Tucker Kraft of having an ACL tear",
-      "url": "https://www.acmepackingcompany.com/green-bay-packers-injuries/90959/packers-do-not-suspect-tucker-kraft-of-having-an-acl-tear",
-      "source_id": "news_sbn_gb",
-      "source": "Acme Packing Company (SB Nation)",
-      "teams": [
-        "GB"
-      ],
-      "feed_description": "In the post-game press conference, head coach Matt LaFleur stated that Green Bay Packers tight end Tucker Kraft is not suspected to have an ACL tear, though he was noncommittal about a return timeline for the player. The Twitter Doctors have rallied around the idea that Kraft dislocated his kneecap (which was later reset, as [\u2026]",
-      "categories": [
-        "Green Bay Packers injuries",
-        "Green Bay Packers News"
-      ],
-      "published_at": "2026-12-14T06:16:13+00:00",
-      "players": [
-        {
-          "id": "00-0038996",
-          "name": "Tucker Kraft",
-          "team": "GB",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "d46266d3b433d52ef74c",
-      "headline": "7 winners and 5 losers from Bills\u2019 miraculous comeback against Packers: Vintage Josh Allen returns in Green Bay on Sunday Night",
-      "url": "https://atozsports.com/nfl/buffalo-bills-news/winners-losers-bills-packers-josh-allen-james-cook-dj-moore-keon-coleman/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills looked dead on arrival in Green Bay before scratching and clawing their way to a road win in frigid conditions. Here is who carried the comeback, and who has plenty to clean up after a wild night.",
-      "categories": [
-        "Buffalo Bills News",
-        "NFL",
-        "American Football",
-        "Bills News",
-        "Josh Allen",
-        "Wildcat"
-      ],
-      "published_at": "2026-12-14T06:00:20+00:00",
-      "players": [
-        {
-          "id": "00-0034857",
-          "name": "Josh Allen",
-          "team": "BUF",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "ace178a8a8b6a52bc427",
-      "headline": "Giants' Malik Nabers Reveals Finger Injury He Battled in Seattle",
-      "url": "https://www.si.com/nfl/giants/onsi/giants-malik-nabers-finger-stitches-seahawks-loss-nfc-east-01m9sbmgwedh",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "Malik Nabers needed seven stitches in his right middle finger but still caught seven passes, then put the Giants' loss and the tight NFC East race in focus.",
-      "categories": [],
-      "published_at": "2026-12-14T04:08:25+00:00",
-      "players": [
-        {
-          "id": "00-0039337",
-          "name": "Malik Nabers",
-          "team": "NYG",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "0da31cfe2a3d10038809",
-      "headline": "Packers\u2019 Brandon Cisse, Tucker Kraft drop out vs. Bills",
-      "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90911/packers-brandon-cisse-drops-out-vs-bills-with-ankle-injury",
-      "source_id": "news_sbn_gb",
-      "source": "Acme Packing Company (SB Nation)",
-      "teams": [
-        "GB"
-      ],
-      "feed_description": "On the first play for the Green Bay Packers\u2019 defense, which resulted in a fumble recovery by edge defender Micah Parsons, the Packers lost a key starter: rookie cornerback Brandon Cisse. Cisse is currently being listed by Green Bay as questionable to return with an ankle injury. The second-round rookie has been starting at right [\u2026]",
-      "categories": [
-        "Green Bay Packers injuries",
-        "Green Bay Packers News"
-      ],
-      "published_at": "2026-12-14T03:19:10+00:00",
-      "players": [
-        {
-          "id": "00-0038996",
-          "name": "Tucker Kraft",
-          "team": "GB",
-          "position": "TE"
         }
       ]
     }
