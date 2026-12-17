@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:49:54.220558+00:00",
+  "updated_at": "2026-12-17T03:00:52.060561+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T02:37:07+00:00",
+      "latest_entry_at": "2026-12-17T02:45:00+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-16T16:00:00+00:00",
+      "latest_entry_at": "2026-12-17T02:45:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T02:37:07+00:00",
+      "latest_entry_at": "2026-12-17T02:45:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,32 @@
     }
   ],
   "items": [
+    {
+      "id": "0b2719cfbb138f79d890",
+      "headline": "Seahawks vs. Eagles Injury Report",
+      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Tight end Dallas Goedert returned to the field in a limited capacity on Wednesday.",
+      "categories": [
+        "All News-archived",
+        "NFL.com Feature",
+        "Injury Report",
+        "2026 Week 15 vs. Seahawks"
+      ],
+      "published_at": "2026-12-17T02:45:00+00:00",
+      "players": [
+        {
+          "id": "00-0034351",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE"
+        }
+      ]
+    },
     {
       "id": "1a7d1b948b234e2a21e9",
       "headline": "Commanders Podium Notebook: High Snaps Can Cost Jayden Daniels More Than Yards",
@@ -2345,32 +2371,6 @@
       "id": "7449c5e8b676467650eb",
       "headline": "Seahawks vs. Eagles Injury Report",
       "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-16",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The Eagles held a walkthrough on Tuesday. If the team had practiced, wide receiver Darius Cooper would have been sidelined with a knee injury.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "Injury Report",
-        "2026 Week 15 vs. Seahawks"
-      ],
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040024",
-          "name": "Darius Cooper",
-          "team": "PHI",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "0b2719cfbb138f79d890",
-      "headline": "Seahawks vs. Eagles Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
       "source_id": "news_official_phi",
       "source": "Philadelphia Eagles (official)",
       "teams": [
