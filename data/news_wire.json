@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:48:20.200692+00:00",
+  "updated_at": "2026-12-17T21:01:05.967029+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:45:00+00:00",
+      "latest_entry_at": "2026-12-17T21:01:03+00:00",
       "stale": false
     },
     {
@@ -84,9 +84,9 @@
     {
       "source_id": "news_official_chi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-17T18:00:00+00:00",
+      "latest_entry_at": "2026-12-17T20:41:31+00:00",
       "stale": false
     },
     {
@@ -140,9 +140,9 @@
     {
       "source_id": "news_official_ind",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:07:10+00:00",
+      "latest_entry_at": "2026-12-17T20:52:47+00:00",
       "stale": false
     },
     {
@@ -164,9 +164,9 @@
     {
       "source_id": "news_official_lac",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-17T16:00:00+00:00",
+      "latest_entry_at": "2026-12-17T21:00:00+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T18:05:00+00:00",
+      "latest_entry_at": "2026-12-17T20:50:00+00:00",
       "stale": false
     },
     {
@@ -246,7 +246,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T18:50:00+00:00",
+      "latest_entry_at": "2026-12-17T20:45:00+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:05:10+00:00",
+      "latest_entry_at": "2026-12-17T20:49:49+00:00",
       "stale": false
     },
     {
@@ -278,15 +278,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-16T22:16:00+00:00",
+      "latest_entry_at": "2026-12-17T20:56:39+00:00",
       "stale": false
     },
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:45:00+00:00",
+      "latest_entry_at": "2026-12-17T21:01:03+00:00",
       "stale": false
     },
     {
@@ -404,17 +404,17 @@
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T19:00:00+00:00",
+      "latest_entry_at": "2026-12-17T20:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lv",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T17:05:00+00:00",
+      "latest_entry_at": "2026-12-17T20:09:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:00:00+00:00",
+      "latest_entry_at": "2026-12-17T21:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,153 @@
     }
   ],
   "items": [
+    {
+      "id": "aa656d5a0f288d581081",
+      "headline": "Los Angeles Chargers Activate Derwin James Jr.",
+      "url": "https://www.chargers.com/news/activate-derwin-james-jr-2026",
+      "source_id": "news_official_lac",
+      "source": "Los Angeles Chargers (official)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "The Los Angeles Chargers today activated safety Derwin James Jr., from Reserve/Injured; Designated for Return. In a corresponding move, the team waived running back Jaleel McLaughlin. The Bolts also elevated linebacker Lander Barton and wide receiver Luke Grimm from the practice squad for Thursday\u2019s game.",
+      "categories": [
+        "Transactions - Verizon",
+        "Articles: Transactions",
+        "Articles: News Release",
+        "Homepage: CP",
+        "Homepage: Headlines",
+        "App: Homepage"
+      ],
+      "published_at": "2026-12-17T21:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0040461",
+          "name": "Luke Grimm",
+          "team": "LAC",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "9d55a4b9dbac7205677e",
+      "headline": "Practice Notebook: Seth McGowan a full participant Thursday ahead of Week 15 Colts vs. Titans game",
+      "url": "https://www.colts.com/news/practice-notebook-seth-mcgowan-a-full-participant-thursday-ahead-of-week-15-colts-vs-titans-game",
+      "source_id": "news_official_ind",
+      "source": "Indianapolis Colts (official)",
+      "teams": [
+        "IND"
+      ],
+      "feed_description": "McGowan missed practice Wednesday with a hamstring injury.",
+      "categories": [
+        "Practice Notebook",
+        "Featured",
+        "Featured News"
+      ],
+      "published_at": "2026-12-17T20:52:47+00:00",
+      "players": [
+        {
+          "id": "00-0041125",
+          "name": "Seth McGowan",
+          "team": "IND",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "0b2719cfbb138f79d890",
+      "headline": "Seahawks vs. Eagles Injury Report",
+      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Tight end Dallas Goedert won't make his return Saturday against the Seahawks.",
+      "categories": [
+        "All News-archived",
+        "NFL.com Feature",
+        "Injury Report",
+        "2026 Week 15 vs. Seahawks"
+      ],
+      "published_at": "2026-12-17T20:50:00+00:00",
+      "players": [
+        {
+          "id": "00-0034351",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "8fe01bb53034b5005141",
+      "headline": "Patrick Mahomes says his hamstring will be alright for Week 15",
+      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-news/219625/patrick-mahomes-hamstring-alright-week-15",
+      "source_id": "news_sbn_kc",
+      "source": "Arrowhead Pride (SB Nation)",
+      "teams": [
+        "KC"
+      ],
+      "feed_description": "There were a lot of concerning results from the Kansas City Chiefs\u2019 30-20 loss to the Cincinnati Bengals in Week 14. One was a late-game hamstring tweak for quarterback Patrick Mahomes, who reached for the back of his left leg after scrambling for a first down in the fourth quarter. Similar to the elbow injury [\u2026]",
+      "categories": [
+        "Kansas City Chiefs Injuries",
+        "Kansas City Chiefs News"
+      ],
+      "published_at": "2026-12-17T20:45:00+00:00",
+      "players": [
+        {
+          "id": "00-0033873",
+          "name": "Patrick Mahomes",
+          "team": "KC",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "153a194790ef5fd27439",
+      "headline": "Week 15 Injury Report (Ravens)",
+      "url": "https://www.steelers.com/news/week-15-injury-report-ravens",
+      "source_id": "news_official_pit",
+      "source": "Pittsburgh Steelers (official)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "A look at player injuries and practice participation for Week 15",
+      "categories": [
+        "Injury Report",
+        "UPMC",
+        "Featured",
+        "Sights and Sounds",
+        "Baltimore Ravens at Pittsburgh Steelers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-17T20:45:00+00:00",
+      "players": []
+    },
+    {
+      "id": "c122034e3a8e51e799aa",
+      "headline": "Injury Update: 4 players out for Saturday night's game in Buffalo",
+      "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo",
+      "source_id": "news_official_chi",
+      "source": "Chicago Bears (official)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Four Bears players have been ruled out of Saturday night\u2019s game in Buffalo: tight end Colston Loveland (knee), offensive tackle Ozzy Trapilo (foot), safety Cam Lewis (ankle) and cornerback Clark Phillips III (knee).",
+      "categories": [
+        "Non-gameday football/game-related news",
+        "Article - Injury Update"
+      ],
+      "published_at": "2026-12-17T20:41:31+00:00",
+      "players": [
+        {
+          "id": "00-0040126",
+          "name": "Colston Loveland",
+          "team": "CHI",
+          "position": "TE"
+        }
+      ]
+    },
     {
       "id": "4f49e52eaf5d87017cd3",
       "headline": "Kansas City Chiefs QB Patrick Mahomes pulled the curtain back on his hamstring injury as the team preps for MNF vs. the Patriots",
@@ -754,6 +901,30 @@
           "name": "Tucker Kraft",
           "team": "GB",
           "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "f945882fdddefe73e02f",
+      "headline": "Raiders injury news: 2 key offensive players return but 1 misses practice on Thursday",
+      "url": "https://www.silverandblackpride.com/las-vegas-raiders-injuries/149250/raiders-injury-news-week-15-broncos-jack-bech-spencer-burford-trey-zuhn",
+      "source_id": "news_sbn_lv",
+      "source": "Silver And Black Pride (SB Nation)",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "The Las Vegas Raiders have two key offensive players in concussion protocol ahead of the Week 15 matchup against the Denver Broncos: wide receiver Jack Bech and guard Spencer Burford. Both players missed Wednesday\u2019s practice but were spotted wearing the red non-contact jersey for Thursday\u2019s session, according to ESPN\u2019s Ryan McFadden. However, McFadden also noted [\u2026]",
+      "categories": [
+        "Las Vegas Raiders Injuries",
+        "Las Vegas Raiders News"
+      ],
+      "published_at": "2026-12-17T19:39:13+00:00",
+      "players": [
+        {
+          "id": "00-0040729",
+          "name": "Jack Bech",
+          "team": "LV",
+          "position": "WR"
         }
       ]
     },
@@ -1064,32 +1235,6 @@
           "name": "Justice Hill",
           "team": "BAL",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "0b2719cfbb138f79d890",
-      "headline": "Seahawks vs. Eagles Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Tight end Dallas Goedert returned to the field in a limited capacity on Wednesday.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "Injury Report",
-        "2026 Week 15 vs. Seahawks"
-      ],
-      "published_at": "2026-12-17T02:45:00+00:00",
-      "players": [
-        {
-          "id": "00-0034351",
-          "name": "Dallas Goedert",
-          "team": "PHI",
-          "position": "TE"
         }
       ]
     },
@@ -1869,26 +2014,6 @@
         "New York Giants injuries"
       ],
       "published_at": "2026-12-16T21:39:19+00:00",
-      "players": []
-    },
-    {
-      "id": "153a194790ef5fd27439",
-      "headline": "Week 15 Injury Report (Ravens)",
-      "url": "https://www.steelers.com/news/week-15-injury-report-ravens",
-      "source_id": "news_official_pit",
-      "source": "Pittsburgh Steelers (official)",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "A look at player injuries and practice participation for Week 15",
-      "categories": [
-        "Injury Report",
-        "UPMC",
-        "Featured",
-        "Sights and Sounds",
-        "Baltimore Ravens at Pittsburgh Steelers (2026-REG-15)"
-      ],
-      "published_at": "2026-12-16T21:35:00+00:00",
       "players": []
     },
     {
@@ -3733,150 +3858,6 @@
           "position": "WR"
         }
       ]
-    },
-    {
-      "id": "6c11fda451710b92df62",
-      "headline": "News & Notes: Jesse Minter Doesn't Rule Out a Possible Return for Lamar Jackson This Season",
-      "url": "https://www.baltimoreravens.com/news/jesse-minter-lamar-jackson-return-not-ruled-out-zay-flowers-fumbles-kyle-hamilton-blitz-containment-ravens-buccaneers",
-      "source_id": "news_official_bal",
-      "source": "Baltimore Ravens (official)",
-      "teams": [
-        "BAL"
-      ],
-      "feed_description": "Head Coach Jesse Minter discussed Kyle Hamilton\u2019s blitz on the final play against Tampa Bay. Zay Flowers needs to learn from fumbles. Tyler Loop may return to kick in Pittsburgh. Minter gives injury updates on Nate Wiggins, Trey Hendrickson, and Rashod Bateman.",
-      "categories": [
-        "News & Notes",
-        "General",
-        "Clifton Brown",
-        "Lamar Jackson",
-        "inline-news",
-        "Homepage Latest Headlines"
-      ],
-      "published_at": "2026-12-15T00:14:26+00:00",
-      "players": [
-        {
-          "id": "00-0034796",
-          "name": "Lamar Jackson",
-          "team": "BAL",
-          "position": "QB"
-        },
-        {
-          "id": "00-0036550",
-          "name": "Rashod Bateman",
-          "team": "BAL",
-          "position": "WR"
-        },
-        {
-          "id": "00-0039064",
-          "name": "Zay Flowers",
-          "team": "BAL",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "cb22698353fa9a8c9b96",
-      "headline": "Jaguars-Steelers Inactives: Bhayshul Return Officially Returns With Big Stakes at Hand",
-      "url": "https://www.si.com/nfl/jaguars/onsi/jacksonville-steelers-inactives-bhayshul-return-officially-returns-with-big-stakes-at-hand",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "JAX"
-      ],
-      "feed_description": "The Jacksonville Jaguars will officially have Bhayshul Tuten back in the lineup on Monday Night Football.",
-      "categories": [],
-      "published_at": "2026-12-15T00:14:01+00:00",
-      "players": [
-        {
-          "id": "00-0040719",
-          "name": "Bhayshul Tuten",
-          "team": "JAX",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "178fb4c9f861aad98c87",
-      "headline": "Jaguars vs. Steelers Week 14 inactives: Bhayshul Tuten is in, Chris Rodriguez Jr. is out",
-      "url": "https://www.bigcatcountry.com/jacksonville-jaguars-news/92622/jags-steelers-nfl-inactives-bhayshul-tuten-chris-rodriguez",
-      "source_id": "news_sbn_jax",
-      "source": "Big Cat Country (SB Nation)",
-      "teams": [
-        "JAX"
-      ],
-      "feed_description": "Just a few hours remain until the Jacksonville Jaguars kick off against the Pittsburgh Steelers in Week 14 on Monday Night Football! Both teams have released their final injury reports and announced inactive players. Jaguars inactives Parker Washington was ruled out on Saturday, so the big news is that Chris Rodriguez Jr. is now a [\u2026]",
-      "categories": [
-        "Jacksonville Jaguars Injuries",
-        "Jacksonville Jaguars News"
-      ],
-      "published_at": "2026-12-15T00:06:50+00:00",
-      "players": [
-        {
-          "id": "00-0038606",
-          "name": "Parker Washington",
-          "team": "JAX",
-          "position": "WR"
-        },
-        {
-          "id": "00-0038611",
-          "name": "Chris Rodriguez Jr.",
-          "team": "JAX",
-          "position": "RB"
-        },
-        {
-          "id": "00-0040719",
-          "name": "Bhayshul Tuten",
-          "team": "JAX",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "1125cc3031cba7fbad48",
-      "headline": "Rams Snap Counts vs. 49ers Reveal Konata Mumpfield Is the Only Receiver They Trust",
-      "url": "https://www.si.com/nfl/rams/onsi/rams-snap-counts-49ers-week-14-konata-mumpfield-kyren-williams",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "Rams snap counts from Week 14 against the 49ers show Konata Mumpfield as the clear WR1, Kyren Williams back to a normal workload and Emmanuel Forbes trusted.",
-      "categories": [],
-      "published_at": "2026-12-14T23:55:50+00:00",
-      "players": [
-        {
-          "id": "00-0037840",
-          "name": "Kyren Williams",
-          "team": "LAR",
-          "position": "RB"
-        },
-        {
-          "id": "00-0040590",
-          "name": "Konata Mumpfield",
-          "team": "LAR",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "e920ed54981646caf280",
-      "headline": "Steelers inactives for Week 14 at Jacksonville",
-      "url": "https://www.steelers.com/news/steelers-inactives-for-week-14-at-jacksonville",
-      "source_id": "news_official_pit",
-      "source": "Pittsburgh Steelers (official)",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "Find out who won't play today as the Steelers take on the Jaguars",
-      "categories": [
-        "Inactives",
-        "UPMC",
-        "Featured",
-        "Sights and Sounds",
-        "Pittsburgh Steelers at Jacksonville Jaguars (2026-REG-14)"
-      ],
-      "published_at": "2026-12-14T23:47:23+00:00",
-      "players": []
     }
   ]
 }
