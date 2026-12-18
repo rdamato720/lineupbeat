@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:01:00.555044+00:00",
+  "updated_at": "2026-12-18T05:55:39.598790+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:51:00+00:00",
+      "latest_entry_at": "2026-12-18T05:38:32+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:56:37+00:00",
+      "latest_entry_at": "2026-12-18T05:24:34+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:51:00+00:00",
+      "latest_entry_at": "2026-12-18T05:38:32+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:56:37+00:00",
+      "latest_entry_at": "2026-12-18T05:24:34+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:15:51+00:00",
+      "latest_entry_at": "2026-12-18T01:00:00+00:00",
       "stale": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:46:14+00:00",
+      "latest_entry_at": "2026-12-18T03:23:22+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T23:00:00+00:00",
+      "latest_entry_at": "2026-12-18T05:00:00+00:00",
       "stale": false
     },
     {
@@ -518,7 +518,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T12:00:00+00:00",
+      "latest_entry_at": "2026-12-17T00:22:30+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:33:28+00:00",
+      "latest_entry_at": "2026-12-18T05:28:02+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,36 @@
     }
   ],
   "items": [
+    {
+      "id": "d7218ccfbff1ce88928b",
+      "headline": "Mike Evans Injury Update: San Francisco 49ers have a new concern to address following their Thursday Night Football victory",
+      "url": "https://atozsports.com/nfl/san-francisco-49ers-news/49ers-mike-evans-injury-update-achilles-kyle-shanahan/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "San Francisco 49ers wide receiver Mike Evans suffered another Achilles injury against the Los Angeles Chargers, but there is an important distinction between this injury and his previous one.",
+      "categories": [
+        "San Francisco 49ers News",
+        "49ers Injuries",
+        "49ers News",
+        "American Football",
+        "Kyle Shanahan",
+        "Mike evans",
+        "San Francisco 49ers",
+        "Wildcat"
+      ],
+      "published_at": "2026-12-18T05:24:34+00:00",
+      "players": [
+        {
+          "id": "00-0031408",
+          "name": "Mike Evans",
+          "team": "SF",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "d7ab54a9f1fc88353066",
       "headline": "5 winners and 6 losers from Los Angeles Chargers\u2019 31-21 loss to the 49ers: Justin Herbert continues to show encouraging signs",
@@ -581,6 +611,59 @@
           "id": "00-0036355",
           "name": "Justin Herbert",
           "team": "LAC",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "4c5e2c68983cd6ad27ae",
+      "headline": "Eagles-Seahawks Final Injury Report: Dallas Goedert OUT, Philly thin at cornerback",
+      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193994/eagles-seahawks-final-injury-report-dallas-goedert-out-philly-thin-at-cornerback",
+      "source_id": "news_sbn_phi",
+      "source": "Bleeding Green Nation (SB Nation)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "The Philadelphia Eagles issued their third and final official injury report of the week on Thursday in advance of their Week 15 Saturday game against the Seattle Seahawks. The Eagles ruled four players OUT: Dallas Goedert, Riq Woolen, Kelee Ringo, and Darius Cooper. It seemed like Goedert might return to game action after getting back [\u2026]",
+      "categories": [
+        "Philadelphia Eagles injuries"
+      ],
+      "published_at": "2026-12-18T03:23:22+00:00",
+      "players": [
+        {
+          "id": "00-0034351",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE"
+        },
+        {
+          "id": "00-0040024",
+          "name": "Darius Cooper",
+          "team": "PHI",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "e805f8d718bdface23a0",
+      "headline": "Jalen Hurts has reportedly been back in the Eagles\u2019 weight room",
+      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193842/jalen-hurts-has-reportedly-been-back-in-the-eagles-weight-room",
+      "source_id": "news_sbn_phi",
+      "source": "Bleeding Green Nation (SB Nation)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "It\u2019s been awhile since Jalen Hurts was first ruled out indefinitely with blood clots, and after sparce updates in the months since, we\u2019re finally seeing some consistent involvement from the Eagles franchise quarterback. A week ago, Hurts\u2019 agent Nicole Lynn gave an update that revealed he was progressing well in his recovery, and that he [\u2026]",
+      "categories": [
+        "Philadelphia Eagles injuries",
+        "Philadelphia Eagles News"
+      ],
+      "published_at": "2026-12-18T02:53:49+00:00",
+      "players": [
+        {
+          "id": "00-0036389",
+          "name": "Jalen Hurts",
+          "team": "PHI",
           "position": "QB"
         }
       ]
@@ -3740,62 +3823,6 @@
           "name": "Sam LaPorta",
           "team": "DET",
           "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "3eced67b0c55d4ab6b1a",
-      "headline": "Bills' Injury Report (Bears Week): One New Addition to Short List",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-bills-vs-bears-one-new-addition-to-short-list",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills listed only three players on the first Week 15 injury report, which included a positive update for OLB Greg Rousseau.",
-      "categories": [],
-      "published_at": "2026-12-16T14:03:56+00:00",
-      "players": []
-    },
-    {
-      "id": "3230ea77a3a47cd86a5f",
-      "headline": "Sam LaPorta Extension Details: How New Deal Impacts Lions Salary Cap",
-      "url": "https://www.si.com/nfl/lions/onsi/sam-laporta-extension-details-how-new-deal-impacts-lions-salary-cap",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "DET"
-      ],
-      "feed_description": "Breaking down Sam LaPorta's four-year extension with Detroit Lions.",
-      "categories": [],
-      "published_at": "2026-12-16T13:12:40+00:00",
-      "players": [
-        {
-          "id": "00-0039065",
-          "name": "Sam LaPorta",
-          "team": "DET",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "40330dc93dfc0a7d03aa",
-      "headline": "Patriots WR A.J. Brown Shut Down for Remainder of Regular Season",
-      "url": "https://www.si.com/nfl/patriots/onsi/patriots-wr-a-j-brown-shut-down-for-remainder-of-regular-season",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "New England Patriots wide receiver A.J. Brown cannot return to play unless the team makes the playoffs.",
-      "categories": [],
-      "published_at": "2026-12-16T13:02:45+00:00",
-      "players": [
-        {
-          "id": "00-0035676",
-          "name": "A.J. Brown",
-          "team": "NE",
-          "position": "WR"
         }
       ]
     }
