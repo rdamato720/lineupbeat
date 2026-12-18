@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T00:34:02.801215+00:00",
+  "updated_at": "2026-12-18T01:01:01.930655+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:01:01+00:00",
+      "latest_entry_at": "2026-12-17T23:59:53+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T00:30:00+00:00",
+      "latest_entry_at": "2026-12-18T01:00:00+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:09:36+00:00",
+      "latest_entry_at": "2026-12-18T00:34:00+00:00",
       "stale": false
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-17T17:00:02+00:00",
+      "latest_entry_at": "2026-12-18T00:40:01+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-18T00:30:00+00:00",
+      "latest_entry_at": "2026-12-18T01:00:00+00:00",
       "stale": false
     },
     {
@@ -300,9 +300,9 @@
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:00:00+00:00",
+      "latest_entry_at": "2026-12-18T00:30:00+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T12:00:00+00:00",
+      "latest_entry_at": "2026-12-17T21:24:53+00:00",
       "stale": false
     },
     {
@@ -348,9 +348,9 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T23:42:15+00:00",
+      "latest_entry_at": "2026-12-18T00:38:39+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:32:25+00:00",
+      "latest_entry_at": "2026-12-17T14:26:40+00:00",
       "stale": false
     },
     {
@@ -420,9 +420,9 @@
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T23:50:57+00:00",
+      "latest_entry_at": "2026-12-17T23:11:48+00:00",
       "stale": false
     },
     {
@@ -484,9 +484,9 @@
     {
       "source_id": "news_sbn_min",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:49:26+00:00",
+      "latest_entry_at": "2026-12-18T00:11:20+00:00",
       "stale": false
     },
     {
@@ -524,9 +524,9 @@
     {
       "source_id": "news_sbn_ari",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:05:37+00:00",
+      "latest_entry_at": "2026-12-17T11:00:00+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T00:01:28+00:00",
+      "latest_entry_at": "2026-12-18T00:49:19+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,79 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T23:09:15+00:00",
+      "latest_entry_at": "2026-12-18T00:45:00+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "19dc625aa0c22a7c1ede",
+      "headline": "Saints Receive Encouraging Tyler Shough Injury Update With One Major Caveat",
+      "url": "https://www.si.com/nfl/saints/onsi/saints-receive-encouraging-tyler-shough-injury-update-with-one-major-caveat-01ma39cx5bym",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "Saints quarterback Tyler Shough provides an encouraging shoulder injury update, discusses the possibility of surgery and addresses his potential return this season.",
+      "categories": [],
+      "published_at": "2026-12-18T01:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0040743",
+          "name": "Tyler Shough",
+          "team": "NO",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "9332bdff8972a84ad3e6",
+      "headline": "Raiders Get More Concerning News on Thursday Injury Report",
+      "url": "https://www.si.com/nfl/raiders/onsi/las-vegas-get-more-concerning-news-thursday-injury-report",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "The Las Vegas Raiders continue to battle injuries to some of their biggest contributors.",
+      "categories": [],
+      "published_at": "2026-12-18T00:37:07+00:00",
+      "players": []
+    },
+    {
+      "id": "5bf85b3b339920263277",
+      "headline": "Browns vs. Giants 2nd injury report: Another concussion for CLE, 3 likely to linger",
+      "url": "https://www.dawgsbynature.com/cleveland-browns-news/141139/browns-vs-giants-2nd-injury-report-denzel-boston-quinshon-judkins-mike-hall",
+      "source_id": "news_sbn_cle",
+      "source": "Dawgs By Nature (SB Nation)",
+      "teams": [
+        "CLE"
+      ],
+      "feed_description": "Not only is the Cleveland Browns\u2019 2026 season exciting in the present and the future for fans, but CB Denzel Ward is having a historic year as well. In Week 15, the Browns\u2019 first NFL rival is on the schedule, with a game on the road against the New York Giants. With a few connections [\u2026]",
+      "categories": [
+        "Cleveland Browns Injuries",
+        "Cleveland Browns News"
+      ],
+      "published_at": "2026-12-18T00:22:56+00:00",
+      "players": []
+    },
+    {
+      "id": "c9464e76ef2468c1fa84",
+      "headline": "Vikings-Lions Second Injury Report",
+      "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/103000/vikings-lions-first-injury-report",
+      "source_id": "news_sbn_min",
+      "source": "Daily Norseman (SB Nation)",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "The Minnesota Vikings and Detroit Lions released their second injury reports in advance of their matchup on Sunday night at U.S. Bank Stadium. Here they are: Minnesota Vikings Detroit Lions Injury Report Terms and Glossary Injury designation definitions: Probable = the league defines a Probable injury designation as a 75% or greater chance of playing. [\u2026]",
+      "categories": [
+        "Minnesota Vikings Injuries"
+      ],
+      "published_at": "2026-12-18T00:11:20+00:00",
+      "players": []
+    },
     {
       "id": "a307cea25a4e3d3edc95",
       "headline": "Mike Evans, Deebo Samuel, and Dominick Puni will all play against the Chargers",
@@ -741,6 +809,29 @@
           "name": "Tommy DeVito",
           "team": "NE",
           "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "f1c1355e7d62c637ae7b",
+      "headline": "Cardinals mailbag: What will Jeremiyah Love\u2019s workload look like vs. Jets?",
+      "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-mailbag-what-will-jeremiyah-loves-workload-look-like-vs-jets",
+      "source_id": "arizona_sports_tyler_drake",
+      "source": "Arizona Sports",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "Arizona Cardinals RB Jeremiyah Love is expected to be activated off injured reserve this week after being sidelined with an ankle issue.",
+      "categories": [
+        "Arizona Cardinals"
+      ],
+      "published_at": "2026-12-17T23:10:45+00:00",
+      "players": [
+        {
+          "id": "00-0041027",
+          "name": "Jeremiyah Love",
+          "team": "ARI",
+          "position": "RB"
         }
       ]
     },
@@ -1675,7 +1766,7 @@
       "teams": [
         "CHI"
       ],
-      "feed_description": "With the Chicago Bears playing the Buffalo Bills on Saturday night, both teams released their final injury reports today, and we have them right here. Chicago\u2019s is about what was expected, with four players ruled out, none of whom have practiced all week: tight end Colston Loveland (knee), safety Cam Lewis (ankle), cornerback Clark Phillips [\u2026]",
+      "feed_description": "With the Chicago Bears playing the Buffalo Bills on Saturday night, both teams released their final injury reports today, and we have them right here. Chicago\u2019s is about what was expected, with four players ruled out, none of whom have practiced all week: tight end Colston Loveland (knee), safety Cam Lewis (knee), cornerback Clark Phillips [\u2026]",
       "categories": [
         "Chicago Bears Injuries"
       ],
@@ -3691,103 +3782,6 @@
           "position": "TE"
         }
       ]
-    },
-    {
-      "id": "9fbc253247c5472bce1a",
-      "headline": "Seahawks Injury Report Features Progress for Abraham Lucas and Jarran Reed",
-      "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-features-progress-abraham-lucas-jarran-reed",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The first injury report of the week for the Seattle Seahawks and Philadelphia Eagles is out, and there\u2019s some stuff to get excited about for Seahawk fans.",
-      "categories": [],
-      "published_at": "2026-12-16T02:38:13+00:00",
-      "players": []
-    },
-    {
-      "id": "d762ff7efdb95e8030cd",
-      "headline": "Seahawks-Eagles Tuesday injury report: Abraham Lucas limited, Rashid Shaheed sits walkthrough",
-      "url": "https://www.fieldgulls.com/seattle-seahawks-news/182459/seahawks-eagles-tuesday-injury-report-abraham-lucas-limited-rashid-shaheed-sits-nfl-news",
-      "source_id": "news_sbn_sea",
-      "source": "Field Gulls (SB Nation)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The Seattle Seahawks have another short week with a Saturday matchup on the road against the Philadelphia Eagles. With one less day to prepare, the practice schedule is compressed with Tuesday\u2019s practice conducted as a walkthrough. As such, the practice participation designations are an estimation. There was a bit of good news with both Abraham [\u2026]",
-      "categories": [
-        "Seattle Seahawks Injuries",
-        "Seattle Seahawks News"
-      ],
-      "published_at": "2026-12-16T02:36:44+00:00",
-      "players": [
-        {
-          "id": "00-0037545",
-          "name": "Rashid Shaheed",
-          "team": "SEA",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "a5005ef6613e2917074b",
-      "headline": "D'Andre Swift, Colston Loveland & More Bears Injury Updates From Tuesday Practice Report",
-      "url": "https://www.si.com/nfl/bears/onsi/d-andre-swift-colston-loveland-bears-injury-updates-tuesday-practice-report",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "The Chicago Bears have released their first injury report of the week ahead of the Week 15 contest against the Buffalo Bills.",
-      "categories": [],
-      "published_at": "2026-12-16T00:32:52+00:00",
-      "players": [
-        {
-          "id": "00-0036275",
-          "name": "D'Andre Swift",
-          "team": "CHI",
-          "position": "RB"
-        },
-        {
-          "id": "00-0040126",
-          "name": "Colston Loveland",
-          "team": "CHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "8f0f071afa03fa899fcd",
-      "headline": "Bills vs. Bears injury report: Greg Rousseau returns to practice",
-      "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147798/bills-vs-bears-injury-report-greg-rousseau-returns-to-practice",
-      "source_id": "news_sbn_buf",
-      "source": "Buffalo Rumblings (SB Nation)",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills placed Dee Alford on Injured Reserve today. While that wasn\u2019t great news, the Bills defense did get a boost before Tuesday\u2019s walkthrough practice when head coach Joe Brady announced that Greg Rousseau would be in attendance. The Buffalo outside linebacker injured his knee in Week 13\u2019s loss to the New England [\u2026]",
-      "categories": [
-        "Buffalo Bills Injuries"
-      ],
-      "published_at": "2026-12-16T00:26:20+00:00",
-      "players": []
-    },
-    {
-      "id": "3b1d75de4b36c5d92381",
-      "headline": "Bills vs. Bears injury report: Rousseau returns to practice",
-      "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147798/bills-vs-bears-injury-report-rousseau-returns-to-practice",
-      "source_id": "news_sbn_buf",
-      "source": "Buffalo Rumblings (SB Nation)",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills placed Dee Alford on Injured Reserve today. While that wasn\u2019t great news, the Bills defense did get a boost before Tuesday\u2019s walkthrough practice when head coach Joe Brady announced that Greg Rousseau would be in attendance. The Buffalo outside linebacker injured his knee in Week 13\u2019s loss to the New England [\u2026]",
-      "categories": [
-        "Buffalo Bills Injuries"
-      ],
-      "published_at": "2026-12-16T00:26:20+00:00",
-      "players": []
     }
   ]
 }
