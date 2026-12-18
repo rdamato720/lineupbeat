@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:55:39.598790+00:00",
+  "updated_at": "2026-12-18T11:01:15.665090+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T05:38:32+00:00",
+      "latest_entry_at": "2026-12-18T11:00:04+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T05:24:34+00:00",
+      "latest_entry_at": "2026-12-18T11:00:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:07:16+00:00",
+      "latest_entry_at": "2026-12-18T10:00:00+00:00",
       "stale": false
     },
     {
@@ -166,7 +166,7 @@
       "ok": true,
       "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:24:59+00:00",
+      "latest_entry_at": "2026-12-18T06:17:38+00:00",
       "stale": false
     },
     {
@@ -206,7 +206,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:25:10+00:00",
+      "latest_entry_at": "2026-12-18T11:00:00+00:00",
       "stale": false
     },
     {
@@ -260,9 +260,9 @@
     {
       "source_id": "news_official_sf",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-17T23:45:46+00:00",
+      "latest_entry_at": "2026-12-18T06:42:19+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T05:38:32+00:00",
+      "latest_entry_at": "2026-12-18T11:00:04+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-18T05:24:34+00:00",
+      "latest_entry_at": "2026-12-18T11:00:00+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T01:42:49+00:00",
+      "latest_entry_at": "2026-12-18T11:00:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T00:50:13+00:00",
+      "latest_entry_at": "2026-12-18T11:00:00+00:00",
       "stale": false
     },
     {
@@ -460,9 +460,9 @@
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T01:15:00+00:00",
+      "latest_entry_at": "2026-12-18T11:00:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T04:05:08+00:00",
+      "latest_entry_at": "2026-12-18T08:19:00+00:00",
       "stale": false
     },
     {
@@ -516,9 +516,9 @@
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:22:30+00:00",
+      "latest_entry_at": "2026-12-18T03:19:40+00:00",
       "stale": false
     },
     {
@@ -540,9 +540,9 @@
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T05:28:02+00:00",
+      "latest_entry_at": "2026-12-18T10:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,30 @@
     }
   ],
   "items": [
+    {
+      "id": "3a1e2cd9bc8bf66a3cae",
+      "headline": "49ers News: Victory Friday",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-news/167453/49ers-news-los-angeles-chargers-mike-evans-achiles-thursday-night-football-victory-friday",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "Mike Evans could miss \u2018a couple of weeks\u2019 with a new injury\u201cSan Francisco 49ers head coach Kyle Shanahan said wide receiver Mike Evans hurt his other Achilles against the Los Angeles Chargers. The team will have to \u201cwait and see\u201d for further diagnosis.\u201d Is this the 49ers\u2019 biggest chance yet? How this team compares to [\u2026]",
+      "categories": [
+        "Golden Nuggets: San Francisco 49ers daily news roundup",
+        "San Francisco 49ers News"
+      ],
+      "published_at": "2026-12-18T10:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0031408",
+          "name": "Mike Evans",
+          "team": "SF",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "d7218ccfbff1ce88928b",
       "headline": "Mike Evans Injury Update: San Francisco 49ers have a new concern to address following their Thursday Night Football victory",
@@ -641,6 +665,29 @@
           "name": "Darius Cooper",
           "team": "PHI",
           "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "b83bb23288277145a503",
+      "headline": "Buccaneers vs. Saints: Thursday injury report",
+      "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70403/buccaneers-vs-saints-thursday-injury-report",
+      "source_id": "news_sbn_tb",
+      "source": "Bucs Nation (SB Nation)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "The Tampa Bay Buccaneers were back on the practice field Thursday as preparations continued for Sunday\u2019s matchup against the New Orleans Saints at Raymond James Stadium. For the second consecutive day, running back Bucky Irving was excused from practice as questions continue to surround his future in the NFL. Irving remains listed on the injury [\u2026]",
+      "categories": [
+        "Tampa Bay Buccaneers Injuries"
+      ],
+      "published_at": "2026-12-18T03:19:40+00:00",
+      "players": [
+        {
+          "id": "00-0039361",
+          "name": "Bucky Irving",
+          "team": "TB",
+          "position": "RB"
         }
       ]
     },
@@ -3777,52 +3824,6 @@
           "name": "Rashod Bateman",
           "team": "BAL",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "5ebe8aa763667e45ce16",
-      "headline": "Carson Beck listed as starter on week 14 Arizona Cardinals depth chart",
-      "url": "https://www.revengeofthebirds.com/arizona-cardinals-news/98277/carson-beck-listed-as-starter-on-week-14-arizona-cardinals-depth-chart",
-      "source_id": "news_sbn_ari",
-      "source": "Revenge of the Birds (SB Nation)",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "The Arizona Cardinals have an interesting decision to make. I don\u2019t say a big decision because the Arizona Cardinals are deciding between a third round pick who is 25 years old and missed two large swaths of the season after starting one game\u2026 and a practice squad quarterback who is also 25 years old and [\u2026]",
-      "categories": [
-        "Arizona Cardinals News"
-      ],
-      "published_at": "2026-12-16T18:28:34+00:00",
-      "players": [
-        {
-          "id": "00-0041561",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "af0ec7a00c5c6479b8e9",
-      "headline": "Sam LaPorta\u2019s contract details reveal another smart Lions deal that leaves room for Brian Branch and more",
-      "url": "https://atozsports.com/nfl/detroit-lions-news/sam-laportas-contract-details-reveal-another-smart-lions-deal-that-leaves-room-for-brian-branch-and-more/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "DET"
-      ],
-      "feed_description": "LaPorta gets premium tight end money while Detroit keeps his cap hits below $16 million throughout the extension. The tradeoff comes in the void years.",
-      "categories": [
-        "Detroit Lions News"
-      ],
-      "published_at": "2026-12-16T14:20:06+00:00",
-      "players": [
-        {
-          "id": "00-0039065",
-          "name": "Sam LaPorta",
-          "team": "DET",
-          "position": "TE"
         }
       ]
     }
