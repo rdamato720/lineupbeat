@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:01:22.615557+00:00",
+  "updated_at": "2026-12-18T00:34:02.801215+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -12,9 +12,9 @@
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T23:00:10+00:00",
+      "latest_entry_at": "2026-12-18T00:30:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:59:34+00:00",
+      "latest_entry_at": "2026-12-18T00:00:00+00:00",
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T18:12:10+00:00",
+      "latest_entry_at": "2026-12-17T23:26:00+00:00",
       "stale": false
     },
     {
@@ -92,9 +92,9 @@
     {
       "source_id": "news_official_cin",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:05:00+00:00",
+      "latest_entry_at": "2026-12-17T23:07:57+00:00",
       "stale": false
     },
     {
@@ -134,7 +134,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-16T23:13:38+00:00",
+      "latest_entry_at": "2026-12-17T23:27:00+00:00",
       "stale": false
     },
     {
@@ -148,7 +148,7 @@
     {
       "source_id": "news_official_jax",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
       "latest_entry_at": "2026-12-17T22:49:45+00:00",
       "stale": false
@@ -164,9 +164,9 @@
     {
       "source_id": "news_official_lac",
       "ok": true,
-      "eligible": 6,
+      "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:45:00+00:00",
+      "latest_entry_at": "2026-12-17T23:45:00+00:00",
       "stale": false
     },
     {
@@ -198,7 +198,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:35:00+00:00",
+      "latest_entry_at": "2026-12-17T23:03:33+00:00",
       "stale": false
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:15:39+00:00",
+      "latest_entry_at": "2026-12-18T00:17:49+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:50:00+00:00",
+      "latest_entry_at": "2026-12-17T23:25:00+00:00",
       "stale": false
     },
     {
@@ -252,17 +252,17 @@
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:55:00+00:00",
+      "latest_entry_at": "2026-12-18T00:25:05+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_sf",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:52:42+00:00",
+      "latest_entry_at": "2026-12-17T23:45:46+00:00",
       "stale": false
     },
     {
@@ -284,25 +284,25 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 6,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T23:00:10+00:00",
+      "latest_entry_at": "2026-12-18T00:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:59:34+00:00",
+      "latest_entry_at": "2026-12-18T00:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:45:48+00:00",
+      "latest_entry_at": "2026-12-17T20:00:00+00:00",
       "stale": false
     },
     {
@@ -310,15 +310,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:33:58+00:00",
+      "latest_entry_at": "2026-12-18T00:15:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:05:23+00:00",
+      "latest_entry_at": "2026-12-18T00:13:04+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:24:53+00:00",
+      "latest_entry_at": "2026-12-17T12:00:00+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T14:05:00+00:00",
+      "latest_entry_at": "2026-12-17T22:40:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T13:53:18+00:00",
+      "latest_entry_at": "2026-12-17T23:42:15+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-17T15:00:00+00:00",
+      "latest_entry_at": "2026-12-18T00:00:00+00:00",
       "stale": false
     },
     {
@@ -414,15 +414,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T20:09:00+00:00",
+      "latest_entry_at": "2026-12-17T22:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lac",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:55:54+00:00",
+      "latest_entry_at": "2026-12-17T23:50:57+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:32:45+00:00",
+      "latest_entry_at": "2026-12-17T23:00:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:55:17+00:00",
+      "latest_entry_at": "2026-12-17T23:00:00+00:00",
       "stale": false
     },
     {
@@ -452,9 +452,9 @@
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T21:17:13+00:00",
+      "latest_entry_at": "2026-12-17T23:00:00+00:00",
       "stale": false
     },
     {
@@ -518,7 +518,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T00:22:30+00:00",
+      "latest_entry_at": "2026-12-17T12:00:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T18:40:05+00:00",
+      "latest_entry_at": "2026-12-17T22:19:07+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:08:00+00:00",
+      "latest_entry_at": "2026-12-18T00:01:28+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,242 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-17T22:11:59+00:00",
+      "latest_entry_at": "2026-12-17T23:09:15+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "a307cea25a4e3d3edc95",
+      "headline": "Mike Evans, Deebo Samuel, and Dominick Puni will all play against the Chargers",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167410/mike-evans-deebo-samuel-and-dominick-puni-will-all-play-against-the-chargers",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The San Francisco 49ers inactive list for tonight\u2019s game against the Los Angeles Chargers is out: QB Kurtis Rourke EDGE Khalid Kareem OL Enrique Cruz DB Deommodore Lenoir WR Brandin Cooks WR Jacob Cowing For the second game in a row, Cowing is inactive. Look for Jordan Watkins to continue returning punts. That\u2019s likely going [\u2026]",
+      "categories": [
+        "San Francisco 49ers Injuries",
+        "San Francisco 49ers Roster"
+      ],
+      "published_at": "2026-12-18T00:01:28+00:00",
+      "players": [
+        {
+          "id": "00-0031408",
+          "name": "Mike Evans",
+          "team": "SF",
+          "position": "WR"
+        },
+        {
+          "id": "00-0039365",
+          "name": "Jacob Cowing",
+          "team": "SF",
+          "position": "WR"
+        },
+        {
+          "id": "00-0040172",
+          "name": "Jordan Watkins",
+          "team": "SF",
+          "position": "WR"
+        },
+        {
+          "id": "00-0040589",
+          "name": "Kurtis Rourke",
+          "team": "SF",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "f758b082a1569ac7a784",
+      "headline": "Chargers reveal Week 15 inactives vs. 49ers",
+      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67999/chargers-reveal-week-15-inactives-vs-49ers",
+      "source_id": "news_sbn_lac",
+      "source": "Bolts From The Blue (SB Nation)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "The Los Angeles Chargers are getting ready for their Week 15 matchup against the San Francisco 49ers at SoFi Stadium. While most of the players are getting ready, a few members of the team will be on the inactive list. LB Daiyan Henley, WR Tre\u2019 Harris, QB Jake Browning*, RB Kimani Vidal, CB Isas Waxter, [\u2026]",
+      "categories": [
+        "Los Angeles Chargers Injuries",
+        "Los Angeles Chargers News",
+        "Los Angeles Chargers Roster"
+      ],
+      "published_at": "2026-12-17T23:50:57+00:00",
+      "players": [
+        {
+          "id": "00-0039391",
+          "name": "Kimani Vidal",
+          "team": "LAC",
+          "position": "RB"
+        },
+        {
+          "id": "00-0040727",
+          "name": "Tre Harris",
+          "team": "LAC",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "93580b6d806871f84ef0",
+      "headline": "Evans, Greenlaw, Puni, and Samuel Sr. ACTIVE vs. Chargers; Week 15 Inactives #SFvsLAC",
+      "url": "https://www.49ers.com/news/evans-greenlaw-puni-and-samuel-sr-active-vs-chargers-week-15-inactives-sfvslac",
+      "source_id": "news_official_sf",
+      "source": "San Francisco 49ers (official)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "Take a look at players who have been ruled out for the San Francisco 49ers Week 15 matchup against the Los Angeles Chargers.",
+      "categories": [
+        "Inactives",
+        "Latest App",
+        "English",
+        "English Articles",
+        "News",
+        "Sutter Health",
+        "Brooke Evans",
+        "Los Angeles Rams at San Francisco 49ers (2026-REG-14)"
+      ],
+      "published_at": "2026-12-17T23:45:46+00:00",
+      "players": []
+    },
+    {
+      "id": "ed6442085f35c9c69aae",
+      "headline": "Chargers-49ers Week 15 Inactives: Tre' Harris Won't Play Against San Francisco",
+      "url": "https://www.chargers.com/news/49ers-week-15-inactives",
+      "source_id": "news_official_lac",
+      "source": "Los Angeles Chargers (official)",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "Here is who won't play Thursday for the Chargers against the 49ers",
+      "categories": [
+        "Homepage: CP",
+        "Homepage: Headlines",
+        "App: Homepage",
+        "Stalwart - Inactives",
+        "Articles: Injury Report",
+        "San Francisco 49ers at Los Angeles Chargers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-17T23:45:00+00:00",
+      "players": [
+        {
+          "id": "00-0040727",
+          "name": "Tre Harris",
+          "team": "LAC",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "0b2719cfbb138f79d890",
+      "headline": "Seahawks vs. Eagles Injury Report",
+      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Tight end Dallas Goedert won't make his return Saturday against the Seahawks.",
+      "categories": [
+        "All News-archived",
+        "NFL.com Feature",
+        "Injury Report",
+        "2026 Week 15 vs. Seahawks"
+      ],
+      "published_at": "2026-12-17T23:25:00+00:00",
+      "players": [
+        {
+          "id": "00-0034351",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "9263df726de18b923b52",
+      "headline": "Cardinals, Jets Get Big Upgrades on Thursday Injury Report",
+      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-new-york-jets-get-big-upgrades-thursday-injury-report",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "The Arizona Cardinals and New York Jets got some good news on their Thursday injury report.",
+      "categories": [],
+      "published_at": "2026-12-17T23:20:21+00:00",
+      "players": []
+    },
+    {
+      "id": "a98e5c140692be091ad0",
+      "headline": "Tommy DeVito injury: Patriots backup QB making sure to be ready",
+      "url": "https://www.patspulpit.com/new-england-patriots-injuries/147620/tommy-devito-injury-patriots-backup-qb-making-sure-to-be-ready",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "Tommy DeVito has no doubt how he will spend his Monday night. Despite nursing a chest injury, he is planning to lead the New England Patriots offense into its game against the Kansas City Chiefs. But while DeVito is confident, confidence alone doesn\u2019t throw passes in practice or will save the team should the issue [\u2026]",
+      "categories": [
+        "New England Patriots First Read",
+        "New England Patriots Injuries",
+        "New England Patriots News"
+      ],
+      "published_at": "2026-12-17T23:20:08+00:00",
+      "players": [
+        {
+          "id": "00-0038476",
+          "name": "Tommy DeVito",
+          "team": "NE",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "8f1fbff84644d13c9e57",
+      "headline": "Quick Hits | Tee Higgins Lists His Three Best Bengals' Catches",
+      "url": "https://www.bengals.com/news/quick-hits-tee-higgins-lists-his-three-best-bengals-catches",
+      "source_id": "news_official_cin",
+      "source": "Cincinnati Bengals (official)",
+      "teams": [
+        "CIN"
+      ],
+      "feed_description": "Bengals wide receiver Tee Higgins, who has the catch radius of a national park, had the look of d\u00e9j\u00e0 vu when the scribe asked him after Thursday\u2019s practice about his December dominance.",
+      "categories": [
+        "hobson",
+        "centerpiece",
+        "latest news",
+        "latest stories",
+        "Quick Hits",
+        "Cincinnati Bengals at Carolina Panthers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-17T23:07:57+00:00",
+      "players": [
+        {
+          "id": "00-0036410",
+          "name": "Tee Higgins",
+          "team": "CIN",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "94f85316c6437079979f",
+      "headline": "Texans Injury Report: Trent Brown, Ersery Trending Up for Jaguars Game",
+      "url": "https://www.si.com/nfl/texans/onsi/texans-injury-report-thursday-s-practice-brings-positive-news-for-houston",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans are trending in the right direction ahead of Week 14 vs. the Jacksonville Jaguars.",
+      "categories": [],
+      "published_at": "2026-12-17T23:04:15+00:00",
+      "players": []
+    },
     {
       "id": "336aa38254a1b44394c8",
       "headline": "Kansas City Chiefs injury report shows a massive advantage KC has over the New England Patriots for Monday Night Football",
@@ -584,7 +815,7 @@
       "teams": [
         "SEA"
       ],
-      "feed_description": "Official practice designations going into the Seahawks\u2019 Week 15 game at Philadelphia.",
+      "feed_description": "Official practice and game status designations going into the Seahawks\u2019 Week 15 game at Philadelphia.",
       "categories": [
         "News: Injury Report",
         "News: Stories",
@@ -649,6 +880,27 @@
           "name": "Trevor Lawrence",
           "team": "JAX",
           "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "f255211c685e0674f367",
+      "headline": "Zach Charbonnet 'Should Be Ready To Go,' Abraham Lucas Returns & Other Seahawks Injury Updates",
+      "url": "https://www.seahawks.com/news/zach-charbonnet-should-be-ready-to-go-abraham-lucas-returns-other-seahawks-injury-updates",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Injury updates from Seahawks coach Mike Macdonald ahead of Saturday\u2019s game in Philadelphia.",
+      "categories": [],
+      "published_at": "2026-12-17T22:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0039165",
+          "name": "Zach Charbonnet",
+          "team": "SEA",
+          "position": "RB"
         }
       ]
     },
@@ -1255,32 +1507,6 @@
           "name": "Seth McGowan",
           "team": "IND",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "0b2719cfbb138f79d890",
-      "headline": "Seahawks vs. Eagles Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Tight end Dallas Goedert won't make his return Saturday against the Seahawks.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "Injury Report",
-        "2026 Week 15 vs. Seahawks"
-      ],
-      "published_at": "2026-12-17T20:50:00+00:00",
-      "players": [
-        {
-          "id": "00-0034351",
-          "name": "Dallas Goedert",
-          "team": "PHI",
-          "position": "TE"
         }
       ]
     },
@@ -3562,215 +3788,6 @@
       ],
       "published_at": "2026-12-16T00:26:20+00:00",
       "players": []
-    },
-    {
-      "id": "7449c5e8b676467650eb",
-      "headline": "Seahawks vs. Eagles Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-16",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The Eagles held a walkthrough on Tuesday. If the team had practiced, wide receiver Darius Cooper would have been sidelined with a knee injury.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "Injury Report",
-        "2026 Week 15 vs. Seahawks"
-      ],
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040024",
-          "name": "Darius Cooper",
-          "team": "PHI",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "c7fdf0fdbf013bf146fa",
-      "headline": "Rams sign new tight end to practice squad",
-      "url": "https://www.turfshowtimes.com/los-angeles-rams-roster/157528/rams-transactions-zach-horton-practice-squad",
-      "source_id": "news_sbn_lar",
-      "source": "Turf Show Times (SB Nation)",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "The Los Angeles Rams moved around developmental tight ends on Tuesday, signing Zach Horton to the practice squad and placing Dan Villari on the injured list. The moves involve both things that the Rams have an abundance of this year: Tight ends and injuries. Could we see Horton before the end of the season? Who [\u2026]",
-      "categories": [
-        "Los Angeles Rams Roster"
-      ],
-      "published_at": "2026-12-15T23:46:43+00:00",
-      "players": [
-        {
-          "id": "00-0041422",
-          "name": "Dan Villari",
-          "team": "LAR",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "3cf6d7e8d7f0e747ae6c",
-      "headline": "Rams Sign TE Zach Horton After Placing Another Tight End on Injured Reserve",
-      "url": "https://www.si.com/nfl/rams/onsi/rams-place-dan-villari-injured-reserve-sign-zach-horton",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "The Rams placed tight end Dan Villari on injured reserve Tuesday and signed Zach Horton to the practice squad as injuries pile up at the position.",
-      "categories": [],
-      "published_at": "2026-12-15T23:26:00+00:00",
-      "players": [
-        {
-          "id": "00-0041422",
-          "name": "Dan Villari",
-          "team": "LAR",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "206523fe319e0a7d98fa",
-      "headline": "Evaluating What Vikings Could Pay T.J. Hockenson to Stick Around",
-      "url": "https://www.si.com/nfl/vikings/onsi/evaluating-what-vikings-could-pay-tj-hockenson-stick-around-01m9w0pe65gk",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "Comparing Sam LaPorta's contract and what the Vikings should do with T.J. Hockenson.",
-      "categories": [],
-      "published_at": "2026-12-15T23:00:01+00:00",
-      "players": [
-        {
-          "id": "00-0035229",
-          "name": "T.J. Hockenson",
-          "team": "MIN",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "fb4f563192956f8e8f57",
-      "headline": "Chicago Bears Roster Moves: Buddy Johnson signed, 2 to injured reserve",
-      "url": "https://www.windycitygridiron.com/chicago-bears-injuries/129911/chicago-bears-roster-moves-buddy-johnson-signed-2-to-injured-reserve-devin-bush-stephen-carlson",
-      "source_id": "news_sbn_chi",
-      "source": "Windy City Gridiron (SB Nation)",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "On Tuesday, the Chicago Bears placed linebacker Devin Bush and tight end Stephen Carlson on injured reserve after they sustained knee injuries in Sunday\u2019s win over the Miami Dolphins. Head coach Ben Johnson said yesterday that both players would miss the rest of the season. In a corresponding transaction, the Bears signed linebacker Buddy Johnson [\u2026]",
-      "categories": [
-        "Chicago Bears Injuries",
-        "Chicago Bears Roster"
-      ],
-      "published_at": "2026-12-15T23:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0035039",
-          "name": "Stephen Carlson",
-          "team": "CHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "3d5c4d7043ea9bad9a00",
-      "headline": "A.J. Brown\u2019s disappointing regular season comes to an unceremonious end",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/147504/aj-browns-regular-season-over-playoff-return-injury",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "A.J. Brown will not return to the New England Patriots this regular season. The big-ticket offseason addition will have to spend the next four games on injured reserve now that teammate TreVeyon Henderson has taken the Patriots\u2019 eighth and final IR-return spot. It is an unceremonious end to one of the most disappointing regular seasons [\u2026]",
-      "categories": [
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-15T22:44:06+00:00",
-      "players": [
-        {
-          "id": "00-0035676",
-          "name": "A.J. Brown",
-          "team": "NE",
-          "position": "WR"
-        },
-        {
-          "id": "00-0040734",
-          "name": "TreVeyon Henderson",
-          "team": "NE",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "c5c0a825d3bec39023d7",
-      "headline": "Top 4 Reasons For Lamar Jackson To Re-Sign With The Ravens",
-      "url": "https://www.si.com/nfl/ravens/onsi/top-4-reasons-for-lamar-jackson-to-re-sign-with-the-ravens-01m9xsr64ehf",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BAL"
-      ],
-      "feed_description": "This is a tricky sales job for a faltering franchise, but putting three-years, $240M fully guaranteed in front of him would sure help",
-      "categories": [],
-      "published_at": "2026-12-15T22:09:28+00:00",
-      "players": [
-        {
-          "id": "00-0034796",
-          "name": "Lamar Jackson",
-          "team": "BAL",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "e4d334cfc3134280f49c",
-      "headline": "49ers-Chargers Injury Report: Not Looking Good for Deommodore Lenoir",
-      "url": "https://www.si.com/nfl/49ers/onsi/49ers-chargers-injury-report-not-looking-good-deommodore-lenoir",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "Kyle Shanahan announced Tuesday's injury report before the 49ers face the Chargers, and it's not looking good for Deommodore Lenoir.",
-      "categories": [],
-      "published_at": "2026-12-15T22:04:09+00:00",
-      "players": []
-    },
-    {
-      "id": "4032f4e86de791669c4d",
-      "headline": "49ers CB Deommodore Lenoir avoided a long-term knee injury",
-      "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167317/49ers-cb-deommodore-lenoir-avoided-a-long-term-knee-injury",
-      "source_id": "news_sbn_sf",
-      "source": "Niners Nation (SB Nation)",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "San Francisco 49ers head coach Kyle Shanahan spoke about injuries on Tuesday afternoon. The following players are not practicing: CB Deommodore Lenoir (knee) Limited: WR Mike Evans (Achilles)WR Deebo Samuel (shoulder)LB Garret Wallow (ankle)LB Luke Gifford (neck)RG Dominick Puni (knee)CB Upton Stout (shoulder)LB Dre Greenlaw (neck)QB Mac Jones (ankle)S Siran Neal (knee/foot) Lenoir officially has [\u2026]",
-      "categories": [
-        "San Francisco 49ers Injuries"
-      ],
-      "published_at": "2026-12-15T21:48:24+00:00",
-      "players": [
-        {
-          "id": "00-0031408",
-          "name": "Mike Evans",
-          "team": "SF",
-          "position": "WR"
-        },
-        {
-          "id": "00-0036972",
-          "name": "Mac Jones",
-          "team": "SF",
-          "position": "QB"
-        }
-      ]
     }
   ]
 }
