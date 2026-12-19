@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T21:00:48.077373+00:00",
+  "updated_at": "2026-12-19T23:00:54.741748+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T18:15:38+00:00",
+      "latest_entry_at": "2026-12-19T19:51:54+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:52:41+00:00",
+      "latest_entry_at": "2026-12-19T23:00:15+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:50:41+00:00",
+      "latest_entry_at": "2026-12-19T22:38:20+00:00",
       "stale": false
     },
     {
@@ -38,23 +38,23 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:39:37+00:00",
+      "latest_entry_at": "2026-12-19T22:44:33+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_ari",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:51:10+00:00",
+      "latest_entry_at": "2026-12-19T21:01:18+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_atl",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-18T21:00:02+00:00",
+      "latest_entry_at": "2026-12-19T20:59:17+00:00",
       "stale": false
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-19T14:00:00+00:00",
+      "latest_entry_at": "2026-12-19T21:00:00+00:00",
       "stale": false
     },
     {
@@ -70,23 +70,23 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T19:22:14+00:00",
+      "latest_entry_at": "2026-12-19T21:23:54+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_car",
       "ok": true,
-      "eligible": 6,
+      "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:14:41+00:00",
+      "latest_entry_at": "2026-12-19T21:00:02+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_chi",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-18T16:33:00+00:00",
+      "latest_entry_at": "2026-12-19T21:00:00+00:00",
       "stale": false
     },
     {
@@ -108,9 +108,9 @@
     {
       "source_id": "news_official_den",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:00:00+00:00",
+      "latest_entry_at": "2026-12-19T22:03:47+00:00",
       "stale": false
     },
     {
@@ -134,7 +134,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T18:26:34+00:00",
+      "latest_entry_at": "2026-12-19T21:04:30+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T15:21:47+00:00",
+      "latest_entry_at": "2026-12-19T21:00:06+00:00",
       "stale": false
     },
     {
@@ -158,7 +158,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:52:00+00:00",
+      "latest_entry_at": "2026-12-19T22:15:40+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T21:02:00+00:00",
+      "latest_entry_at": "2026-12-19T21:32:00+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:30:21+00:00",
+      "latest_entry_at": "2026-12-19T22:52:00+00:00",
       "stale": false
     },
     {
@@ -284,33 +284,33 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:52:41+00:00",
+      "latest_entry_at": "2026-12-19T23:00:15+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:50:41+00:00",
+      "latest_entry_at": "2026-12-19T22:38:20+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T00:08:23+00:00",
+      "latest_entry_at": "2026-12-19T21:45:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_mia",
       "ok": true,
-      "eligible": 2,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T18:57:51+00:00",
+      "latest_entry_at": "2026-12-19T01:00:00+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:31:53+00:00",
+      "latest_entry_at": "2026-12-19T22:02:27+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T05:18:44+00:00",
+      "latest_entry_at": "2026-12-19T18:00:00+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:42:18+00:00",
+      "latest_entry_at": "2026-12-19T11:00:00+00:00",
       "stale": false
     },
     {
@@ -348,17 +348,17 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:59:27+00:00",
+      "latest_entry_at": "2026-12-19T15:55:35+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:21:32+00:00",
+      "latest_entry_at": "2026-12-19T19:00:00+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:11:26+00:00",
+      "latest_entry_at": "2026-12-18T13:00:00+00:00",
       "stale": false
     },
     {
@@ -398,23 +398,23 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T14:00:00+00:00",
+      "latest_entry_at": "2026-12-19T21:47:04+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 4,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T22:30:00+00:00",
+      "latest_entry_at": "2026-12-19T19:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lv",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T20:37:39+00:00",
+      "latest_entry_at": "2026-12-19T19:31:00+00:00",
       "stale": false
     },
     {
@@ -422,7 +422,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T19:01:53+00:00",
+      "latest_entry_at": "2026-12-19T22:41:28+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:00:00+00:00",
+      "latest_entry_at": "2026-12-19T16:00:00+00:00",
       "stale": false
     },
     {
@@ -438,39 +438,39 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T11:00:00+00:00",
+      "latest_entry_at": "2026-12-19T16:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:44:27+00:00",
+      "latest_entry_at": "2026-12-19T22:39:45+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 3,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:00:00+00:00",
+      "latest_entry_at": "2026-12-19T22:10:10+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:54:14+00:00",
+      "latest_entry_at": "2026-12-19T21:55:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:00:00+00:00",
+      "latest_entry_at": "2026-12-19T22:30:00+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T14:00:00+00:00",
+      "latest_entry_at": "2026-12-19T21:09:16+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T21:00:00+00:00",
+      "latest_entry_at": "2026-12-19T09:04:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T13:00:00+00:00",
+      "latest_entry_at": "2026-12-19T15:00:00+00:00",
       "stale": false
     },
     {
@@ -518,7 +518,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T01:42:01+00:00",
+      "latest_entry_at": "2026-12-19T13:05:41+00:00",
       "stale": false
     },
     {
@@ -526,15 +526,15 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T12:00:00+00:00",
+      "latest_entry_at": "2026-12-18T11:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:05:56+00:00",
+      "latest_entry_at": "2026-12-18T21:15:21+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:13:22+00:00",
+      "latest_entry_at": "2026-12-19T21:40:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,358 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:36:42+00:00",
+      "latest_entry_at": "2026-12-19T17:42:22+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "439ad46a3b3344f15ae0",
+      "headline": "Washington Commanders roster moves: Dyami Brown back to injured reserve",
+      "url": "https://www.hogshaven.com/washington-commanders-news/463333/washington-commanders-roster-moves-dyami-brown-back-to-injured-reserve",
+      "source_id": "news_sbn_was",
+      "source": "Hogs Haven (SB Nation)",
+      "teams": [
+        "WAS"
+      ],
+      "feed_description": "Dyami Brown was placed on injured reserve earlier this season, missing four games with a calf injury. He returned at the earliest possible time, only to suffer another setback. It was his knee this time, and it happened in a Week 13 loss at Tennessee. That has landed Brown on injured reserve for a [\u2026]",
+      "categories": [
+        "Washington Commanders News"
+      ],
+      "published_at": "2026-12-19T22:10:10+00:00",
+      "players": [
+        {
+          "id": "00-0036626",
+          "name": "Dyami Brown",
+          "team": "WAS",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "84dc5d8bae08185f3096",
+      "headline": "Broncos elevate WR Lil'Jordan Humphrey ahead of Week 15 game vs. Raiders",
+      "url": "https://www.denverbroncos.com/news/broncos-elevate-wr-lil-jordan-humphrey-ahead-of-week-15-game-vs-raiders",
+      "source_id": "news_official_den",
+      "source": "Denver Broncos (official)",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "Humphrey has appeared in five games for the Broncos this season.",
+      "categories": [
+        "Denver Broncos at Las Vegas Raiders (2026-REG-15)",
+        "Top Stories",
+        "Transactions",
+        "Susanna Weir"
+      ],
+      "published_at": "2026-12-19T22:03:47+00:00",
+      "players": [
+        {
+          "id": "00-0035406",
+          "name": "Lil'Jordan Humphrey",
+          "team": "DEN",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "ce1f70eb943cfb806549",
+      "headline": "What Jawhar Jordan's Activation Means for Texans' Backfield vs. Jaguars",
+      "url": "https://www.si.com/nfl/texans/onsi/what-jawhar-jordan-s-activation-means-for-texans-backfield-vs-jaguars",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans have made a key move to their running back room ahead of Week 15.",
+      "categories": [],
+      "published_at": "2026-12-19T22:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0039405",
+          "name": "Jawhar Jordan",
+          "team": "HOU",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "63d3963dada351819751",
+      "headline": "Detroit Lions elevate 2 from practice squad, make OL swap",
+      "url": "https://www.prideofdetroit.com/detroit-lions-news/185857/detroit-lions-elevate-2-from-practice-squad-make-ol-swap",
+      "source_id": "news_sbn_det",
+      "source": "Pride Of Detroit (SB Nation)",
+      "teams": [
+        "DET"
+      ],
+      "feed_description": "The Detroit Lions made a few expected moves ahead of their Sunday night matchup with the Minnesota Vikings. Detroit elevated running back Jabari Small from the practice squad. With Isiah Pacheco (ankle) and Sione Vaki (concussion) already ruled out, Small is expected to be the third-string running back behind Jahmyr Gibbs and Jacob Saylors. And [\u2026]",
+      "categories": [
+        "Detroit Lions News",
+        "Detroit Lions Transactions"
+      ],
+      "published_at": "2026-12-19T21:23:08+00:00",
+      "players": [
+        {
+          "id": "00-0037197",
+          "name": "Isiah Pacheco",
+          "team": "DET",
+          "position": "RB"
+        },
+        {
+          "id": "00-0038896",
+          "name": "Jacob Saylors",
+          "team": "DET",
+          "position": "RB"
+        },
+        {
+          "id": "00-0039139",
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "position": "RB"
+        },
+        {
+          "id": "00-0039364",
+          "name": "Sione Vaki",
+          "team": "DET",
+          "position": "RB"
+        },
+        {
+          "id": "00-0039652",
+          "name": "Jabari Small",
+          "team": "DET",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "440c673ecfd63ee2fb54",
+      "headline": "Chicago Bears Roster Moves: Ozzy Trapilo to IR, Hayden Large Activated",
+      "url": "https://www.windycitygridiron.com/chicago-bears-roster/130236/chicago-bears-roster-moves-ozzy-trapilo-to-ir-hayden-large-activated",
+      "source_id": "news_sbn_chi",
+      "source": "Windy City Gridiron (SB Nation)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "The Chicago Bears announced several roster moves today. Rookie undrafted free agent tight end Hayden Large was activated off injured reserve to the 53-man roster. He was a full participant every day during his practice window, so he\u2019ll presumably make his NFL debut tonight against the Buffalo Bills. The team signed safety Marlen Sewell to [\u2026]",
+      "categories": [
+        "Chicago Bears Injuries",
+        "Chicago Bears Roster"
+      ],
+      "published_at": "2026-12-19T21:20:49+00:00",
+      "players": [
+        {
+          "id": "00-0041170",
+          "name": "Hayden Large",
+          "team": "CHI",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "e1abf6e7fdf05c510d2c",
+      "headline": "Bears Place Ozzy Trapilo on IR as Part of Roster Moves Ahead of Week 15 Game vs Bills",
+      "url": "https://www.si.com/nfl/bears/onsi/bears-ozzy-trapilo-injured-reserve-bills-week-15",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Ozzy Trapilo can't return until the playoffs, and undrafted rookie tight end Hayden Large is active against Buffalo for his first NFL action Saturday night.",
+      "categories": [],
+      "published_at": "2026-12-19T21:20:46+00:00",
+      "players": [
+        {
+          "id": "00-0041170",
+          "name": "Hayden Large",
+          "team": "CHI",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "a04cd15a70bdddcd9b13",
+      "headline": "Packers address two roster needs ahead of Dolphins game, but another move brings disappointing news",
+      "url": "https://atozsports.com/nfl/green-bay-packers-news/roster-moves-week-15-practice-squad/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "Green Bay elevated Mazi Smith and Drake Dabney for gameday, but defensive tackle Karl Brooks is out for the season with a knee injury.",
+      "categories": [
+        "Green Bay Packers News",
+        "NFL",
+        "American Football",
+        "Karl Brooks",
+        "Mazi Smith",
+        "Practice Squad Elevations",
+        "Roster Moves"
+      ],
+      "published_at": "2026-12-19T21:19:30+00:00",
+      "players": [
+        {
+          "id": "00-0040628",
+          "name": "Drake Dabney",
+          "team": "GB",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "e4c3a50abfc90a741862",
+      "headline": "Will Patriots Activate RB TreVeyon Henderson to 53-Man Roster This Week?",
+      "url": "https://www.si.com/nfl/patriots/onsi/will-patriots-activate-rb-treveyon-henderson-to-53-man-roster-this-week",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots have a decision to make ahead of their game in Kansas City.",
+      "categories": [],
+      "published_at": "2026-12-19T21:11:14+00:00",
+      "players": [
+        {
+          "id": "00-0040734",
+          "name": "TreVeyon Henderson",
+          "team": "NE",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "1be10decdea78cd7a616",
+      "headline": "Cardinals Deliver Massive Jeremiyah Love Injury Update vs Jets",
+      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-deliver-massive-jeremiyah-love-injury-update-new-york-jets",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "The Arizona Cardinals' offense is set to be a whole lot better.",
+      "categories": [],
+      "published_at": "2026-12-19T21:04:12+00:00",
+      "players": [
+        {
+          "id": "00-0041027",
+          "name": "Jeremiyah Love",
+          "team": "ARI",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "a3b188f7d7ce6cb2ed27",
+      "headline": "Jeremiyah Love Remains On IR For Cardinals Ahead Of Jets Game",
+      "url": "https://www.azcardinals.com/news/jeremiyah-love-remains-on-ir-for-cardinals-ahead-of-jets-game",
+      "source_id": "news_official_ari",
+      "source": "Arizona Cardinals (official)",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "Dorsett, Bowman elevated from practice squad",
+      "categories": [
+        "Transactions",
+        "News",
+        "Featured Articles",
+        "Home Page - News Headlines",
+        "Darren Urban",
+        "Mega Feed",
+        "New York Jets at Arizona Cardinals (2026-REG-15)",
+        "Jeremiyah Love",
+        "Tyler Allgeier",
+        "Shawn Bowman",
+        "Phillip Dorsett",
+        "Teagan Quitoriano"
+      ],
+      "published_at": "2026-12-19T21:01:18+00:00",
+      "players": [
+        {
+          "id": "00-0041027",
+          "name": "Jeremiyah Love",
+          "team": "ARI",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "e3b619bfc40a3930f440",
+      "headline": "Roster Moves: Jaguars Elevate QB Carter Bradley and CB Keith Taylor Ahead of #JAXvsHOU",
+      "url": "https://www.jaguars.com/news/roster-moves-jaguars-elevate-qb-carter-bradley-and-cb-keith-taylor-ahead-of-jaxvshou",
+      "source_id": "news_official_jax",
+      "source": "Jacksonville Jaguars (official)",
+      "teams": [
+        "JAX"
+      ],
+      "feed_description": "",
+      "categories": [
+        "News - Roster Moves",
+        "Front Page Headline",
+        "News - Jaguars News",
+        "Jacksonville Jaguars at Houston Texans (2026-REG-15)",
+        "Carter Bradley",
+        "Keith Taylor"
+      ],
+      "published_at": "2026-12-19T21:00:06+00:00",
+      "players": [
+        {
+          "id": "00-0039534",
+          "name": "Carter Bradley",
+          "team": "JAX",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "0ab0253c3097ff54a0d5",
+      "headline": "Panthers place tight end Feleipe Franks on injured reserve",
+      "url": "https://www.panthers.com/news/panthers-place-tight-end-feleipe-franks-on-injured-reserve-bengals-week-15",
+      "source_id": "news_official_car",
+      "source": "Carolina Panthers (official)",
+      "teams": [
+        "CAR"
+      ],
+      "feed_description": "The veteran tight end won't return this season because of a wrist injury. To fill his spot on the active roster, they signed linebacker Ja'Markis Weston from the practice squad to fill his space on the active roster.",
+      "categories": [
+        "Latest News",
+        "App News",
+        "Transactions"
+      ],
+      "published_at": "2026-12-19T21:00:02+00:00",
+      "players": [
+        {
+          "id": "00-0036825",
+          "name": "Feleipe Franks",
+          "team": "CAR",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "c96e4506dc42da9c231a",
+      "headline": "Chicago Bears announce roster moves",
+      "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-12-19-2026",
+      "source_id": "news_official_chi",
+      "source": "Chicago Bears (official)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "The Chicago Bears on Saturday activated tight end Hayden Large from Reserve/Injured; Designated for Return, signed defensive back Marlen Sewell to the active roster and placed offensive lineman Ozzy Trapilo on Reserve/Injured.",
+      "categories": [
+        "Article - Roster Moves",
+        "Hayden Large",
+        "Ozzy Trapilo",
+        "Jamree Kromah"
+      ],
+      "published_at": "2026-12-19T21:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0041170",
+          "name": "Hayden Large",
+          "team": "CHI",
+          "position": "TE"
+        }
+      ]
+    },
     {
       "id": "6af05edfa4a7ca6b2b6e",
       "headline": "Packers announce roster moves | Dec. 19, 2026",
@@ -583,6 +930,34 @@
           "name": "Drake Dabney",
           "team": "GB",
           "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "a3d217d4d4f3a9fa579c",
+      "headline": "Falcons activate RB Brian Robinson Jr. off injured reserve, elevate QB Daniel Jones from practice squad",
+      "url": "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
+      "source_id": "news_official_atl",
+      "source": "Atlanta Falcons (official)",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "This second time Atlanta has elevated Jones for a game this season.",
+      "categories": [
+        "News",
+        "Transactions",
+        "Andy Dalton",
+        "Daniel Jones",
+        "Atlanta Falcons at Washington Commanders (2026-REG-15)",
+        "Brian Robinson"
+      ],
+      "published_at": "2026-12-19T20:59:17+00:00",
+      "players": [
+        {
+          "id": "00-0037746",
+          "name": "Brian Robinson",
+          "team": "ATL",
+          "position": "RB"
         }
       ]
     },
@@ -632,6 +1007,41 @@
       ],
       "published_at": "2026-12-19T20:50:41+00:00",
       "players": []
+    },
+    {
+      "id": "a25195bd57723ae93770",
+      "headline": "Eagles vs. Seahawks inactives: Drew Kendall will suit up [UPDATE]",
+      "url": "https://www.bleedinggreennation.com/news/194217/eagles-vs-seahawks-inactives-drew-kendall-will-suit-up",
+      "source_id": "news_sbn_phi",
+      "source": "Bleeding Green Nation (SB Nation)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "The Philadelphia Eagles officially announced the inactives list for their Week 15 game against the Seattle Seahawks. The following Eagles players WILL NOT PLAY: Dallas Goedert, Riq Woolen, Kelee Ringo, Darius Cooper, Ajani Cornelius, and Cole Payton. Drew Kendall is suiting up despite being ruled questionable after missing Tuesday and Wednesday practices. He was upgraded [\u2026]",
+      "categories": [
+        "Philadelphia Eagles News"
+      ],
+      "published_at": "2026-12-19T20:38:08+00:00",
+      "players": [
+        {
+          "id": "00-0034351",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE"
+        },
+        {
+          "id": "00-0040024",
+          "name": "Darius Cooper",
+          "team": "PHI",
+          "position": "WR"
+        },
+        {
+          "id": "00-0040891",
+          "name": "Cole Payton",
+          "team": "PHI",
+          "position": "QB"
+        }
+      ]
     },
     {
       "id": "5764981209b34b878e2c",
@@ -3580,327 +3990,6 @@
           "name": "Joe Burrow",
           "team": "CIN",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "cb73717a0e4afbadd050",
-      "headline": "Chiefs-Patriots Week 15 Thursday injury report: Everybody practices for KC",
-      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/219641/chiefs-patriots-week-15-thursday-injury-report-chiefs-ol-healthy",
-      "source_id": "news_sbn_kc",
-      "source": "Arrowhead Pride (SB Nation)",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "Each practice day this season, the Kansas City Chiefs release an official injury report ahead of the next game. In Week 15, the Chiefs host the New England Patriots for \u201cMonday Night Football.\u201d Here is the Chiefs\u2019 first official injury report of the week, courtesy of the team\u2019s official website: Chiefs Patriots Three Patriots did not [\u2026]",
-      "categories": [
-        "Kansas City Chiefs Injuries",
-        "Kansas City Chiefs News"
-      ],
-      "published_at": "2026-12-17T21:30:00+00:00",
-      "players": []
-    },
-    {
-      "id": "53a7814eab9175562813",
-      "headline": "Packers-Dolphins Injury Report | Dec. 17, 2026",
-      "url": "https://www.packers.com/news/packers-dolphins-injury-report-dec-17-2026",
-      "source_id": "news_official_gb",
-      "source": "Green Bay Packers (official)",
-      "teams": [
-        "GB"
-      ],
-      "feed_description": "",
-      "categories": [
-        "News: Injury Report",
-        "News: National Feature",
-        "Homepage CP",
-        "News: All News",
-        "Miami Dolphins at Green Bay Packers (2026-REG-15)"
-      ],
-      "published_at": "2026-12-17T21:28:01+00:00",
-      "players": []
-    },
-    {
-      "id": "5d43d94fa9e78394e819",
-      "headline": "Lions at Vikings practice report: Dec. 17",
-      "url": "https://www.detroitlions.com/news/lions-at-vikings-practice-report-dec-17-gibbs-miller-pacheco",
-      "source_id": "news_official_det",
-      "source": "Detroit Lions (official)",
-      "teams": [
-        "DET"
-      ],
-      "feed_description": "Lions at Vikings practice report for Thursday, December 17.",
-      "categories": [
-        "NEWS - Practice Report",
-        "Homepage - Centerpiece Package"
-      ],
-      "published_at": "2026-12-17T21:21:35+00:00",
-      "players": []
-    },
-    {
-      "id": "861d93127c3667b1a752",
-      "headline": "Saints Thursday Injury Report: 2026 Week 15 vs. Tampa Bay Buccaneers",
-      "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-thursday",
-      "source_id": "news_official_no",
-      "source": "New Orleans Saints (official)",
-      "teams": [
-        "NO"
-      ],
-      "feed_description": "11 Saints listed on Thursday's Saints Injury Report for Week 15 against the Buccaneers",
-      "categories": [
-        "Saints Injury Report",
-        "Latest News",
-        "Gameday",
-        "2026-reg-week15"
-      ],
-      "published_at": "2026-12-17T21:15:39+00:00",
-      "players": []
-    },
-    {
-      "id": "632704d987309a70f9b8",
-      "headline": "Buccaneers-Saints Injury Report Dec.17: Anzalone, Winfield Jr. and Godwin Jr. Among Non-Participants",
-      "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-17-anzalone-winfield-jr-and-godwin-jr-among-non-participants",
-      "source_id": "news_official_tb",
-      "source": "Tampa Bay Buccaneers (official)",
-      "teams": [
-        "TB"
-      ],
-      "feed_description": "A look at Thursday's injury report ahead of the Week 15 matchup",
-      "categories": [
-        "Featured",
-        "Injury Report",
-        "Week 15 2026 Saints"
-      ],
-      "published_at": "2026-12-17T21:14:02+00:00",
-      "players": []
-    },
-    {
-      "id": "e0e7b83544494ef2e863",
-      "headline": "Commanders vs. Falcons Thursday injury report: Brandon Aiyuk not seen",
-      "url": "https://www.hogshaven.com/washington-commanders-injuries/462792/commanders-vs-falcons-thursday-injury-report-brandon-aiyuk-antonio-williams",
-      "source_id": "news_sbn_was",
-      "source": "Hogs Haven (SB Nation)",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "Receiver Brandon Aiyuk is on the Commanders practice squad and is, therefore, not subject to the participation updates after each official regular-season/playoff practice mandated for those on the active roster. That means that Washington won\u2019t make note of Aiyuk on an official injury release. There is an open portion of practice for media viewing, however, [\u2026]",
-      "categories": [
-        "Washington Commanders Injuries"
-      ],
-      "published_at": "2026-12-17T21:13:01+00:00",
-      "players": []
-    },
-    {
-      "id": "aa656d5a0f288d581081",
-      "headline": "Los Angeles Chargers Activate Derwin James Jr.",
-      "url": "https://www.chargers.com/news/activate-derwin-james-jr-2026",
-      "source_id": "news_official_lac",
-      "source": "Los Angeles Chargers (official)",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "The Los Angeles Chargers today activated safety Derwin James Jr., from Reserve/Injured; Designated for Return. In a corresponding move, the team waived running back Jaleel McLaughlin. The Bolts also elevated linebacker Lander Barton and wide receiver Luke Grimm from the practice squad for Thursday\u2019s game.",
-      "categories": [
-        "Transactions - Verizon",
-        "Articles: Transactions",
-        "Articles: News Release",
-        "Homepage: CP",
-        "Homepage: Headlines",
-        "App: Homepage"
-      ],
-      "published_at": "2026-12-17T21:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040461",
-          "name": "Luke Grimm",
-          "team": "LAC",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "8619b1410bc55fd9389e",
-      "headline": "Jets Injury Report | Week 15 vs. Cardinals - Thursday",
-      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-thursday-12-17-2026",
-      "source_id": "news_official_nyj",
-      "source": "New York Jets (official)",
-      "teams": [
-        "NYJ"
-      ],
-      "feed_description": "WR Adonai Mitchell (Hip) Upgraded to a Full Participant",
-      "categories": [
-        "Injury Report",
-        "News",
-        "Latest Headlines"
-      ],
-      "published_at": "2026-12-17T21:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0039890",
-          "name": "Adonai Mitchell",
-          "team": "NYJ",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "9d55a4b9dbac7205677e",
-      "headline": "Practice Notebook: Seth McGowan a full participant Thursday ahead of Week 15 Colts vs. Titans game",
-      "url": "https://www.colts.com/news/practice-notebook-seth-mcgowan-a-full-participant-thursday-ahead-of-week-15-colts-vs-titans-game",
-      "source_id": "news_official_ind",
-      "source": "Indianapolis Colts (official)",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "McGowan missed practice Wednesday with a hamstring injury.",
-      "categories": [
-        "Practice Notebook",
-        "Featured",
-        "Featured News"
-      ],
-      "published_at": "2026-12-17T20:52:47+00:00",
-      "players": [
-        {
-          "id": "00-0041125",
-          "name": "Seth McGowan",
-          "team": "IND",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "8fe01bb53034b5005141",
-      "headline": "Patrick Mahomes says his hamstring will be alright for Week 15",
-      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-news/219625/patrick-mahomes-hamstring-alright-week-15",
-      "source_id": "news_sbn_kc",
-      "source": "Arrowhead Pride (SB Nation)",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "There were a lot of concerning results from the Kansas City Chiefs\u2019 30-20 loss to the Cincinnati Bengals in Week 14. One was a late-game hamstring tweak for quarterback Patrick Mahomes, who reached for the back of his left leg after scrambling for a first down in the fourth quarter. Similar to the elbow injury [\u2026]",
-      "categories": [
-        "Kansas City Chiefs Injuries",
-        "Kansas City Chiefs News"
-      ],
-      "published_at": "2026-12-17T20:45:00+00:00",
-      "players": [
-        {
-          "id": "00-0033873",
-          "name": "Patrick Mahomes",
-          "team": "KC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "c122034e3a8e51e799aa",
-      "headline": "Injury Update: 4 players out for Saturday night's game in Buffalo",
-      "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo",
-      "source_id": "news_official_chi",
-      "source": "Chicago Bears (official)",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "Four Bears players have been ruled out of Saturday night\u2019s game in Buffalo: tight end Colston Loveland (knee), offensive tackle Ozzy Trapilo (foot), safety Cam Lewis (ankle) and cornerback Clark Phillips III (knee).",
-      "categories": [
-        "Non-gameday football/game-related news",
-        "Article - Injury Update"
-      ],
-      "published_at": "2026-12-17T20:41:31+00:00",
-      "players": [
-        {
-          "id": "00-0040126",
-          "name": "Colston Loveland",
-          "team": "CHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "4f49e52eaf5d87017cd3",
-      "headline": "Kansas City Chiefs QB Patrick Mahomes pulled the curtain back on his hamstring injury as the team preps for MNF vs. the Patriots",
-      "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/qb-patrick-mahomes-hamstring-injury-update-monday-night-football-patriots/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "The Kansas City Chiefs are going to need Patrick Mahomes and his hamstring against the New England Patriots on MNF.",
-      "categories": [
-        "Kansas City Chiefs News",
-        "NFL",
-        "Hamstring",
-        "injury update",
-        "Monday Night Football",
-        "Patrick Mahomes",
-        "Patriots"
-      ],
-      "published_at": "2026-12-17T20:19:00+00:00",
-      "players": [
-        {
-          "id": "00-0033873",
-          "name": "Patrick Mahomes",
-          "team": "KC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "cc1f08384ad053218942",
-      "headline": "Joe Brady Announces Game Status for Bills' Sacks Leader, Rules Out Keleki Latu vs. Bears",
-      "url": "https://www.si.com/nfl/bills/onsi/injuries-week-15-joe-brady-announces-game-status-for-bills-sacks-leader-rules-out-keleki-latu-vs-bears",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills' head coach gave his usual injury update after the week's final practice in Orchard Park.",
-      "categories": [],
-      "published_at": "2026-12-17T20:03:58+00:00",
-      "players": [
-        {
-          "id": "00-0040363",
-          "name": "Keleki Latu",
-          "team": "BUF",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "aae8866377af05feed5b",
-      "headline": "Falcons injury report: 13 players limited in Thursday practice",
-      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-13-players-limited-defensive-line-week-15-commanders",
-      "source_id": "news_official_atl",
-      "source": "Atlanta Falcons (official)",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "This list includes four defensive linemen: Gervon Dexter, Brandon Dorlus, Zach Harrison and LaCale London.",
-      "categories": [
-        "News",
-        "Emory Injury Report"
-      ],
-      "published_at": "2026-12-17T20:02:23+00:00",
-      "players": []
-    },
-    {
-      "id": "856af74e2ac4a3f91897",
-      "headline": "Rashid Shaheed Could be X-Factor for Seahawks Down the Stretch",
-      "url": "https://www.si.com/nfl/seahawks/onsi/rashid-shaheed-could-be-x-factor-for-seahawks-down-the-stretch",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The wide receiver and return specialist is hitting his stride on special teams for the Seattle Seahawks.",
-      "categories": [],
-      "published_at": "2026-12-17T20:00:01+00:00",
-      "players": [
-        {
-          "id": "00-0037545",
-          "name": "Rashid Shaheed",
-          "team": "SEA",
-          "position": "WR"
         }
       ]
     }
