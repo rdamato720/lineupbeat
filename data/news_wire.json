@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19T01:16:47.291647+00:00",
+  "updated_at": "2026-12-19T03:00:47.530820+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T23:53:53+00:00",
+      "latest_entry_at": "2026-12-19T02:25:59+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T01:15:00+00:00",
+      "latest_entry_at": "2026-12-19T02:55:11+00:00",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T23:20:53+00:00",
+      "latest_entry_at": "2026-12-19T01:45:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T01:15:00+00:00",
+      "latest_entry_at": "2026-12-19T02:55:11+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T11:00:00+00:00",
+      "latest_entry_at": "2026-12-18T14:00:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T01:01:03+00:00",
+      "latest_entry_at": "2026-12-19T01:26:10+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-18T16:13:59+00:00",
+      "latest_entry_at": "2026-12-18T16:17:47+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T14:30:00+00:00",
+      "latest_entry_at": "2026-12-18T17:22:20+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-18T16:45:35+00:00",
+      "latest_entry_at": "2026-12-18T22:43:00+00:00",
       "stale": false
     },
     {
@@ -422,7 +422,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T14:52:36+00:00",
+      "latest_entry_at": "2026-12-18T19:01:53+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-18T22:12:15+00:00",
+      "latest_entry_at": "2026-12-19T01:03:49+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-18T17:34:00+00:00",
+      "latest_entry_at": "2026-12-18T21:25:29+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-18T22:30:00+00:00",
+      "latest_entry_at": "2026-12-18T23:00:00+00:00",
       "stale": false
     },
     {
@@ -516,9 +516,9 @@
     {
       "source_id": "news_sbn_tb",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-18T03:19:40+00:00",
+      "latest_entry_at": "2026-12-19T01:42:01+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,34 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T00:58:12+00:00",
+      "latest_entry_at": "2026-12-19T02:36:32+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "3323b4881b796eca1e23",
+      "headline": "Buccaneers vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+      "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70431/buccaneers-vs-saints-final-injury-report-bucky-irving-antoine-winfield-jr-among-three-ruled-out",
+      "source_id": "news_sbn_tb",
+      "source": "Bucs Nation (SB Nation)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "The Tampa Bay Buccaneers have released their final injury report ahead of Sunday\u2019s divisional matchup against the New Orleans Saints, officially ruling out three players. As expected, running back Bucky Irving (ankle/personal) will not play Sunday following a week filled with uncertainty surrounding his future in the NFL. Head coach Todd Bowles issued another statement [\u2026]",
+      "categories": [
+        "Tampa Bay Buccaneers Injuries"
+      ],
+      "published_at": "2026-12-19T01:42:01+00:00",
+      "players": [
+        {
+          "id": "00-0039361",
+          "name": "Bucky Irving",
+          "team": "TB",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "49c4c9be72165e97f2a9",
       "headline": "Chiefs\u2019 Latest Injury Report Notes a Step Backward Along the Offensive Line",
@@ -3820,27 +3843,6 @@
           "name": "Brock Purdy",
           "team": "SF",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "37b48e80965936f9ff5b",
-      "headline": "Cowboys TE Jake Ferguson Injury Update Gives Dallas Potential Boost vs. Rams",
-      "url": "https://www.si.com/nfl/cowboys/onsi/cowboys-te-jake-ferguson-injury-update-gives-dallas-potential-boost-vs-rams",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "DAL"
-      ],
-      "feed_description": "Dallas Cowboys tight end Jake Ferguson has missed the past four games due to injury.",
-      "categories": [],
-      "published_at": "2026-12-16T23:40:00+00:00",
-      "players": [
-        {
-          "id": "00-0038041",
-          "name": "Jake Ferguson",
-          "team": "DAL",
-          "position": "TE"
         }
       ]
     }
