@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T17:01:02.459341+00:00",
+  "updated_at": "2026-12-19T17:37:24.719088+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:28:58+00:00",
+      "latest_entry_at": "2026-12-19T03:44:12+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T17:00:02+00:00",
+      "latest_entry_at": "2026-12-19T17:30:23+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:52:30+00:00",
+      "latest_entry_at": "2026-12-19T17:36:37+00:00",
       "stale": false
     },
     {
@@ -140,9 +140,9 @@
     {
       "source_id": "news_official_ind",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:54:52+00:00",
+      "latest_entry_at": "2026-12-19T16:57:36+00:00",
       "stale": false
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-18T22:51:51+00:00",
+      "latest_entry_at": "2026-12-19T17:00:14+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-19T17:00:02+00:00",
+      "latest_entry_at": "2026-12-19T17:30:23+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:52:30+00:00",
+      "latest_entry_at": "2026-12-19T17:36:37+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T14:55:04+00:00",
+      "latest_entry_at": "2026-12-19T16:29:43+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:00:00+00:00",
+      "latest_entry_at": "2026-12-18T16:17:47+00:00",
       "stale": false
     },
     {
@@ -404,9 +404,9 @@
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 2,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-19T15:00:00+00:00",
+      "latest_entry_at": "2026-12-18T22:30:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T15:01:00+00:00",
+      "latest_entry_at": "2026-12-19T00:33:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:00:00+00:00",
+      "latest_entry_at": "2026-12-19T17:00:00+00:00",
       "stale": false
     },
     {
@@ -446,15 +446,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T15:36:09+00:00",
+      "latest_entry_at": "2026-12-19T17:35:38+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-19T14:00:00+00:00",
+      "latest_entry_at": "2026-12-18T22:30:00+00:00",
       "stale": false
     },
     {
@@ -468,9 +468,9 @@
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T14:00:00+00:00",
+      "latest_entry_at": "2026-12-19T17:30:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,32 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-19T16:00:00+00:00",
+      "latest_entry_at": "2026-12-19T15:00:00+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "4937b5dddcbf5ced13fb",
+      "headline": "Bears Catch a Huge Break in Bills' Latest Injury Update Ahead of Week 15 Showdown",
+      "url": "https://www.si.com/nfl/bears/onsi/bears-catch-break-bills-injury-update-week-15-showdown",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Caleb Williams and the Bears' offense should have an easier time tonight without this playmaker on the field.",
+      "categories": [],
+      "published_at": "2026-12-19T17:11:18+00:00",
+      "players": [
+        {
+          "id": "00-0039918",
+          "name": "Caleb Williams",
+          "team": "CHI",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "5eef28207d258509158d",
       "headline": "Is Zach Charbonnet Playing Today? Latest Update on Seahawks RB",
@@ -573,6 +594,38 @@
           "name": "Zach Charbonnet",
           "team": "SEA",
           "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "f5fb888189dbaf44736c",
+      "headline": "Colts activate DE Micheal Clemons from IR; place TE Will Mallory on IR; elevate TE Sean McKeon, DE Cameron Sample from practice squad to active roster; sign CB Kenneth Harris to 53-man roster; release DE Carl Lawson",
+      "url": "https://www.colts.com/news/colts-activate-de-micheal-clemons-from-ir-place-te-will-mallory-on-ir-elevate-te-sean-mckeon-de-cameron-sample-from-practice-squad-to-active-roster-sign-cb-kenneth-harris-to-53-man-roster-release-de-carl-lawson",
+      "source_id": "news_official_ind",
+      "source": "Indianapolis Colts (official)",
+      "teams": [
+        "IND"
+      ],
+      "feed_description": "The roster moves were made Saturday.",
+      "categories": [
+        "Featured",
+        "Featured News",
+        "Roster Moves",
+        "Indianapolis Colts at Tennessee Titans (2026-REG-15)"
+      ],
+      "published_at": "2026-12-19T16:57:36+00:00",
+      "players": [
+        {
+          "id": "00-0036032",
+          "name": "Sean McKeon",
+          "team": "IND",
+          "position": "TE"
+        },
+        {
+          "id": "00-0038394",
+          "name": "Will Mallory",
+          "team": "IND",
+          "position": "TE"
         }
       ]
     },
@@ -3801,57 +3854,6 @@
       ],
       "published_at": "2026-12-17T12:58:15+00:00",
       "players": []
-    },
-    {
-      "id": "e7cd3a46741f47ef83ee",
-      "headline": "3 Fixes Ravens Must Make To Run Game: Starting With More Justice Hill ASAP",
-      "url": "https://www.si.com/nfl/ravens/onsi/3-fixes-ravens-must-make-to-run-game-starting-with-more-justice-hill-asap-01ma063rw9ms",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BAL"
-      ],
-      "feed_description": "We continue to bang the drum for a more balanced attack with Derrick Henry looking his age bhind a bad line",
-      "categories": [],
-      "published_at": "2026-12-17T12:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0032764",
-          "name": "Derrick Henry",
-          "team": "BAL",
-          "position": "RB"
-        },
-        {
-          "id": "00-0034975",
-          "name": "Justice Hill",
-          "team": "BAL",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "d490e6e4c8c91b15ad51",
-      "headline": "Kedon Slovis grounded and staying in the moment ahead of 2nd career start",
-      "url": "https://arizonasports.com/nfl/arizona-cardinals/kedon-slovis-grounded-and-staying-in-the-moment-ahead-of-2nd-career-start",
-      "source_id": "arizona_sports_tyler_drake",
-      "source": "Arizona Sports",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "Arizona Cardinals quarterback Kedon Slovis isn't getting too far ahead of himself after getting the starting nod for a second straight game.",
-      "categories": [
-        "Arizona Cardinals",
-        "Newsletters for RSS"
-      ],
-      "published_at": "2026-12-17T02:31:50+00:00",
-      "players": [
-        {
-          "id": "00-0039577",
-          "name": "Kedon Slovis",
-          "team": "ARI",
-          "position": "QB"
-        }
-      ]
     }
   ]
 }
