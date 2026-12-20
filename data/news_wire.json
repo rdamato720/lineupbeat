@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:52:50.030397+00:00",
+  "updated_at": "2026-12-20T15:01:10.630188+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:36:33+00:00",
+      "latest_entry_at": "2026-12-20T15:00:12+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:36:04+00:00",
+      "latest_entry_at": "2026-12-20T14:54:08+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:36:33+00:00",
+      "latest_entry_at": "2026-12-20T15:00:12+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:36:04+00:00",
+      "latest_entry_at": "2026-12-20T14:54:08+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T06:55:37+00:00",
+      "latest_entry_at": "2026-12-20T05:28:16+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T04:35:00+00:00",
+      "latest_entry_at": "2026-12-20T14:30:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,53 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:47:14+00:00",
+      "latest_entry_at": "2026-12-20T06:36:43+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "921339c67df2a79c34bb",
+      "headline": "How Mason Rudolph Keeps Steelers Starting QB Job",
+      "url": "https://www.si.com/nfl/steelers/onsi/how-mason-rudolph-keeps-pittsburgh-steelers-starting-quarterback-job",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "Steelers head coach Mike McCarthy told reporters at his most recent weekly press conference that the plan is to prepare Rudolph for the Baltimore Ravens in Week 15. But the reality is that Rudolph is playing for the starting role.",
+      "categories": [],
+      "published_at": "2026-12-20T15:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0034771",
+          "name": "Mason Rudolph",
+          "team": "PIT",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "48a4a4cc53244c7f1f3c",
+      "headline": "Eagles Should Turn to Cole Payton If Joe Milton Misses Time",
+      "url": "https://www.si.com/nfl/eagles/onsi/eagles-should-turn-to-cole-payton-if-joe-milton-misses-time-01ma8kt1n86r",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "If Joe Milton's ankle injury keeps him sidelined, the Eagles should look to play rookie QB Cole Payton.",
+      "categories": [],
+      "published_at": "2026-12-20T14:46:58+00:00",
+      "players": [
+        {
+          "id": "00-0040891",
+          "name": "Cole Payton",
+          "team": "PHI",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "4d4835e0d97408d619bc",
       "headline": "Will Jake Ferguson Play in Week 15? Injury Update, Start-Sit Advice for Cowboys TE",
@@ -3947,59 +3989,6 @@
           "name": "Tommy DeVito",
           "team": "NE",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "f1c1355e7d62c637ae7b",
-      "headline": "Cardinals mailbag: What will Jeremiyah Love\u2019s workload look like vs. Jets?",
-      "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-mailbag-what-will-jeremiyah-loves-workload-look-like-vs-jets",
-      "source_id": "arizona_sports_tyler_drake",
-      "source": "Arizona Sports",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "Arizona Cardinals RB Jeremiyah Love is expected to be activated off injured reserve this week after being sidelined with an ankle issue.",
-      "categories": [
-        "Arizona Cardinals",
-        "Newsletters for RSS"
-      ],
-      "published_at": "2026-12-17T23:10:45+00:00",
-      "players": [
-        {
-          "id": "00-0041027",
-          "name": "Jeremiyah Love",
-          "team": "ARI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "8f1fbff84644d13c9e57",
-      "headline": "Quick Hits | Tee Higgins Lists His Three Best Bengals' Catches",
-      "url": "https://www.bengals.com/news/quick-hits-tee-higgins-lists-his-three-best-bengals-catches",
-      "source_id": "news_official_cin",
-      "source": "Cincinnati Bengals (official)",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "Bengals wide receiver Tee Higgins, who has the catch radius of a national park, had the look of d\u00e9j\u00e0 vu when the scribe asked him after Thursday\u2019s practice about his December dominance.",
-      "categories": [
-        "hobson",
-        "centerpiece",
-        "latest news",
-        "latest stories",
-        "Quick Hits",
-        "Cincinnati Bengals at Carolina Panthers (2026-REG-15)",
-        "Tee Higgins"
-      ],
-      "published_at": "2026-12-17T23:07:57+00:00",
-      "players": [
-        {
-          "id": "00-0036410",
-          "name": "Tee Higgins",
-          "team": "CIN",
-          "position": "WR"
         }
       ]
     }
