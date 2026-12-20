@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T15:01:10.630188+00:00",
+  "updated_at": "2026-12-20T17:00:58.659857+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T01:49:22+00:00",
+      "latest_entry_at": "2026-12-20T15:15:52+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T15:00:12+00:00",
+      "latest_entry_at": "2026-12-20T16:48:58+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:54:08+00:00",
+      "latest_entry_at": "2026-12-20T16:42:14+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:03:15+00:00",
+      "latest_entry_at": "2026-12-20T15:49:49+00:00",
       "stale": false
     },
     {
@@ -54,15 +54,15 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-20T00:58:00+00:00",
+      "latest_entry_at": "2026-12-20T16:29:51+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_bal",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:00:00+00:00",
+      "latest_entry_at": "2026-12-20T16:49:01+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "ok": true,
       "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:00:02+00:00",
+      "latest_entry_at": "2026-12-20T16:33:03+00:00",
       "stale": false
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-20T05:13:00+00:00",
+      "latest_entry_at": "2026-12-20T16:52:00+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T05:00:00+00:00",
+      "latest_entry_at": "2026-12-20T16:41:26+00:00",
       "stale": false
     },
     {
@@ -102,13 +102,13 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:45:05+00:00",
+      "latest_entry_at": "2026-12-20T16:30:10+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_den",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "error": "",
       "latest_entry_at": "2026-12-19T22:03:47+00:00",
       "stale": false
@@ -124,9 +124,9 @@
     {
       "source_id": "news_official_gb",
       "ok": true,
-      "eligible": 7,
+      "eligible": 8,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:45:00+00:00",
+      "latest_entry_at": "2026-12-20T16:30:00+00:00",
       "stale": false
     },
     {
@@ -134,23 +134,23 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T21:04:30+00:00",
+      "latest_entry_at": "2026-12-20T16:30:09+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_ind",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:00:00+00:00",
+      "latest_entry_at": "2026-12-20T16:32:30+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_jax",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-20T03:45:49+00:00",
+      "latest_entry_at": "2026-12-20T16:30:22+00:00",
       "stale": false
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:00:15+00:00",
+      "latest_entry_at": "2026-12-20T16:00:00+00:00",
       "stale": false
     },
     {
@@ -212,17 +212,17 @@
     {
       "source_id": "news_official_no",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:36:36+00:00",
+      "latest_entry_at": "2026-12-20T16:30:11+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_nyg",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:22:00+00:00",
+      "latest_entry_at": "2026-12-20T16:41:00+00:00",
       "stale": false
     },
     {
@@ -236,7 +236,7 @@
     {
       "source_id": "news_official_phi",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-20T02:29:00+00:00",
       "stale": false
@@ -244,9 +244,9 @@
     {
       "source_id": "news_official_pit",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T11:05:00+00:00",
+      "latest_entry_at": "2026-12-20T16:30:00+00:00",
       "stale": false
     },
     {
@@ -276,25 +276,25 @@
     {
       "source_id": "news_official_ten",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:55:37+00:00",
+      "latest_entry_at": "2026-12-20T16:30:07+00:00",
       "stale": false
     },
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 8,
       "error": "",
-      "latest_entry_at": "2026-12-20T15:00:12+00:00",
+      "latest_entry_at": "2026-12-20T16:48:58+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:54:08+00:00",
+      "latest_entry_at": "2026-12-20T16:42:14+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T05:28:16+00:00",
+      "latest_entry_at": "2026-12-20T06:55:37+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:00:00+00:00",
+      "latest_entry_at": "2026-12-19T18:57:51+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T12:00:00+00:00",
+      "latest_entry_at": "2026-12-20T14:56:32+00:00",
       "stale": false
     },
     {
@@ -348,9 +348,9 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:15:03+00:00",
+      "latest_entry_at": "2026-12-20T16:39:15+00:00",
       "stale": false
     },
     {
@@ -404,9 +404,9 @@
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:30:00+00:00",
+      "latest_entry_at": "2026-12-20T17:00:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:00:00+00:00",
+      "latest_entry_at": "2026-12-20T16:51:19+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:00:00+00:00",
+      "latest_entry_at": "2026-12-20T16:45:00+00:00",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T14:15:00+00:00",
+      "latest_entry_at": "2026-12-20T15:00:00+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T13:00:00+00:00",
+      "latest_entry_at": "2026-12-20T15:00:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T22:14:17+00:00",
+      "latest_entry_at": "2026-12-20T15:30:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T00:54:36+00:00",
+      "latest_entry_at": "2026-12-20T16:14:06+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,554 @@
     }
   ],
   "items": [
+    {
+      "id": "b2bd9eeb6bddd07fa694",
+      "headline": "Giants-Browns inactives: New York will keep 4 tights ends active vs. Cleveland",
+      "url": "https://www.bigblueview.com/new-york-giants-roster/184486/giants-browns-inactives-new-york-will-keep-4-tights-ends-active-vs-cleveland",
+      "source_id": "news_sbn_nyg",
+      "source": "Big Blue View (SB Nation)",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "EAST RUTHERFORD, N.J. \u2014 With Darnell Mooney out on Sunday with a knee injury and only four active wide receivers, the New York Giants will lean into their tight ends on Sunday vs. the Cleveland Browns. all four New York tight ends \u2014 Isaiah Likely, Chris Manhertz, Thomas Fidone, and Theo Johnson \u2014 are active. [\u2026]",
+      "categories": [
+        "New York Giants roster"
+      ],
+      "published_at": "2026-12-20T16:51:19+00:00",
+      "players": [
+        {
+          "id": "00-0031484",
+          "name": "Chris Manhertz",
+          "team": "NYG",
+          "position": "TE"
+        },
+        {
+          "id": "00-0036309",
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "position": "WR"
+        },
+        {
+          "id": "00-0037838",
+          "name": "Isaiah Likely",
+          "team": "NYG",
+          "position": "TE"
+        },
+        {
+          "id": "00-0039847",
+          "name": "Theo Johnson",
+          "team": "NYG",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "b7e18b162646a7c131b0",
+      "headline": "Ravens Week 15 Inactives: Even Gutted By Injuries, They Refuse To Truly Embrace Youth",
+      "url": "https://www.si.com/nfl/ravens/onsi/ravens-week-15-inactives-even-gutted-by-injuries-they-refuse-to-truly-embrace-youth-01maa3y34pr6",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "BAL"
+      ],
+      "feed_description": "A slew of injuries and roster moves on Saturday opened up some wiggle room for some rookies who spent move of the season inactive",
+      "categories": [],
+      "published_at": "2026-12-20T16:48:58+00:00",
+      "players": []
+    },
+    {
+      "id": "edf057b0b530c12d7fcc",
+      "headline": "Texans Inactives vs. Jaguars: Houston Has Good News Ahead of Kickoff",
+      "url": "https://www.si.com/nfl/texans/onsi/texans-inactives-vs-jaguars-houston-has-good-news-ahead-of-kickoff",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans announced who's in and who's out against the Jacksonville Jaguars for Week 15.",
+      "categories": [],
+      "published_at": "2026-12-20T16:46:56+00:00",
+      "players": []
+    },
+    {
+      "id": "6ad12ca35a4e8fc84894",
+      "headline": "Saints Inactives vs. Bucs Set, Meme & Officials",
+      "url": "https://www.si.com/nfl/saints/onsi/saints-inactives-vs-bucs-set-meme-officials-01maa0f09j6q",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "Saints enter game a six-plus point underdog",
+      "categories": [],
+      "published_at": "2026-12-20T16:43:14+00:00",
+      "players": []
+    },
+    {
+      "id": "b6df67e546c679b21813",
+      "headline": "Bengals announce Samaje Perine\u2019s status at Panthers, go with different backup offensive line plan",
+      "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-inactives-at-panthers-nfl-week-15-samaje-perine-active/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "CIN"
+      ],
+      "feed_description": "The Cincinnati Bengals are getting set to play their Week 15 game against the Carolina Panthers. Before kickoff, both teams have released their inactive players list for the game. Here are the Bengals players who will not be dressing for today's game against the Panthers.",
+      "categories": [
+        "Cincinnati Bengals News",
+        "Cincinnati Bengals",
+        "Samaje Perine"
+      ],
+      "published_at": "2026-12-20T16:42:14+00:00",
+      "players": [
+        {
+          "id": "00-0033526",
+          "name": "Samaje Perine",
+          "team": "CIN",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "c994f77a3c12cdb7b762",
+      "headline": "Who's Out for Giants vs. Browns? Full Inactive List and What It Means",
+      "url": "https://www.si.com/nfl/giants/onsi/giants-browns-inactives-zvada-sauls-mooney-week-15-01ma8n72xffw",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "Giants have six inactives vs. the Browns, with Darnell Mooney and Francis Mauigoa out hurt and Von Miller a surprise scratch.",
+      "categories": [],
+      "published_at": "2026-12-20T16:42:05+00:00",
+      "players": [
+        {
+          "id": "00-0036309",
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "3516c03d07b6e72b2b3f",
+      "headline": "Cardinals Get Last-Minute Carson Beck Injury Update Before Jets Game",
+      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-get-last-minute-carson-beck-injury-update-new-york-jets-game",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "The Arizona Cardinals' rookie quarterback was questionable entering the weekend.",
+      "categories": [],
+      "published_at": "2026-12-20T16:39:23+00:00",
+      "players": [
+        {
+          "id": "00-0041561",
+          "name": "Carson Beck",
+          "team": "ARI",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "8b3ec84e6c3e63751291",
+      "headline": "Browns, Giants inactives: Cleveland updates status on the weekly Denzel Boston watch",
+      "url": "https://www.dawgsbynature.com/cleveland-browns-injuries/141381/browns-giants-inactives-cleveland-updates-status-on-the-weekly-denzel-boston-watch",
+      "source_id": "news_sbn_cle",
+      "source": "Dawgs By Nature (SB Nation)",
+      "teams": [
+        "CLE"
+      ],
+      "feed_description": "The Cleveland Browns announced their inactives for today\u2019s game against the New York Giants. Heading into the game, the Browns had two players who were already ruled out: RB Quinshon Judkins and DT Mike Hall. Both players remained in the concussion protocol. Cleveland got some good news on Saturday regarding the concussion status of WR [\u2026]",
+      "categories": [
+        "Cleveland Browns Injuries"
+      ],
+      "published_at": "2026-12-20T16:39:15+00:00",
+      "players": [
+        {
+          "id": "00-0040784",
+          "name": "Quinshon Judkins",
+          "team": "CLE",
+          "position": "RB"
+        },
+        {
+          "id": "00-0041037",
+          "name": "Denzel Boston",
+          "team": "CLE",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "8cce8ca13f750ec6234e",
+      "headline": "Bengals Announce Inactives Ahead of Week 15 Showdown vs Panthers",
+      "url": "https://www.si.com/nfl/bengals/onsi/bengals-announce-inactives-ahead-of-week-15-showdown-vs-panthers-01maa40twgpj",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CIN"
+      ],
+      "feed_description": "Cincinnati Bengals Announce Inactives Ahead of Week 15 Showdown vs Panthers. The Bengals are hoping to improve to 10-4 on the season.",
+      "categories": [],
+      "published_at": "2026-12-20T16:35:15+00:00",
+      "players": []
+    },
+    {
+      "id": "f2a355eac43735a93fff",
+      "headline": "Week 15 Inactives vs. Cincinnati: Darren Waller out again this week",
+      "url": "https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+      "source_id": "news_official_car",
+      "source": "Carolina Panthers (official)",
+      "teams": [
+        "CAR"
+      ],
+      "feed_description": "The Panthers will be without the veteran tight end, along with Devin Lloyd and Pat Jones today against the Bengals. Plus the full inactive list.",
+      "categories": [
+        "Latest News",
+        "Gameday",
+        "Inactives",
+        "App News",
+        "Cincinnati Bengals at Carolina Panthers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-20T16:33:03+00:00",
+      "players": []
+    },
+    {
+      "id": "6fc25cf53601a959cf05",
+      "headline": "Bengals-Panthers Inactives: Five Cincinnati Players Out for Week 15 Against Carolina",
+      "url": "https://www.bengals.com/news/bengals-panthers-inactives-week-15-2026",
+      "source_id": "news_official_cin",
+      "source": "Cincinnati Bengals (official)",
+      "teams": [
+        "CIN"
+      ],
+      "feed_description": "The Bengals announced five inactive players for their Week 15 game against the Panthers. See Cincinnati and Carolina's full inactive list.",
+      "categories": [
+        "latest news",
+        "centerpiece",
+        "Injury Report",
+        "Cincinnati Bengals at Carolina Panthers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-20T16:32:40+00:00",
+      "players": []
+    },
+    {
+      "id": "94e48a3260c2bbc6e9e3",
+      "headline": "Packers get underrated weapon back for must-win game against Dolphins, and it eases a real concern",
+      "url": "https://atozsports.com/nfl/green-bay-packers-news/inactives-week-15-dolphins-skyy-moore-status/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "Wide receiver and return specialist Skyy Moore missed last week's game against Buffalo with a rib injury, and Green Bay's playoff hopes now hinge on the final four games.",
+      "categories": [
+        "Green Bay Packers News",
+        "NFL",
+        "Aaron Banks",
+        "American Football",
+        "Kamal Hadden",
+        "NFL Playoff Predictor",
+        "NFL Roster Builder",
+        "Packers inactives",
+        "Skyy Moore"
+      ],
+      "published_at": "2026-12-20T16:32:28+00:00",
+      "players": [
+        {
+          "id": "00-0038090",
+          "name": "Skyy Moore",
+          "team": "GB",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "6387b2364ee45b9fa42f",
+      "headline": "Saints-Bucs Inactives | Alex Anzalone Cleared to Play",
+      "url": "https://www.buccaneers.com/news/saints-bucs-inactives-alex-anzalone-cleared-to-play",
+      "source_id": "news_official_tb",
+      "source": "Tampa Bay Buccaneers (official)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "As was announced on Friday, the Bucs are without lead back Bucky Irving on Sunday, but starting LB Alex Anzalone has overcome an ankle injury and will suit up against his former team",
+      "categories": [
+        "Featured",
+        "Inactives Report",
+        "Week 15 2026 Saints"
+      ],
+      "published_at": "2026-12-20T16:31:11+00:00",
+      "players": [
+        {
+          "id": "00-0039361",
+          "name": "Bucky Irving",
+          "team": "TB",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "23c72be52da6d48636b8",
+      "headline": "In and Out, 2026 Week 15: Lawrence Out",
+      "url": "https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+      "source_id": "news_official_jax",
+      "source": "Jacksonville Jaguars (official)",
+      "teams": [
+        "JAX"
+      ],
+      "feed_description": "QB Trevor Lawrence inactive for the Jaguars against the Houston Texans in a 2026 Week 15 game at Reliant Stadium in Houston, Tex., Sunday",
+      "categories": [
+        "Sponsor - Farah and Farah",
+        "News - Inactives",
+        "John Oehser",
+        "News - Jaguars News",
+        "Front Page Headline",
+        "News - Front Page Headline",
+        "News - Gameday",
+        "Jacksonville Jaguars at Houston Texans (2026-REG-15)"
+      ],
+      "published_at": "2026-12-20T16:30:22+00:00",
+      "players": [
+        {
+          "id": "00-0036971",
+          "name": "Trevor Lawrence",
+          "team": "JAX",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "06ecd8f61984010a8df1",
+      "headline": "New Orleans Saints inactives for Tampa Bay Buccaneers game | 2026 NFL Week 15",
+      "url": "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+      "source_id": "news_official_no",
+      "source": "New Orleans Saints (official)",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "Pete Werner, Barion Brown out for Sunday's game vs. Bucs",
+      "categories": [
+        "Inactives List",
+        "Latest News",
+        "Gameday",
+        "2026-reg-week15"
+      ],
+      "published_at": "2026-12-20T16:30:11+00:00",
+      "players": []
+    },
+    {
+      "id": "708c6bf07e605c3ee9bc",
+      "headline": "Browns announce inactives for Week 15 vs. the Giants",
+      "url": "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-15-vs-the-giants",
+      "source_id": "news_official_cle",
+      "source": "Cleveland Browns (official)",
+      "teams": [
+        "CLE"
+      ],
+      "feed_description": "The Browns travel to face the Giants at MetLife Stadium in Week 15",
+      "categories": [
+        "Inactives",
+        "adpartner=inactives_article",
+        "featured",
+        "Cleveland Browns at New York Giants (2026-REG-15)"
+      ],
+      "published_at": "2026-12-20T16:30:10+00:00",
+      "players": []
+    },
+    {
+      "id": "cc5bfb06b16b3b16fd4e",
+      "headline": "Inactives: Week 15 vs Jacksonville Jaguars",
+      "url": "https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+      "source_id": "news_official_hou",
+      "source": "Houston Texans (official)",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans released their inactives list before their Week 15 matchup against the Jacksonville Jaguars.",
+      "categories": [
+        "Gameday",
+        "Inactives",
+        "Homepage CP",
+        "2026 REG12 - Ravens",
+        "2026 REG12 - Ravens - Video",
+        "Baltimore Ravens at Houston Texans (2026-REG-12)"
+      ],
+      "published_at": "2026-12-20T16:30:09+00:00",
+      "players": []
+    },
+    {
+      "id": "7985bc2587c40c7ac211",
+      "headline": "Game Inactives | Week 15 Titans vs Colts",
+      "url": "https://www.tennesseetitans.com/news/game-inactives-week-15-titans-vs-colts",
+      "source_id": "news_official_ten",
+      "source": "Tennessee Titans (official)",
+      "teams": [
+        "TEN"
+      ],
+      "feed_description": "Who's in, who's out for the Titans and Colts in Week 15",
+      "categories": [
+        "News: Game Inactives",
+        "Team/Football News",
+        "Indianapolis Colts at Tennessee Titans (2026-REG-15)",
+        "2026-12-20-PREgame-STORIES-colts-at-titans",
+        "2026-12-20-POSTgame-STORIES-colts-at-titans",
+        "homepage-centerpiece"
+      ],
+      "published_at": "2026-12-20T16:30:07+00:00",
+      "players": []
+    },
+    {
+      "id": "a977a3f05128705f5960",
+      "headline": "Steelers inactives for Week 15 vs. Baltimore",
+      "url": "https://www.steelers.com/news/steelers-inactives-for-week-15-vs-baltimore",
+      "source_id": "news_official_pit",
+      "source": "Pittsburgh Steelers (official)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "Find out who won't play today as the Steelers take on the Panthers",
+      "categories": [
+        "Inactives",
+        "UPMC",
+        "Featured",
+        "Sights and Sounds",
+        "Baltimore Ravens at Pittsburgh Steelers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-20T16:30:00+00:00",
+      "players": []
+    },
+    {
+      "id": "a95416d3031fa7269dca",
+      "headline": "Inactives: Who's in, who's out for Giants vs. Browns",
+      "url": "https://www.giants.com/news/inactives-who-s-in-who-s-out-for-giants-vs-browns",
+      "source_id": "news_official_nyg",
+      "source": "New York Giants (official)",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "The following players will be inactive for the Week 15 matchup between the New York Giants and Cleveland Browns.",
+      "categories": [
+        "2026 Giants vs Browns WK 15",
+        "homepage"
+      ],
+      "published_at": "2026-12-20T16:30:00+00:00",
+      "players": []
+    },
+    {
+      "id": "7f8caac5f2da70611547",
+      "headline": "WR Skyy Moore active for Green Bay | Packers-Dolphins inactives",
+      "url": "https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+      "source_id": "news_official_gb",
+      "source": "Green Bay Packers (official)",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "G Aaron Banks will not play vs. Miami",
+      "categories": [
+        "News: Inactives",
+        "News: All News",
+        "News: Gameday",
+        "News: National Feature",
+        "Homepage CP",
+        "Miami Dolphins at Green Bay Packers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-20T16:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0038090",
+          "name": "Skyy Moore",
+          "team": "GB",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "8160fbf44bfd0c1990a1",
+      "headline": "Atlanta Falcons Week 15 inactives vs. Washington Commanders",
+      "url": "https://www.atlantafalcons.com/news/atlanta-falcons-week-15-inactives-vs-washington-commanders",
+      "source_id": "news_official_atl",
+      "source": "Atlanta Falcons (official)",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "Game statuses of DeMarcco Hellams and LaCale London revealed.",
+      "categories": [
+        "News",
+        "Inactives",
+        "Jack Strand",
+        "DeMarcco Hellams",
+        "LaCale London",
+        "Brian Robinson",
+        "Daniel Jones",
+        "Olamide Zaccheaus"
+      ],
+      "published_at": "2026-12-20T16:29:51+00:00",
+      "players": []
+    },
+    {
+      "id": "044b3ad20857414aa716",
+      "headline": "Rams Sunday Morning Notebook: Why Sean McVay Retirement Rumors Feel Different This Time, Davante Adams Update",
+      "url": "https://www.si.com/nfl/rams/onsi/sean-mcvay-retirement-rumors-rams-davante-adams-update",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "LAR"
+      ],
+      "feed_description": "Sean McVay retirement rumors are back, and this time feels different. Plus, the latest on Davante Adams' return timeline for the Rams.",
+      "categories": [],
+      "published_at": "2026-12-20T16:07:53+00:00",
+      "players": [
+        {
+          "id": "00-0031381",
+          "name": "Davante Adams",
+          "team": "LAR",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "b45572cfe7ee661119c4",
+      "headline": "What Willis' Return Means and Other Final Thoughts Before Green Bay Game",
+      "url": "https://www.si.com/nfl/dolphins/onsi/what-willis-return-means-and-other-final-thoughts-before-green-bay-game-01maa18dqk5d",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "MIA"
+      ],
+      "feed_description": "QB Malik Willis will be in the lineup for the first time since Week 9",
+      "categories": [],
+      "published_at": "2026-12-20T16:05:14+00:00",
+      "players": [
+        {
+          "id": "00-0038128",
+          "name": "Malik Willis",
+          "team": "MIA",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "153a194790ef5fd27439",
+      "headline": "Week 15 Injury Report (Ravens) - UPDATED",
+      "url": "https://www.steelers.com/news/week-15-injury-report-ravens",
+      "source_id": "news_official_pit",
+      "source": "Pittsburgh Steelers (official)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "A look at player injuries and practice participation for Week 15",
+      "categories": [
+        "Injury Report",
+        "UPMC",
+        "Featured",
+        "Sights and Sounds",
+        "Baltimore Ravens at Pittsburgh Steelers (2026-REG-15)"
+      ],
+      "published_at": "2026-12-20T16:05:00+00:00",
+      "players": []
+    },
     {
       "id": "921339c67df2a79c34bb",
       "headline": "How Mason Rudolph Keeps Steelers Starting QB Job",
@@ -2941,26 +3489,6 @@
       "players": []
     },
     {
-      "id": "153a194790ef5fd27439",
-      "headline": "Week 15 Injury Report (Ravens)",
-      "url": "https://www.steelers.com/news/week-15-injury-report-ravens",
-      "source_id": "news_official_pit",
-      "source": "Pittsburgh Steelers (official)",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "A look at player injuries and practice participation for Week 15",
-      "categories": [
-        "Injury Report",
-        "UPMC",
-        "Featured",
-        "Sights and Sounds",
-        "Baltimore Ravens at Pittsburgh Steelers (2026-REG-15)"
-      ],
-      "published_at": "2026-12-18T20:05:00+00:00",
-      "players": []
-    },
-    {
       "id": "c3f85b84732e7c7f5c16",
       "headline": "Saints Friday Injury Report: 2026 Week 15 vs. Tampa Bay Buccaneers",
       "url": "https://www.neworleanssaints.com/news/injury-report-tampa-bay-buccaneers-vs-new-orleans-saints-2026-nfl-week-15-friday",
@@ -3418,577 +3946,6 @@
           "name": "Antonio Williams",
           "team": "WAS",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "19bbd49b5d6fd06a3b7e",
-      "headline": "Forgotten Packers Veteran Will Finally Get His Chance After Tucker Kraft\u2019s Injury",
-      "url": "https://www.si.com/nfl/packers/onsi/forgotten-packers-veteran-will-finally-get-his-chance-after-tucker-krafts-injury",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "GB"
-      ],
-      "feed_description": "After barely playing for a big chunk of the season, Jonnu Smith will have a key role in the Packers replacing Tucker Kraft.",
-      "categories": [],
-      "published_at": "2026-12-18T13:56:03+00:00",
-      "players": [
-        {
-          "id": "00-0038996",
-          "name": "Tucker Kraft",
-          "team": "GB",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "69fa62dbb41e540ae06a",
-      "headline": "Bills' Final Injury Report (Bears Week): DJ Moore Added, Greg Rousseau Questionable",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-final-bills-bears-dj-moore-added-greg-rousseau-questionable",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills have cleared 51 of 53 players for Saturday night's home game against the Chicago Bears in Week 15.",
-      "categories": [],
-      "published_at": "2026-12-18T13:21:02+00:00",
-      "players": [
-        {
-          "id": "00-0034827",
-          "name": "DJ Moore",
-          "team": "BUF",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "e838014bba30c92e96b8",
-      "headline": "What Would Tyquan Thornton's Return Mean for the Chiefs' Offense?",
-      "url": "https://www.si.com/nfl/chiefs/onsi/what-would-tyquan-thorntons-return-mean-for-the-chiefs-offense",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "After suffering a gruesome injury early this season, Chiefs wide receiver Tyquan Thornton may be able to suit up before KC's year concludes.",
-      "categories": [],
-      "published_at": "2026-12-18T12:00:01+00:00",
-      "players": [
-        {
-          "id": "00-0038104",
-          "name": "Tyquan Thornton",
-          "team": "KC",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "3a1e2cd9bc8bf66a3cae",
-      "headline": "49ers News: Victory Friday",
-      "url": "https://www.ninersnation.com/san-francisco-49ers-news/167453/49ers-news-los-angeles-chargers-mike-evans-achiles-thursday-night-football-victory-friday",
-      "source_id": "news_sbn_sf",
-      "source": "Niners Nation (SB Nation)",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "Mike Evans could miss \u2018a couple of weeks\u2019 with a new injury\u201cSan Francisco 49ers head coach Kyle Shanahan said wide receiver Mike Evans hurt his other Achilles against the Los Angeles Chargers. The team will have to \u201cwait and see\u201d for further diagnosis.\u201d Is this the 49ers\u2019 biggest chance yet? How this team compares to [\u2026]",
-      "categories": [
-        "Golden Nuggets: San Francisco 49ers daily news roundup",
-        "San Francisco 49ers News"
-      ],
-      "published_at": "2026-12-18T10:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0031408",
-          "name": "Mike Evans",
-          "team": "SF",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "d7218ccfbff1ce88928b",
-      "headline": "Mike Evans Injury Update: San Francisco 49ers have a new concern to address following their Thursday Night Football victory",
-      "url": "https://atozsports.com/nfl/san-francisco-49ers-news/49ers-mike-evans-injury-update-achilles-kyle-shanahan/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "San Francisco 49ers wide receiver Mike Evans suffered another Achilles injury against the Los Angeles Chargers, but there is an important distinction between this injury and his previous one.",
-      "categories": [
-        "San Francisco 49ers News",
-        "49ers Injuries",
-        "49ers News",
-        "American Football",
-        "Kyle Shanahan",
-        "Mike evans",
-        "San Francisco 49ers",
-        "Wildcat"
-      ],
-      "published_at": "2026-12-18T05:24:34+00:00",
-      "players": [
-        {
-          "id": "00-0031408",
-          "name": "Mike Evans",
-          "team": "SF",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "d7ab54a9f1fc88353066",
-      "headline": "5 winners and 6 losers from Los Angeles Chargers\u2019 31-21 loss to the 49ers: Justin Herbert continues to show encouraging signs",
-      "url": "https://atozsports.com/nfl/los-angeles-chargers-news/chargers-winners-losers-49ers-week-15-justin-herbert/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "The Los Angeles Chargers fell short against the NFL's best team on Thursday Night Football, but there were several encouraging performances alongside some frustratingly familiar mistakes.",
-      "categories": [
-        "Los Angeles Chargers News",
-        "American Football",
-        "Justin Herbert",
-        "Khalil Mack",
-        "Ladd McConkey",
-        "Omarion Hampton",
-        "Quentin Johnston",
-        "Wildcat"
-      ],
-      "published_at": "2026-12-18T04:56:37+00:00",
-      "players": [
-        {
-          "id": "00-0036355",
-          "name": "Justin Herbert",
-          "team": "LAC",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "4c5e2c68983cd6ad27ae",
-      "headline": "Eagles-Seahawks Final Injury Report: Dallas Goedert OUT, Philly thin at cornerback",
-      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193994/eagles-seahawks-final-injury-report-dallas-goedert-out-philly-thin-at-cornerback",
-      "source_id": "news_sbn_phi",
-      "source": "Bleeding Green Nation (SB Nation)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The Philadelphia Eagles issued their third and final official injury report of the week on Thursday in advance of their Week 15 Saturday game against the Seattle Seahawks. The Eagles ruled four players OUT: Dallas Goedert, Riq Woolen, Kelee Ringo, and Darius Cooper. It seemed like Goedert might return to game action after getting back [\u2026]",
-      "categories": [
-        "Philadelphia Eagles injuries"
-      ],
-      "published_at": "2026-12-18T03:23:22+00:00",
-      "players": [
-        {
-          "id": "00-0034351",
-          "name": "Dallas Goedert",
-          "team": "PHI",
-          "position": "TE"
-        },
-        {
-          "id": "00-0040024",
-          "name": "Darius Cooper",
-          "team": "PHI",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "b83bb23288277145a503",
-      "headline": "Buccaneers vs. Saints: Thursday injury report",
-      "url": "https://www.bucsnation.com/tampa-bay-buccaneers-injuries/70403/buccaneers-vs-saints-thursday-injury-report",
-      "source_id": "news_sbn_tb",
-      "source": "Bucs Nation (SB Nation)",
-      "teams": [
-        "TB"
-      ],
-      "feed_description": "The Tampa Bay Buccaneers were back on the practice field Thursday as preparations continued for Sunday\u2019s matchup against the New Orleans Saints at Raymond James Stadium. For the second consecutive day, running back Bucky Irving was excused from practice as questions continue to surround his future in the NFL. Irving remains listed on the injury [\u2026]",
-      "categories": [
-        "Tampa Bay Buccaneers Injuries"
-      ],
-      "published_at": "2026-12-18T03:19:40+00:00",
-      "players": [
-        {
-          "id": "00-0039361",
-          "name": "Bucky Irving",
-          "team": "TB",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "e805f8d718bdface23a0",
-      "headline": "Jalen Hurts has reportedly been back in the Eagles\u2019 weight room",
-      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193842/jalen-hurts-has-reportedly-been-back-in-the-eagles-weight-room",
-      "source_id": "news_sbn_phi",
-      "source": "Bleeding Green Nation (SB Nation)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "It\u2019s been awhile since Jalen Hurts was first ruled out indefinitely with blood clots, and after sparce updates in the months since, we\u2019re finally seeing some consistent involvement from the Eagles franchise quarterback. A week ago, Hurts\u2019 agent Nicole Lynn gave an update that revealed he was progressing well in his recovery, and that he [\u2026]",
-      "categories": [
-        "Philadelphia Eagles injuries",
-        "Philadelphia Eagles News"
-      ],
-      "published_at": "2026-12-18T02:53:49+00:00",
-      "players": [
-        {
-          "id": "00-0036389",
-          "name": "Jalen Hurts",
-          "team": "PHI",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "ec05090133550c1ee30e",
-      "headline": "Vikings Thursday Injury Report: The good news continues for Minnesota, with an interesting addition for the Lions",
-      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-thursday-injury-report-the-good-news-continues-for-minnesota-with-an-interesting-addition-for-the-lions/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "The Vikings have their biggest game of the season on Sunday night against the Lions, and they look healthier.",
-      "categories": [
-        "Minnesota Vikings News",
-        "NFL",
-        "Detroit Lions",
-        "Isaiah Rodgers",
-        "Isiah Pacheco",
-        "Jahmyr Gibbs",
-        "Justin Jefferson",
-        "Minnnesota Vikings",
-        "Myles Price",
-        "T.J. Hockenson"
-      ],
-      "published_at": "2026-12-18T02:28:48+00:00",
-      "players": []
-    },
-    {
-      "id": "cd12ac3947ff3fbc6b2b",
-      "headline": "Ravens add Mike Green to injury report, downgrade Nnamdi Madubuike",
-      "url": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88819/ravens-add-mike-green-to-injury-report-downgrade-nnamdi-madubuike",
-      "source_id": "news_sbn_bal",
-      "source": "Baltimore Beatdown (SB Nation)",
-      "teams": [
-        "BAL"
-      ],
-      "feed_description": "The Baltimore Ravens just cannot catch a break. Two of the team\u2019s leading pass rushers \u2013 Nnamdi Madubuike and Mike Green \u2013 were both downgraded on Thursday\u2019s injury report, threatening their status for Sunday\u2019s matchup with the Pittsburgh Steelers. Green was added to the injury report with a new foot injury and did not practice [\u2026]",
-      "categories": [
-        "Baltimore Ravens Injuries",
-        "Baltimore Ravens News"
-      ],
-      "published_at": "2026-12-18T01:42:49+00:00",
-      "players": []
-    },
-    {
-      "id": "96b742c02d4a056d9898",
-      "headline": "Rams Midweek Report: No Clarity on Davante Adams, McVay Retirement Talks, Nate Scheelhaase's Head Coach Buzz",
-      "url": "https://www.si.com/nfl/rams/onsi/rams-midweek-report-davante-adams-sean-mcvay-retirement",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "There\u2019s no doubt that injuries and the lack of clarity on those injuries have been a common theme for the Los Angeles Rams in 2026. The Rams treated Myles Garre",
-      "categories": [],
-      "published_at": "2026-12-18T01:24:11+00:00",
-      "players": [
-        {
-          "id": "00-0031381",
-          "name": "Davante Adams",
-          "team": "LAR",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "75dca0e22b1a28a0d2cf",
-      "headline": "Who\u2019s on Carnell Tate\u2019s receipts list? We put 6 Titans media members on trial for their worst preseason takes",
-      "url": "https://atozsports.com/nfl/tennessee-titans-news/carnell-tate-receipts-titans-media-doubters-guilty-verdicts/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "TEN"
-      ],
-      "feed_description": "Carnell Tate knows exactly who doubted him. So Easton Freeze and I opened Receipt Court, revisited six Nashville media members' takes on the Titans rookie and handed down some questionable sentences.",
-      "categories": [
-        "Tennessee Titans News",
-        "Carnell Tate",
-        "tennessee titans",
-        "Titans",
-        "Titans Draft",
-        "titans mock draft"
-      ],
-      "published_at": "2026-12-18T01:05:00+00:00",
-      "players": [
-        {
-          "id": "00-0041438",
-          "name": "Carnell Tate",
-          "team": "TEN",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "19dc625aa0c22a7c1ede",
-      "headline": "Saints Receive Encouraging Tyler Shough Injury Update With One Major Caveat",
-      "url": "https://www.si.com/nfl/saints/onsi/saints-receive-encouraging-tyler-shough-injury-update-with-one-major-caveat-01ma39cx5bym",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NO"
-      ],
-      "feed_description": "Saints quarterback Tyler Shough provides an encouraging shoulder injury update, discusses the possibility of surgery and addresses his potential return this season.",
-      "categories": [],
-      "published_at": "2026-12-18T01:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040743",
-          "name": "Tyler Shough",
-          "team": "NO",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "9332bdff8972a84ad3e6",
-      "headline": "Raiders Get More Concerning News on Thursday Injury Report",
-      "url": "https://www.si.com/nfl/raiders/onsi/las-vegas-get-more-concerning-news-thursday-injury-report",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LV"
-      ],
-      "feed_description": "The Las Vegas Raiders continue to battle injuries to some of their biggest contributors.",
-      "categories": [],
-      "published_at": "2026-12-18T00:37:07+00:00",
-      "players": []
-    },
-    {
-      "id": "5bf85b3b339920263277",
-      "headline": "Browns vs. Giants 2nd injury report: Another concussion for CLE, 3 likely to linger",
-      "url": "https://www.dawgsbynature.com/cleveland-browns-news/141139/browns-vs-giants-2nd-injury-report-denzel-boston-quinshon-judkins-mike-hall",
-      "source_id": "news_sbn_cle",
-      "source": "Dawgs By Nature (SB Nation)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "Not only is the Cleveland Browns\u2019 2026 season exciting in the present and the future for fans, but CB Denzel Ward is having a historic year as well. In Week 15, the Browns\u2019 first NFL rival is on the schedule, with a game on the road against the New York Giants. With a few connections [\u2026]",
-      "categories": [
-        "Cleveland Browns Injuries",
-        "Cleveland Browns News"
-      ],
-      "published_at": "2026-12-18T00:22:56+00:00",
-      "players": []
-    },
-    {
-      "id": "c9464e76ef2468c1fa84",
-      "headline": "Vikings-Lions Second Injury Report",
-      "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/103000/vikings-lions-first-injury-report",
-      "source_id": "news_sbn_min",
-      "source": "Daily Norseman (SB Nation)",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "The Minnesota Vikings and Detroit Lions released their second injury reports in advance of their matchup on Sunday night at U.S. Bank Stadium. Here they are: Minnesota Vikings Detroit Lions Injury Report Terms and Glossary Injury designation definitions: Probable = the league defines a Probable injury designation as a 75% or greater chance of playing. [\u2026]",
-      "categories": [
-        "Minnesota Vikings Injuries"
-      ],
-      "published_at": "2026-12-18T00:11:20+00:00",
-      "players": []
-    },
-    {
-      "id": "a307cea25a4e3d3edc95",
-      "headline": "Mike Evans, Deebo Samuel, and Dominick Puni will all play against the Chargers",
-      "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167410/mike-evans-deebo-samuel-and-dominick-puni-will-all-play-against-the-chargers",
-      "source_id": "news_sbn_sf",
-      "source": "Niners Nation (SB Nation)",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "The San Francisco 49ers inactive list for tonight\u2019s game against the Los Angeles Chargers is out: QB Kurtis Rourke EDGE Khalid Kareem OL Enrique Cruz DB Deommodore Lenoir WR Brandin Cooks WR Jacob Cowing For the second game in a row, Cowing is inactive. Look for Jordan Watkins to continue returning punts. That\u2019s likely going [\u2026]",
-      "categories": [
-        "San Francisco 49ers Injuries",
-        "San Francisco 49ers Roster"
-      ],
-      "published_at": "2026-12-18T00:01:28+00:00",
-      "players": [
-        {
-          "id": "00-0031408",
-          "name": "Mike Evans",
-          "team": "SF",
-          "position": "WR"
-        },
-        {
-          "id": "00-0039365",
-          "name": "Jacob Cowing",
-          "team": "SF",
-          "position": "WR"
-        },
-        {
-          "id": "00-0040172",
-          "name": "Jordan Watkins",
-          "team": "SF",
-          "position": "WR"
-        },
-        {
-          "id": "00-0040589",
-          "name": "Kurtis Rourke",
-          "team": "SF",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "f758b082a1569ac7a784",
-      "headline": "Chargers reveal Week 15 inactives vs. 49ers",
-      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67999/chargers-reveal-week-15-inactives-vs-49ers",
-      "source_id": "news_sbn_lac",
-      "source": "Bolts From The Blue (SB Nation)",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "The Los Angeles Chargers are getting ready for their Week 15 matchup against the San Francisco 49ers at SoFi Stadium. While most of the players are getting ready, a few members of the team will be on the inactive list. LB Daiyan Henley, WR Tre\u2019 Harris, QB Jake Browning*, RB Kimani Vidal, CB Isas Waxter, [\u2026]",
-      "categories": [
-        "Los Angeles Chargers Injuries",
-        "Los Angeles Chargers News",
-        "Los Angeles Chargers Roster"
-      ],
-      "published_at": "2026-12-17T23:50:57+00:00",
-      "players": [
-        {
-          "id": "00-0039391",
-          "name": "Kimani Vidal",
-          "team": "LAC",
-          "position": "RB"
-        },
-        {
-          "id": "00-0040727",
-          "name": "Tre Harris",
-          "team": "LAC",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "93580b6d806871f84ef0",
-      "headline": "Evans, Greenlaw, Puni, and Samuel Sr. ACTIVE vs. Chargers; Week 15 Inactives #SFvsLAC",
-      "url": "https://www.49ers.com/news/evans-greenlaw-puni-and-samuel-sr-active-vs-chargers-week-15-inactives-sfvslac",
-      "source_id": "news_official_sf",
-      "source": "San Francisco 49ers (official)",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "Take a look at players who have been ruled out for the San Francisco 49ers Week 15 matchup against the Los Angeles Chargers.",
-      "categories": [
-        "Inactives",
-        "Latest App",
-        "English",
-        "English Articles",
-        "News",
-        "Sutter Health",
-        "Brooke Evans",
-        "Los Angeles Rams at San Francisco 49ers (2026-REG-14)"
-      ],
-      "published_at": "2026-12-17T23:45:46+00:00",
-      "players": []
-    },
-    {
-      "id": "ed6442085f35c9c69aae",
-      "headline": "Chargers-49ers Week 15 Inactives: Tre' Harris Won't Play Against San Francisco",
-      "url": "https://www.chargers.com/news/49ers-week-15-inactives",
-      "source_id": "news_official_lac",
-      "source": "Los Angeles Chargers (official)",
-      "teams": [
-        "LAC"
-      ],
-      "feed_description": "Here is who won't play Thursday for the Chargers against the 49ers",
-      "categories": [
-        "Homepage: CP",
-        "Homepage: Headlines",
-        "App: Homepage",
-        "Stalwart - Inactives",
-        "Articles: Injury Report",
-        "San Francisco 49ers at Los Angeles Chargers (2026-REG-15)"
-      ],
-      "published_at": "2026-12-17T23:45:00+00:00",
-      "players": [
-        {
-          "id": "00-0040727",
-          "name": "Tre Harris",
-          "team": "LAC",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "0b2719cfbb138f79d890",
-      "headline": "Seahawks vs. Eagles Injury Report",
-      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Tight end Dallas Goedert won't make his return Saturday against the Seahawks.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "Injury Report",
-        "2026 Week 15 vs. Seahawks"
-      ],
-      "published_at": "2026-12-17T23:25:00+00:00",
-      "players": [
-        {
-          "id": "00-0034351",
-          "name": "Dallas Goedert",
-          "team": "PHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "9263df726de18b923b52",
-      "headline": "Cardinals, Jets Get Big Upgrades on Thursday Injury Report",
-      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-new-york-jets-get-big-upgrades-thursday-injury-report",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "The Arizona Cardinals and New York Jets got some good news on their Thursday injury report.",
-      "categories": [],
-      "published_at": "2026-12-17T23:20:21+00:00",
-      "players": []
-    },
-    {
-      "id": "a98e5c140692be091ad0",
-      "headline": "Tommy DeVito injury: Patriots backup QB making sure to be ready",
-      "url": "https://www.patspulpit.com/new-england-patriots-injuries/147620/tommy-devito-injury-patriots-backup-qb-making-sure-to-be-ready",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "Tommy DeVito has no doubt how he will spend his Monday night. Despite nursing a chest injury, he is planning to lead the New England Patriots offense into its game against the Kansas City Chiefs. But while DeVito is confident, confidence alone doesn\u2019t throw passes in practice or will save the team should the issue [\u2026]",
-      "categories": [
-        "New England Patriots First Read",
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-17T23:20:08+00:00",
-      "players": [
-        {
-          "id": "00-0038476",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "position": "QB"
         }
       ]
     }
