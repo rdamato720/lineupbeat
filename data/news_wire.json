@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:01:09.803960+00:00",
+  "updated_at": "2026-12-20T19:19:27.110308+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T18:47:06+00:00",
+      "latest_entry_at": "2026-12-20T19:13:14+00:00",
       "stale": false
     },
     {
@@ -102,7 +102,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T18:21:03+00:00",
+      "latest_entry_at": "2026-12-20T19:03:14+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-20T05:41:55+00:00",
+      "latest_entry_at": "2026-12-20T18:05:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 4,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T18:47:06+00:00",
+      "latest_entry_at": "2026-12-20T19:13:14+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T17:00:00+00:00",
+      "latest_entry_at": "2026-12-20T16:46:26+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-20T11:00:00+00:00",
+      "latest_entry_at": "2026-12-20T18:15:04+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T17:45:00+00:00",
+      "latest_entry_at": "2026-12-20T19:06:43+00:00",
       "stale": false
     },
     {
@@ -380,9 +380,9 @@
     {
       "source_id": "news_sbn_jax",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T20:47:36+00:00",
+      "latest_entry_at": "2026-12-20T16:49:45+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T16:51:19+00:00",
+      "latest_entry_at": "2026-12-20T19:18:13+00:00",
       "stale": false
     },
     {
@@ -460,9 +460,9 @@
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T06:55:26+00:00",
+      "latest_entry_at": "2026-12-20T17:55:00+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-20T18:56:45+00:00",
+      "latest_entry_at": "2026-12-20T19:01:15+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T12:00:00+00:00",
+      "latest_entry_at": "2026-12-20T17:15:00+00:00",
       "stale": false
     },
     {
@@ -524,9 +524,9 @@
     {
       "source_id": "news_sbn_ari",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-20T16:30:00+00:00",
+      "latest_entry_at": "2026-12-20T18:30:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T16:14:06+00:00",
+      "latest_entry_at": "2026-12-20T19:04:49+00:00",
       "stale": false
     },
     {
@@ -542,34 +542,84 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-20T10:00:00+00:00",
+      "latest_entry_at": "2026-12-20T18:11:03+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-20T05:47:52+00:00",
+      "latest_entry_at": "2026-12-20T17:15:00+00:00",
       "stale": false
     }
   ],
   "items": [
     {
+      "id": "4fe491b2a5f82a6bd752",
+      "headline": "Drake London Injured in 1st Half of Falcons vs. Commanders",
+      "url": "https://www.si.com/nfl/falcons/onsi/drake-london-injured-in-1st-half-of-falcons-vs-commanders",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "At this point in a season spiraling down the drain, all the Atlanta Falcons really want is to avoid injuries.",
+      "categories": [],
+      "published_at": "2026-12-20T19:09:48+00:00",
+      "players": [
+        {
+          "id": "00-0037238",
+          "name": "Drake London",
+          "team": "ATL",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "bc000372146db0ed3da3",
+      "headline": "Steelers received trade offer for Mason Rudolph",
+      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179821/steelers-received-trade-offer-for-mason-rudolph",
+      "source_id": "news_sbn_pit",
+      "source": "Behind the Steel Curtain (SB Nation)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "The Pittsburgh Steelers\u2019 quarterback situation has been the story of the last month in the NFL. After Aaron Rodgers was benched, and subsequently released, following his rant and burial of head coach Mike McCarthy on The Pat McAfee Show, the Steelers turned to Mason Rudolph, who has now started four consecutive games. However, if they [\u2026]",
+      "categories": [
+        "Pittsburgh Steelers News"
+      ],
+      "published_at": "2026-12-20T19:06:43+00:00",
+      "players": [
+        {
+          "id": "00-0023459",
+          "name": "Aaron Rodgers",
+          "team": "PIT",
+          "position": "QB"
+        },
+        {
+          "id": "00-0034771",
+          "name": "Mason Rudolph",
+          "team": "PIT",
+          "position": "QB"
+        }
+      ]
+    },
+    {
       "id": "85cb5bb56f916796501d",
-      "headline": "Drake London injury: Falcons\u2019 top WR headed to locker room vs. Commanders",
+      "headline": "Drake London injury: Falcons\u2019 top WR ruled out with concussion vs. Commanders",
       "url": "https://www.thefalcoholic.com/atlanta-falcons-news/99639/drake-london-injury-update-week-15-vs-commanders",
       "source_id": "news_sbn_atl",
       "source": "The Falcoholic (SB Nation)",
       "teams": [
         "ATL"
       ],
-      "feed_description": "Drake London is headed to the locker room with an unspecified injury in the second quarter of Falcons vs. Commanders. The Falcons\u2019 top receiver appeared to be shaken up a bit after leaping into the air to catch a too-high Andy Dalton touchdown pass attempt and then hitting the ground hard in the end zone. [\u2026]",
+      "feed_description": "Drake London has been ruled out of Falcons vs. Commanders after suffering a concussion in the second quarter. The Falcons\u2019 top receiver was shaken up after leaping into the air to catch a too-high Andy Dalton touchdown pass attempt and then hitting the ground hard in the end zone. The Commanders scored on a Treylon [\u2026]",
       "categories": [
         "Atlanta Falcons injuries",
         "Atlanta Falcons news"
       ],
-      "published_at": "2026-12-20T18:56:45+00:00",
+      "published_at": "2026-12-20T19:01:15+00:00",
       "players": [
         {
           "id": "00-0037238",
@@ -658,6 +708,36 @@
           "name": "Theo Johnson",
           "team": "NYG",
           "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "2e1641ba6f2461322c65",
+      "headline": "Jaguars vs. Texans Week 15 inactives: Parker Washington officially active",
+      "url": "https://www.bigcatcountry.com/jacksonville-jaguars-news/92906/jags-texans-nfl-week-15-inactives-injuries",
+      "source_id": "news_sbn_jax",
+      "source": "Big Cat Country (SB Nation)",
+      "teams": [
+        "JAX"
+      ],
+      "feed_description": "Just a few hours remain until the Jacksonville Jaguars kick off against the Houston Texans in Week 15! Both teams have released their final injury reports and announced inactive players. Jaguars inactives WR Parker Washington (shoulder) is returning from a three-game absence to bolster Jacksonville\u2019s offense, which will be without QB Trevor Lawrence (concussion). The [\u2026]",
+      "categories": [
+        "Jacksonville Jaguars Injuries",
+        "Jacksonville Jaguars News"
+      ],
+      "published_at": "2026-12-20T16:49:45+00:00",
+      "players": [
+        {
+          "id": "00-0036971",
+          "name": "Trevor Lawrence",
+          "team": "JAX",
+          "position": "QB"
+        },
+        {
+          "id": "00-0038606",
+          "name": "Parker Washington",
+          "team": "JAX",
+          "position": "WR"
         }
       ]
     },
@@ -3868,80 +3948,6 @@
           "name": "Jeremiyah Love",
           "team": "ARI",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "2521630b38fa130c271e",
-      "headline": "Vikings\u2019 Recent TE Moves Prove How Badly They Need Josh Oliver to Return From Injury",
-      "url": "https://www.si.com/nfl/vikings/onsi/vikings-recent-te-moves-prove-badlyneed-josh-oliver-return-injury-01ma31yfhkmq",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "The Vikings have made a few tight end-related moves in Week 15 that underscore how badly they need Josh Oliver's return from injury.",
-      "categories": [],
-      "published_at": "2026-12-18T18:00:03+00:00",
-      "players": [
-        {
-          "id": "00-0035249",
-          "name": "Josh Oliver",
-          "team": "MIN",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "1dd66a6823f04ae857c0",
-      "headline": "It's Almost Time for the Rams to Shut Down Matthew Stafford and Turn to Ty Simpson",
-      "url": "https://www.si.com/nfl/rams/onsi/rams-matthew-stafford-injury-time-to-start-ty-simpson",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "The Rams are still fighting for a playoff spot, but Matthew Stafford's elbow injury raises questions about when Los Angeles should turn to rookie Ty Simpson.",
-      "categories": [],
-      "published_at": "2026-12-18T17:27:46+00:00",
-      "players": [
-        {
-          "id": "00-0026498",
-          "name": "Matthew Stafford",
-          "team": "LAR",
-          "position": "QB"
-        },
-        {
-          "id": "00-0041568",
-          "name": "Ty Simpson",
-          "team": "LAR",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "c6fbd2381dcd8e09d67f",
-      "headline": "Week 15 Friday Injury Report: Three ruled out for Bengals game",
-      "url": "https://www.panthers.com/news/week-15-friday-injury-report-three-ruled-out-for-bengals-game-pat-jones-devin-lloyd-feleipe-franks",
-      "source_id": "news_official_car",
-      "source": "Carolina Panthers (official)",
-      "teams": [
-        "CAR"
-      ],
-      "feed_description": "The Panthers ruled out veteran outside linebacker Pat Jones, linebacker Devin Lloyd, and tight end Feleipe Franks this week. They also have one doubtful and three questionables heading into the game against Cincinnati.",
-      "categories": [
-        "Injury Reports",
-        "Latest News",
-        "App News",
-        "Cincinnati Bengals at Carolina Panthers (2026-REG-15)"
-      ],
-      "published_at": "2026-12-18T17:22:05+00:00",
-      "players": [
-        {
-          "id": "00-0036825",
-          "name": "Feleipe Franks",
-          "team": "CAR",
-          "position": "TE"
         }
       ]
     }
