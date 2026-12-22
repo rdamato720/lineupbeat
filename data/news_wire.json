@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:00:52.611427+00:00",
+  "updated_at": "2026-12-22T01:23:50.907245+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T01:00:00+00:00",
+      "latest_entry_at": "2026-12-22T01:15:31+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T01:00:00+00:00",
+      "latest_entry_at": "2026-12-22T01:15:31+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-21T20:46:35+00:00",
+      "latest_entry_at": "2026-12-22T00:53:09+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T00:31:39+00:00",
+      "latest_entry_at": "2026-12-22T01:02:48+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-21T18:48:00+00:00",
+      "latest_entry_at": "2026-12-21T15:25:21+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-21T17:12:54+00:00",
+      "latest_entry_at": "2026-12-21T23:55:28+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-21T22:44:03+00:00",
+      "latest_entry_at": "2026-12-21T15:32:13+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-21T22:45:00+00:00",
+      "latest_entry_at": "2026-12-21T13:00:00+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T00:41:00+00:00",
+      "latest_entry_at": "2026-12-21T20:00:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-21T14:59:33+00:00",
+      "latest_entry_at": "2026-12-21T16:05:52+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-21T23:18:55+00:00",
+      "latest_entry_at": "2026-12-22T01:15:57+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,34 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-21T23:29:23+00:00",
+      "latest_entry_at": "2026-12-22T01:01:46+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "01a942e1ee1b42074685",
+      "headline": "Patriots game day roster vs. Chiefs on Monday Night Football",
+      "url": "https://www.patspulpit.com/new-england-patriots-roster/147968/patriots-vs-chiefs-game-day-roster-nfl-week-15-monday-night-football",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "Whether he will actually make an impact remains to be seen, but at the very least Kyle Williams is back on the New England Patriots\u2019 game day roster. After being deemed a healthy scratch for the first time in his career last week versus Minnesota, the second-year wide receiver is active for the Patriots\u2019 Monday [\u2026]",
+      "categories": [
+        "New England Patriots Roster"
+      ],
+      "published_at": "2026-12-22T00:49:55+00:00",
+      "players": [
+        {
+          "id": "00-0040131",
+          "name": "Kyle Williams",
+          "team": "NE",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "74006de60cdc594a463e",
       "headline": "Week 16 Injury Report | Texans at Eagles",
@@ -4089,36 +4112,6 @@
           "id": "00-0031408",
           "name": "Mike Evans",
           "team": "SF",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "6a70fc73fde78d7bf408",
-      "headline": "Browns make 2 roster moves, plus a positive Denzel Boston update Saturday",
-      "url": "https://www.dawgsbynature.com/cleveland-browns-news/141316/browns-make-2-roster-moves-plus-a-positive-denzel-boston-update-saturday",
-      "source_id": "news_sbn_cle",
-      "source": "Dawgs By Nature (SB Nation)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "The Cleveland Browns will be without RB Quinshon Judkins and DT Mike Hall Jr., but announced positive news about WR Denzel Boston, who was listed as questionable on Friday\u2019s injury report. On Saturday, the Browns announced that Boston has cleared concussion protocol and was no longer considered questionable for Week 15 versus the New York [\u2026]",
-      "categories": [
-        "Cleveland Browns News",
-        "Cleveland Browns Roster"
-      ],
-      "published_at": "2026-12-19T19:59:27+00:00",
-      "players": [
-        {
-          "id": "00-0040784",
-          "name": "Quinshon Judkins",
-          "team": "CLE",
-          "position": "RB"
-        },
-        {
-          "id": "00-0041037",
-          "name": "Denzel Boston",
-          "team": "CLE",
           "position": "WR"
         }
       ]
