@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:00:47.047513+00:00",
+  "updated_at": "2026-12-22T07:57:58.384909+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T04:45:29+00:00",
+      "latest_entry_at": "2026-12-22T07:27:53+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T04:48:23+00:00",
+      "latest_entry_at": "2026-12-22T05:51:30+00:00",
       "stale": false
     },
     {
@@ -204,9 +204,9 @@
     {
       "source_id": "news_official_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T04:47:51+00:00",
+      "latest_entry_at": "2026-12-22T06:49:53+00:00",
       "stale": false
     },
     {
@@ -236,9 +236,9 @@
     {
       "source_id": "news_official_phi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-21T22:38:02+00:00",
+      "latest_entry_at": "2026-12-22T00:47:00+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T04:45:29+00:00",
+      "latest_entry_at": "2026-12-22T07:27:53+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T04:48:23+00:00",
+      "latest_entry_at": "2026-12-22T05:51:30+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T04:36:14+00:00",
+      "latest_entry_at": "2026-12-22T07:21:35+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-21T20:37:07+00:00",
+      "latest_entry_at": "2026-12-22T04:38:20+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T00:08:22+00:00",
+      "latest_entry_at": "2026-12-22T05:16:05+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T04:30:00+00:00",
+      "latest_entry_at": "2026-12-22T06:00:00+00:00",
       "stale": false
     },
     {
@@ -454,15 +454,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-21T22:44:03+00:00",
+      "latest_entry_at": "2026-12-22T05:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-21T22:45:00+00:00",
+      "latest_entry_at": "2026-12-22T05:37:18+00:00",
       "stale": false
     },
     {
@@ -556,6 +556,30 @@
   ],
   "items": [
     {
+      "id": "7b57ec994164010ebb35",
+      "headline": "Chicago Bears sign C.J. Gardner-Johnson and Caleb Williams is fired up!",
+      "url": "https://www.windycitygridiron.com/chicago-bears-news/130434/chicago-bears-c-j-gardner-johnson-signed-caleb-williams-fired-up",
+      "source_id": "news_sbn_chi",
+      "source": "Windy City Gridiron (SB Nation)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "It was widely reported on Sunday, but earlier today the Chicago Bears signed C.J. Gardner-Johnson to their practice squad. He was at practice today, met the media in the locker room, and detailed the whirlwind that led to his return to Chicago. Last year Gardner-Johnson played mostly nickel for the Bears, and in 8 total [\u2026]",
+      "categories": [
+        "Chicago Bears News",
+        "Chicago Bears Roster"
+      ],
+      "published_at": "2026-12-22T05:37:18+00:00",
+      "players": [
+        {
+          "id": "00-0039918",
+          "name": "Caleb Williams",
+          "team": "CHI",
+          "position": "QB"
+        }
+      ]
+    },
+    {
       "id": "3e558dd49985a15dd7c0",
       "headline": "Adam Schefter hints the Bears might get a surprise Christmas gift against the Packers that would be a major offensive boost",
       "url": "https://atozsports.com/nfl/chicago-bears-news/adam-schefter-hints-bears-might-get-colston-loveland-back-week-16-packers/",
@@ -634,6 +658,25 @@
           "position": "WR"
         }
       ]
+    },
+    {
+      "id": "e05ae8b1fc00caba1fc8",
+      "headline": "Texans vs. Eagles Injury Report",
+      "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Head Coach Nick Sirianni doesn't declare who will start at quarterback on Christmas Eve against the Texans.",
+      "categories": [
+        "All News-archived",
+        "NFL.com Feature",
+        "2026 Week 16 vs. Texans",
+        "Injury Report"
+      ],
+      "published_at": "2026-12-22T00:47:00+00:00",
+      "players": []
     },
     {
       "id": "74006de60cdc594a463e",
@@ -4058,51 +4101,6 @@
           "position": "RB"
         }
       ]
-    },
-    {
-      "id": "9e52729c7f87b5fcf325",
-      "headline": "Zach Charbonnet & Jarran Reed Active For Seahawks' Week 15 Game at Philadelphia",
-      "url": "https://www.seahawks.com/news/zach-charbonnet-jarran-reed-active-for-seahawks-week-15-game-at-philadelphia",
-      "source_id": "news_official_sea",
-      "source": "Seattle Seahawks (official)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "A look at the inactive lists for the Seahawks\u2019 Week 15 game at Philadelphia.",
-      "categories": [
-        "News: Stories",
-        "News: National Feature",
-        "Homepage Hero",
-        "Homepage Top Headlines",
-        "Seattle Seahawks at Philadelphia Eagles (2026-REG-15)"
-      ],
-      "published_at": "2026-12-19T20:31:37+00:00",
-      "players": [
-        {
-          "id": "00-0039165",
-          "name": "Zach Charbonnet",
-          "team": "SEA",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "1ad317a0823822f06b52",
-      "headline": "Seahawks vs. Eagles Inactives",
-      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-inactives-injuries-week-15-2026-jeremiah-trotter-jr-dallas-goedert-drew-kendall-jonathan-jones",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Linebacker Jeremiah Trotter Jr. is active after missing Week 14 with a concussion.",
-      "categories": [
-        "All News-archived",
-        "NFL.com Feature",
-        "2026 Week 15 vs. Seahawks"
-      ],
-      "published_at": "2026-12-19T20:30:21+00:00",
-      "players": []
     }
   ]
 }
