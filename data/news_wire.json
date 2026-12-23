@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:54:04.920935+00:00",
+  "updated_at": "2026-12-23T11:01:01.003369+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T06:55:26+00:00",
+      "latest_entry_at": "2026-12-23T09:00:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T23:47:17+00:00",
+      "latest_entry_at": "2026-12-23T10:00:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T06:55:26+00:00",
+      "latest_entry_at": "2026-12-23T09:00:00+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T22:24:32+00:00",
+      "latest_entry_at": "2026-12-23T10:04:32+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 4,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-19T19:11:26+00:00",
+      "latest_entry_at": "2026-12-23T05:40:36+00:00",
       "stale": false
     },
     {
@@ -508,9 +508,9 @@
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T16:00:00+00:00",
+      "latest_entry_at": "2026-12-23T09:27:24+00:00",
       "stale": false
     },
     {
@@ -524,9 +524,9 @@
     {
       "source_id": "news_sbn_ari",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T23:01:34+00:00",
+      "latest_entry_at": "2026-12-22T19:01:28+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-22T22:40:00+00:00",
+      "latest_entry_at": "2026-12-23T10:08:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,30 @@
     }
   ],
   "items": [
+    {
+      "id": "1dc5440fb8144cf43f81",
+      "headline": "Tuesday\u2019s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out",
+      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/119729/tuesdays-walkthrough-saints-vs-cardinals-injury-report-tyler-shough-and-barion-brown-ruled-out",
+      "source_id": "news_sbn_no",
+      "source": "Canal Street Chronicles (SB Nation)",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "The New Orleans Saints held a brief walkthrough on Tuesday ahead of their Week 16 matchup at home against the Arizona Cardinals. The team is usually off on Tuesday, but due to the Christmas holiday, their practice schedule has been moved up a day. There was some good news on the defensive side of the [\u2026]",
+      "categories": [
+        "New Orleans Saints Injuries",
+        "New Orleans Saints News"
+      ],
+      "published_at": "2026-12-23T09:27:24+00:00",
+      "players": [
+        {
+          "id": "00-0040743",
+          "name": "Tyler Shough",
+          "team": "NO",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "f79c5faf637a15baf653",
       "headline": "Week 16 Injury Report: Rams at Seahawks",
@@ -3991,27 +4015,6 @@
         "Baltimore Ravens at Houston Texans (2026-REG-12)"
       ],
       "published_at": "2026-12-20T16:30:09+00:00",
-      "players": []
-    },
-    {
-      "id": "7985bc2587c40c7ac211",
-      "headline": "Game Inactives | Week 15 Titans vs Colts",
-      "url": "https://www.tennesseetitans.com/news/game-inactives-week-15-titans-vs-colts",
-      "source_id": "news_official_ten",
-      "source": "Tennessee Titans (official)",
-      "teams": [
-        "TEN"
-      ],
-      "feed_description": "Who's in, who's out for the Titans and Colts in Week 15",
-      "categories": [
-        "News: Game Inactives",
-        "Team/Football News",
-        "Indianapolis Colts at Tennessee Titans (2026-REG-15)",
-        "2026-12-20-PREgame-STORIES-colts-at-titans",
-        "2026-12-20-POSTgame-STORIES-colts-at-titans",
-        "homepage-centerpiece"
-      ],
-      "published_at": "2026-12-20T16:30:07+00:00",
       "players": []
     }
   ]
