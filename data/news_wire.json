@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:46:00.475520+00:00",
+  "updated_at": "2026-12-23T03:01:02.598087+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:41:22+00:00",
+      "latest_entry_at": "2026-12-23T03:00:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:12:47+00:00",
+      "latest_entry_at": "2026-12-23T02:41:46+00:00",
       "stale": false
     },
     {
@@ -174,7 +174,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:01:42+00:00",
+      "latest_entry_at": "2026-12-23T02:29:55+00:00",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T18:00:21+00:00",
+      "latest_entry_at": "2026-12-23T01:30:00+00:00",
       "stale": false
     },
     {
@@ -252,9 +252,9 @@
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:26:32+00:00",
+      "latest_entry_at": "2026-12-23T02:55:09+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:41:22+00:00",
+      "latest_entry_at": "2026-12-23T03:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:12:47+00:00",
+      "latest_entry_at": "2026-12-23T02:41:46+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T21:00:00+00:00",
+      "latest_entry_at": "2026-12-23T01:00:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-22T22:48:00+00:00",
+      "latest_entry_at": "2026-12-22T18:23:59+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T23:39:29+00:00",
+      "latest_entry_at": "2026-12-23T02:18:07+00:00",
       "stale": false
     },
     {
@@ -476,9 +476,9 @@
     {
       "source_id": "news_sbn_gb",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T00:41:00+00:00",
+      "latest_entry_at": "2026-12-22T21:41:30+00:00",
       "stale": false
     },
     {
@@ -548,13 +548,65 @@
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T19:28:30+00:00",
+      "latest_entry_at": "2026-12-23T02:25:43+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "f79c5faf637a15baf653",
+      "headline": "Week 16 Injury Report: Rams at Seahawks",
+      "url": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_id": "news_official_sea",
+      "source": "Seattle Seahawks (official)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Official practice reports and game status designations going into the Seahawks\u2019 Week 16 game against the Rams.",
+      "categories": [
+        "News: Injury Report",
+        "News: Stories",
+        "News: National Feature",
+        "Homepage Hero",
+        "Homepage Top Headlines",
+        "Los Angeles Rams at Seattle Seahawks (2026-REG-16)"
+      ],
+      "published_at": "2026-12-23T02:55:09+00:00",
+      "players": []
+    },
+    {
+      "id": "6b4ed27cd2d7c74016ee",
+      "headline": "Seahawks-Rams Tuesday practice report: Charbonnet sidelined, but great news on 3 key players",
+      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183085/seahawks-rams-practice-report-charbonnet-sits-out-3-key-players-return-okada-pritchett-lawrence",
+      "source_id": "news_sbn_sea",
+      "source": "Field Gulls (SB Nation)",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "Looking to put themselves in a position to clinch a playoff berth in Week 17, the Seattle Seahawks appear on track to regain several key defensive pieces against the Los Angeles Rams on Christmas Day \u2014 arguably their biggest game of the season thus far \u2014 but now, its the offense who could enter shorthanded. [\u2026]",
+      "categories": [
+        "Seattle Seahawks Injuries",
+        "Seattle Seahawks News"
+      ],
+      "published_at": "2026-12-23T02:25:43+00:00",
+      "players": []
+    },
+    {
+      "id": "d38ab70c568430edea6d",
+      "headline": "More Good News Than Bad in Seahawks' First Injury Report vs. Rams",
+      "url": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "SEA"
+      ],
+      "feed_description": "The Seattl Sehawks got a few bad news, but more good news in the first injury report leading up to the big Week 16 game versus the Los Angeles Rams on Christmas.",
+      "categories": [],
+      "published_at": "2026-12-23T02:00:57+00:00",
+      "players": []
+    },
     {
       "id": "1a5fd711e95dc5b51eca",
       "headline": "Rams Injury Report Brings Good News on Davante Adams but New Concern Before Seahawks Game",
@@ -575,6 +627,27 @@
           "position": "WR"
         }
       ]
+    },
+    {
+      "id": "cb103ad5003b6d7b1d3a",
+      "headline": "Vikings Injury Report: Brian Flores\u2019 defense suffers a brutal blow, and it could cost them dearly Saturday night",
+      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-injury-report-brian-flores-defense-suffers-a-brutal-blow-and-it-could-cost-them-dearly-saturday-night/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "The first injury report for Week 16 against the Washington Commanders has a couple of dire elements to it.",
+      "categories": [
+        "Minnesota Vikings News",
+        "NFL",
+        "Brian Flores",
+        "Kyle Van Noy",
+        "Minnesota Vikings",
+        "Washington Commanders"
+      ],
+      "published_at": "2026-12-23T01:12:47+00:00",
+      "players": []
     },
     {
       "id": "ca5d709505c12a8cd0f1",
@@ -3939,94 +4012,6 @@
         "homepage-centerpiece"
       ],
       "published_at": "2026-12-20T16:30:07+00:00",
-      "players": []
-    },
-    {
-      "id": "a977a3f05128705f5960",
-      "headline": "Steelers inactives for Week 15 vs. Baltimore",
-      "url": "https://www.steelers.com/news/steelers-inactives-for-week-15-vs-baltimore",
-      "source_id": "news_official_pit",
-      "source": "Pittsburgh Steelers (official)",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "Find out who won't play today as the Steelers take on the Panthers",
-      "categories": [
-        "Inactives",
-        "UPMC",
-        "Featured",
-        "Sights and Sounds",
-        "Baltimore Ravens at Pittsburgh Steelers (2026-REG-15)"
-      ],
-      "published_at": "2026-12-20T16:30:00+00:00",
-      "players": []
-    },
-    {
-      "id": "a95416d3031fa7269dca",
-      "headline": "Inactives: Who's in, who's out for Giants vs. Browns",
-      "url": "https://www.giants.com/news/inactives-who-s-in-who-s-out-for-giants-vs-browns",
-      "source_id": "news_official_nyg",
-      "source": "New York Giants (official)",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "The following players will be inactive for the Week 15 matchup between the New York Giants and Cleveland Browns.",
-      "categories": [
-        "2026 Giants vs Browns WK 15",
-        "homepage"
-      ],
-      "published_at": "2026-12-20T16:30:00+00:00",
-      "players": []
-    },
-    {
-      "id": "7f8caac5f2da70611547",
-      "headline": "WR Skyy Moore active for Green Bay | Packers-Dolphins inactives",
-      "url": "https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
-      "source_id": "news_official_gb",
-      "source": "Green Bay Packers (official)",
-      "teams": [
-        "GB"
-      ],
-      "feed_description": "G Aaron Banks will not play vs. Miami",
-      "categories": [
-        "News: Inactives",
-        "News: All News",
-        "News: Gameday",
-        "News: National Feature",
-        "Homepage CP",
-        "Miami Dolphins at Green Bay Packers (2026-REG-15)"
-      ],
-      "published_at": "2026-12-20T16:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0038090",
-          "name": "Skyy Moore",
-          "team": "GB",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "8160fbf44bfd0c1990a1",
-      "headline": "Atlanta Falcons Week 15 inactives vs. Washington Commanders",
-      "url": "https://www.atlantafalcons.com/news/atlanta-falcons-week-15-inactives-vs-washington-commanders",
-      "source_id": "news_official_atl",
-      "source": "Atlanta Falcons (official)",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "Game statuses of DeMarcco Hellams and LaCale London revealed.",
-      "categories": [
-        "News",
-        "Inactives",
-        "Jack Strand",
-        "DeMarcco Hellams",
-        "LaCale London",
-        "Brian Robinson",
-        "Daniel Jones",
-        "Olamide Zaccheaus"
-      ],
-      "published_at": "2026-12-20T16:29:51+00:00",
       "players": []
     }
   ]
