@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:47:20.040786+00:00",
+  "updated_at": "2026-12-23T17:01:45.794230+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:47:05+00:00",
+      "latest_entry_at": "2026-12-23T17:00:04+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:45:07+00:00",
+      "latest_entry_at": "2026-12-23T16:28:37+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T13:38:50+00:00",
+      "latest_entry_at": "2026-12-23T15:26:34+00:00",
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:55:06+00:00",
+      "latest_entry_at": "2026-12-23T16:50:41+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:30:19+00:00",
+      "latest_entry_at": "2026-12-23T16:55:20+00:00",
       "stale": false
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-22T22:24:05+00:00",
+      "latest_entry_at": "2026-12-23T14:31:00+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:04:06+00:00",
+      "latest_entry_at": "2026-12-23T16:15:48+00:00",
       "stale": false
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T12:00:22+00:00",
+      "latest_entry_at": "2026-12-23T16:15:00+00:00",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:30:00+00:00",
+      "latest_entry_at": "2026-12-23T16:00:00+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:30:30+00:00",
+      "latest_entry_at": "2026-12-23T16:47:33+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T13:57:00+00:00",
+      "latest_entry_at": "2026-12-23T16:55:00+00:00",
       "stale": false
     },
     {
@@ -251,10 +251,10 @@
     },
     {
       "source_id": "news_official_sea",
-      "ok": true,
-      "eligible": 5,
-      "error": "",
-      "latest_entry_at": "2026-12-23T02:55:09+00:00",
+      "ok": false,
+      "eligible": 0,
+      "error": "robots_unavailable",
+      "latest_entry_at": null,
       "stale": false
     },
     {
@@ -268,9 +268,9 @@
     {
       "source_id": "news_official_tb",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:20:00+00:00",
+      "latest_entry_at": "2026-12-23T16:30:00+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:47:05+00:00",
+      "latest_entry_at": "2026-12-23T17:00:04+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:45:07+00:00",
+      "latest_entry_at": "2026-12-23T16:28:37+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T13:34:06+00:00",
+      "latest_entry_at": "2026-12-23T16:00:00+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T01:00:00+00:00",
+      "latest_entry_at": "2026-12-23T13:40:31+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T12:00:00+00:00",
+      "latest_entry_at": "2026-12-23T15:59:10+00:00",
       "stale": false
     },
     {
@@ -350,15 +350,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:34:23+00:00",
+      "latest_entry_at": "2026-12-23T17:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:00:00+00:00",
+      "latest_entry_at": "2026-12-23T16:30:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:04:00+00:00",
+      "latest_entry_at": "2026-12-23T16:05:17+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:00:00+00:00",
+      "latest_entry_at": "2026-12-23T16:15:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:21:30+00:00",
+      "latest_entry_at": "2026-12-23T16:01:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:10:51+00:00",
+      "latest_entry_at": "2026-12-23T16:33:36+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:00:00+00:00",
+      "latest_entry_at": "2026-12-23T16:14:33+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T21:41:30+00:00",
+      "latest_entry_at": "2026-12-23T16:07:49+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T06:24:00+00:00",
+      "latest_entry_at": "2026-12-23T16:06:26+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:00:00+00:00",
+      "latest_entry_at": "2026-12-23T16:00:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,108 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:00:00+00:00",
+      "latest_entry_at": "2026-12-23T16:00:00+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "8ac6b6f7eaac5b5b17f0",
+      "headline": "Kevin O\u2019Connell\u2019s Latest Josh Oliver Injury Update Should Be Music to Vikings Offense\u2019s Ears",
+      "url": "https://www.si.com/nfl/vikings/onsi/kevin-o-connell-s-latest-josh-oliver-injury-update-music-vikings-offense-s-ears-01mag6713m6q",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "Vikings fans are bound to love the latest update surrounding TE Josh Oliver's injury, courtesy of head coach Kevin O'Connell.",
+      "categories": [],
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0035249",
+          "name": "Josh Oliver",
+          "team": "MIN",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "4c5df83859c72ab08317",
+      "headline": "Vita Vea, Tristan Wirfs to I.R. Among Flurry of Bucs Roster Moves",
+      "url": "https://www.buccaneers.com/news/vita-vea-tristan-wirfs-to-i-r-among-flurry-of-bucs-roster-moves",
+      "source_id": "news_official_tb",
+      "source": "Tampa Bay Buccaneers (official)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "The Buccaneers placed NT Vita Vea, T Tristan Wirfs and WR Kameron Johnson on injured reserve on Wednesday and also brought back preseason standout OLB Jack Pyburn amid a long list of roster moves to start Week 16",
+      "categories": [
+        "Featured",
+        "Roster Moves",
+        "Week 16 2026 Falcons"
+      ],
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0039589",
+          "name": "Kameron Johnson",
+          "team": "TB",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "07a73923da7194b247d4",
+      "headline": "Steelers tight end terminates contract with team",
+      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179992/steelers-tight-end-terminates-contract-with-team",
+      "source_id": "news_sbn_pit",
+      "source": "Behind the Steel Curtain (SB Nation)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "Pittsburgh Steelers tight end Lake McRee has terminated his contract with the Steelers, per Alan Saunders of Steelers Now. This is usually a sign that a player is signing elsewhere. McRee was signed as an undrafted free agent out of USC this past April, and was signed to the practice squad after failing to make [\u2026]",
+      "categories": [
+        "Pittsburgh Steelers News",
+        "Pittsburgh Steelers Roster"
+      ],
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0041263",
+          "name": "Lake McRee",
+          "team": "PIT",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "6e9d6e419eee3cbe03a9",
+      "headline": "Jordan Love sends a clear message about Packers\u2019 underdog status ahead of crucial Christmas clash with Bears",
+      "url": "https://atozsports.com/nfl/green-bay-packers-news/jordan-love-sends-a-clear-message-about-packers-underdog-status-bears/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "The starting quarterback was asked Tuesday how he views Green Bay's chances against Chicago, and the playoff math behind Friday's matchup leaves little room for error.",
+      "categories": [
+        "Green Bay Packers News",
+        "NFL",
+        "American Football",
+        "Jordan Love",
+        "NFL Playoff Predictor"
+      ],
+      "published_at": "2026-12-23T16:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0036264",
+          "name": "Jordan Love",
+          "team": "GB",
+          "position": "QB"
+        }
+      ]
+    },
     {
       "id": "895987e36798866cc1e0",
       "headline": "Commanders Daily: What I\u2019d Change After Chig Okonkwo\u2019s Last 14 Targets",
@@ -3984,91 +4081,6 @@
           "position": "RB"
         }
       ]
-    },
-    {
-      "id": "c994f77a3c12cdb7b762",
-      "headline": "Who's Out for Giants vs. Browns? Full Inactive List and What It Means",
-      "url": "https://www.si.com/nfl/giants/onsi/giants-browns-inactives-zvada-sauls-mooney-week-15-01ma8n72xffw",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "Giants have six inactives vs. the Browns, with Darnell Mooney and Francis Mauigoa out hurt and Von Miller a surprise scratch.",
-      "categories": [],
-      "published_at": "2026-12-20T16:42:05+00:00",
-      "players": [
-        {
-          "id": "00-0036309",
-          "name": "Darnell Mooney",
-          "team": "NYG",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "3516c03d07b6e72b2b3f",
-      "headline": "Cardinals Get Last-Minute Carson Beck Injury Update Before Jets Game",
-      "url": "https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-get-last-minute-carson-beck-injury-update-new-york-jets-game",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "The Arizona Cardinals' rookie quarterback was questionable entering the weekend.",
-      "categories": [],
-      "published_at": "2026-12-20T16:39:23+00:00",
-      "players": [
-        {
-          "id": "00-0041561",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "8b3ec84e6c3e63751291",
-      "headline": "Browns, Giants inactives: Cleveland updates status on the weekly Denzel Boston watch",
-      "url": "https://www.dawgsbynature.com/cleveland-browns-injuries/141381/browns-giants-inactives-cleveland-updates-status-on-the-weekly-denzel-boston-watch",
-      "source_id": "news_sbn_cle",
-      "source": "Dawgs By Nature (SB Nation)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "The Cleveland Browns announced their inactives for today\u2019s game against the New York Giants. Heading into the game, the Browns had two players who were already ruled out: RB Quinshon Judkins and DT Mike Hall. Both players remained in the concussion protocol. Cleveland got some good news on Saturday regarding the concussion status of WR [\u2026]",
-      "categories": [
-        "Cleveland Browns Injuries"
-      ],
-      "published_at": "2026-12-20T16:39:15+00:00",
-      "players": [
-        {
-          "id": "00-0040784",
-          "name": "Quinshon Judkins",
-          "team": "CLE",
-          "position": "RB"
-        },
-        {
-          "id": "00-0041037",
-          "name": "Denzel Boston",
-          "team": "CLE",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "8cce8ca13f750ec6234e",
-      "headline": "Bengals Announce Inactives Ahead of Week 15 Showdown vs Panthers",
-      "url": "https://www.si.com/nfl/bengals/onsi/bengals-announce-inactives-ahead-of-week-15-showdown-vs-panthers-01maa40twgpj",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "Cincinnati Bengals Announce Inactives Ahead of Week 15 Showdown vs Panthers. The Bengals are hoping to improve to 10-4 on the season.",
-      "categories": [],
-      "published_at": "2026-12-20T16:35:15+00:00",
-      "players": []
     }
   ]
 }
