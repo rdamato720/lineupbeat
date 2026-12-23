@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T17:01:45.794230+00:00",
+  "updated_at": "2026-12-23T19:00:51.223262+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:33:41+00:00",
+      "latest_entry_at": "2026-12-23T17:06:52+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T17:00:04+00:00",
+      "latest_entry_at": "2026-12-23T19:00:36+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:28:37+00:00",
+      "latest_entry_at": "2026-12-23T19:00:17+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:26:34+00:00",
+      "latest_entry_at": "2026-12-23T18:55:29+00:00",
       "stale": false
     },
     {
@@ -54,15 +54,15 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-22T23:21:40+00:00",
+      "latest_entry_at": "2026-12-23T18:41:58+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_bal",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:52:48+00:00",
+      "latest_entry_at": "2026-12-23T18:56:52+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:55:20+00:00",
+      "latest_entry_at": "2026-12-23T17:00:05+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-23T03:18:13+00:00",
+      "latest_entry_at": "2026-12-23T18:30:00+00:00",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:00:00+00:00",
+      "latest_entry_at": "2026-12-23T18:30:00+00:00",
       "stale": false
     },
     {
@@ -134,7 +134,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:23:28+00:00",
+      "latest_entry_at": "2026-12-23T17:07:35+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:47:33+00:00",
+      "latest_entry_at": "2026-12-23T17:00:30+00:00",
       "stale": false
     },
     {
@@ -198,7 +198,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T23:10:26+00:00",
+      "latest_entry_at": "2026-12-23T18:11:39+00:00",
       "stale": false
     },
     {
@@ -206,7 +206,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:34:28+00:00",
+      "latest_entry_at": "2026-12-23T17:00:00+00:00",
       "stale": false
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:10:00+00:00",
+      "latest_entry_at": "2026-12-23T17:41:43+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:55:00+00:00",
+      "latest_entry_at": "2026-12-23T15:52:00+00:00",
       "stale": false
     },
     {
@@ -230,7 +230,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:50:14+00:00",
+      "latest_entry_at": "2026-12-23T17:00:00+00:00",
       "stale": false
     },
     {
@@ -251,10 +251,10 @@
     },
     {
       "source_id": "news_official_sea",
-      "ok": false,
-      "eligible": 0,
-      "error": "robots_unavailable",
-      "latest_entry_at": null,
+      "ok": true,
+      "eligible": 5,
+      "error": "",
+      "latest_entry_at": "2026-12-23T17:00:15+00:00",
       "stale": false
     },
     {
@@ -278,23 +278,23 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-22T20:11:06+00:00",
+      "latest_entry_at": "2026-12-23T17:48:34+00:00",
       "stale": false
     },
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T17:00:04+00:00",
+      "latest_entry_at": "2026-12-23T19:00:36+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:28:37+00:00",
+      "latest_entry_at": "2026-12-23T19:00:17+00:00",
       "stale": false
     },
     {
@@ -316,9 +316,9 @@
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:59:10+00:00",
+      "latest_entry_at": "2026-12-23T18:02:16+00:00",
       "stale": false
     },
     {
@@ -350,15 +350,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T17:00:00+00:00",
+      "latest_entry_at": "2026-12-23T18:04:56+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:30:00+00:00",
+      "latest_entry_at": "2026-12-23T18:02:59+00:00",
       "stale": false
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-22T13:30:00+00:00",
+      "latest_entry_at": "2026-12-23T17:30:00+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:15:00+00:00",
+      "latest_entry_at": "2026-12-23T18:45:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:01:00+00:00",
+      "latest_entry_at": "2026-12-23T18:08:00+00:00",
       "stale": false
     },
     {
@@ -422,15 +422,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:59:07+00:00",
+      "latest_entry_at": "2026-12-23T17:20:37+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_dal",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:30:00+00:00",
+      "latest_entry_at": "2026-12-23T18:45:00+00:00",
       "stale": false
     },
     {
@@ -438,15 +438,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:21:56+00:00",
+      "latest_entry_at": "2026-12-23T17:04:36+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:33:36+00:00",
+      "latest_entry_at": "2026-12-23T18:24:24+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:14:33+00:00",
+      "latest_entry_at": "2026-12-23T17:00:00+00:00",
       "stale": false
     },
     {
@@ -462,15 +462,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:00:00+00:00",
+      "latest_entry_at": "2026-12-23T18:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:00:00+00:00",
+      "latest_entry_at": "2026-12-23T18:07:05+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:00:00+00:00",
+      "latest_entry_at": "2026-12-23T17:58:17+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T11:00:00+00:00",
+      "latest_entry_at": "2026-12-23T16:59:17+00:00",
       "stale": false
     },
     {
@@ -534,15 +534,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:20:15+00:00",
+      "latest_entry_at": "2026-12-23T18:05:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T15:14:00+00:00",
+      "latest_entry_at": "2026-12-23T17:30:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,143 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T16:00:00+00:00",
+      "latest_entry_at": "2026-12-23T17:56:58+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "04cdd7f5960bd15b990a",
+      "headline": "Cowboys TE has season-ending surgery on his knee",
+      "url": "https://www.bloggingtheboys.com/dallas-cowboys-injuries/231367/jake-ferguson-season-ending-surgery-knee",
+      "source_id": "news_sbn_dal",
+      "source": "Blogging The Boys (SB Nation)",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "The season is over for Dallas Cowboys tight end Jake Ferguson. The starting TE has been banged up this year and it has been decided that surgery on his knee is the best course of action. Dallas Cowboys tight end Jake Ferguson had clean-up surgery on his left knee Wednesday, ending his season, according to [\u2026]",
+      "categories": [
+        "Dallas Cowboys Injuries"
+      ],
+      "published_at": "2026-12-23T18:45:00+00:00",
+      "players": [
+        {
+          "id": "00-0038041",
+          "name": "Jake Ferguson",
+          "team": "DAL",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "55dffa2f8575d638676a",
+      "headline": "Dallas Cowboys' Jake Ferguson Officially Out For Season After Undergoing Surgery",
+      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-get-good-bad-injury-news-on-offense-before-week-16",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "The Dallas Cowboys are managing some injury situations prior to Week 16's matchup with the Jacksonville Jaguars.",
+      "categories": [],
+      "published_at": "2026-12-23T18:22:26+00:00",
+      "players": [
+        {
+          "id": "00-0038041",
+          "name": "Jake Ferguson",
+          "team": "DAL",
+          "position": "TE"
+        }
+      ]
+    },
+    {
+      "id": "f399103cf5c1bddcf56a",
+      "headline": "Packers-Bears Wednesday Practice Update: Optimism for Brandon Cisse",
+      "url": "https://www.si.com/nfl/packers/onsi/packers-bears-wednesday-practice-update-optimism-for-brandon-cisse",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "GB"
+      ],
+      "feed_description": "Straight from the practice field on Wednesday, here is the latest news as the Green Bay Packers get ready for Friday\u2019s game at the Chicago Bears.",
+      "categories": [],
+      "published_at": "2026-12-23T18:10:01+00:00",
+      "players": []
+    },
+    {
+      "id": "1e00e34dea594d7a12bc",
+      "headline": "Steelers need Will Howard to play well immediately amidst playoff chase",
+      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179997/steelers-need-will-howard-to-play-well-immediately-amidst-playoff-chase",
+      "source_id": "news_sbn_pit",
+      "source": "Behind the Steel Curtain (SB Nation)",
+      "teams": [
+        "PIT"
+      ],
+      "feed_description": "The Pittsburgh Steelers are in a full-on race for an AFC playoff berth with four games remaining. Week 16 has now become an even more daunting task facing the Carolina Panthers, with Will Howard taking his first regular-season NFL snaps. A loss to Carolina doesn\u2019t doom Pittsburgh, but their playoff chances will take a hit, [\u2026]",
+      "categories": [
+        "Pittsburgh Steelers News",
+        "Pittsburgh Steelers playoffs"
+      ],
+      "published_at": "2026-12-23T18:02:59+00:00",
+      "players": [
+        {
+          "id": "00-0040203",
+          "name": "Will Howard",
+          "team": "PIT",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "664f0da2b89674a75da8",
+      "headline": "Patriots\u2019 Tommy DeVito secures AFC Offensive Player of the Week",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/148300/patriots-tommy-devito-named-afc-offensive-player-of-week-15-chiefs",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "Tommy DeVito has been named AFC Offensive Player of the Week following Monday night\u2019s 23-20 upset at Arrowhead Stadium. As captain Drake Maye looked on from the sideline against the Kansas City Chiefs, his backup completed 23-of-36 passes for 255 yards and two touchdowns to bring the New England Patriots back into the AFC playoff [\u2026]",
+      "categories": [
+        "New England Patriots News"
+      ],
+      "published_at": "2026-12-23T18:02:16+00:00",
+      "players": [
+        {
+          "id": "00-0038476",
+          "name": "Tommy DeVito",
+          "team": "NE",
+          "position": "QB"
+        },
+        {
+          "id": "00-0039851",
+          "name": "Drake Maye",
+          "team": "NE",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "1cbed4e283117bc10b46",
+      "headline": "Bears Injury Updates: Ben Johnson Optimistic For Colston Loveland, Uncertain About Secondary",
+      "url": "https://www.si.com/nfl/bears/onsi/bears-injury-updates-ben-johnson-colston-loveland-secondary",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Chicago Bears head coach Ben Johnson sounded optimistic about tight end Colston Loveland's status for this week, but the same could not be said about the team's secondary.",
+      "categories": [],
+      "published_at": "2026-12-23T18:00:02+00:00",
+      "players": [
+        {
+          "id": "00-0040126",
+          "name": "Colston Loveland",
+          "team": "CHI",
+          "position": "TE"
+        }
+      ]
+    },
     {
       "id": "8ac6b6f7eaac5b5b17f0",
       "headline": "Kevin O\u2019Connell\u2019s Latest Josh Oliver Injury Update Should Be Music to Vikings Offense\u2019s Ears",
@@ -3966,119 +4098,6 @@
           "name": "Parker Washington",
           "team": "JAX",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "b7e18b162646a7c131b0",
-      "headline": "Ravens Week 15 Inactives: Even Gutted By Injuries, They Refuse To Truly Embrace Youth",
-      "url": "https://www.si.com/nfl/ravens/onsi/ravens-week-15-inactives-even-gutted-by-injuries-they-refuse-to-truly-embrace-youth-01maa3y34pr6",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BAL"
-      ],
-      "feed_description": "A slew of injuries and roster moves on Saturday opened up some wiggle room for some rookies who spent move of the season inactive",
-      "categories": [],
-      "published_at": "2026-12-20T16:48:58+00:00",
-      "players": []
-    },
-    {
-      "id": "af21bd557138524e2291",
-      "headline": "Colts QB Anthony Richardson\u2019s future in Indy is reportedly (and unsurprisingly) tied to next GM",
-      "url": "https://www.stampedeblue.com/indianapolis-colts-news/131125/colts-qb-anthony-richardsons-future-in-indy-is-reportedly-and-unsurprisingly-tied-to-next-gm",
-      "source_id": "news_sbn_ind",
-      "source": "Stampede Blue (SB Nation)",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "According to NFL Network\u2019s Ian Rapoport, Indianapolis Colts starting quarterback Anthony Richardson Sr.\u2018s future with the only franchise he\u2019s ever known is unsurprisingly tied to their next general manager hire: \u201cAnthony Richardson is playing himself into consideration for being the starting quarterback for the Indianapolis Colts in the 2027 season. Is he going to get [\u2026]",
-      "categories": [
-        "Indianapolis Colts News"
-      ],
-      "published_at": "2026-12-20T16:47:51+00:00",
-      "players": [
-        {
-          "id": "00-0039164",
-          "name": "Anthony Richardson",
-          "team": "IND",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "edf057b0b530c12d7fcc",
-      "headline": "Texans Inactives vs. Jaguars: Houston Has Good News Ahead of Kickoff",
-      "url": "https://www.si.com/nfl/texans/onsi/texans-inactives-vs-jaguars-houston-has-good-news-ahead-of-kickoff",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "HOU"
-      ],
-      "feed_description": "The Houston Texans announced who's in and who's out against the Jacksonville Jaguars for Week 15.",
-      "categories": [],
-      "published_at": "2026-12-20T16:46:56+00:00",
-      "players": []
-    },
-    {
-      "id": "b87e7a029b3d7853fd9c",
-      "headline": "Ollie Gordon II headlines Dolphins vs. Packers inactive lists",
-      "url": "https://www.thephinsider.com/miami-dolphins-injuries/126360/dolphins-vs-packers-inactive-list-ollie-gordon-injury-update-malik-willis-news-week-15",
-      "source_id": "news_sbn_mia",
-      "source": "The Phinsider (SB Nation)",
-      "teams": [
-        "MIA"
-      ],
-      "feed_description": "The Miami Dolphins will be without starting running back Ollie Gordon II for at least another week as he deals with an ankle injury. After listing Gordon as questionable on Friday\u2019s injury report, the Dolphins have added him to the inactive list for today\u2019s game against the Green Bay Packers. Miami will rely on Jaylen [\u2026]",
-      "categories": [
-        "Miami Dolphins Injuries"
-      ],
-      "published_at": "2026-12-20T16:46:26+00:00",
-      "players": [
-        {
-          "id": "00-0040198",
-          "name": "Ollie Gordon II",
-          "team": "MIA",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "6ad12ca35a4e8fc84894",
-      "headline": "Saints Inactives vs. Bucs Set, Meme & Officials",
-      "url": "https://www.si.com/nfl/saints/onsi/saints-inactives-vs-bucs-set-meme-officials-01maa0f09j6q",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NO"
-      ],
-      "feed_description": "Saints enter game a six-plus point underdog",
-      "categories": [],
-      "published_at": "2026-12-20T16:43:14+00:00",
-      "players": []
-    },
-    {
-      "id": "b6df67e546c679b21813",
-      "headline": "Bengals announce Samaje Perine\u2019s status at Panthers, go with different backup offensive line plan",
-      "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-inactives-at-panthers-nfl-week-15-samaje-perine-active/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "The Cincinnati Bengals are getting set to play their Week 15 game against the Carolina Panthers. Before kickoff, both teams have released their inactive players list for the game. Here are the Bengals players who will not be dressing for today's game against the Panthers.",
-      "categories": [
-        "Cincinnati Bengals News",
-        "Cincinnati Bengals",
-        "Samaje Perine"
-      ],
-      "published_at": "2026-12-20T16:42:14+00:00",
-      "players": [
-        {
-          "id": "00-0033526",
-          "name": "Samaje Perine",
-          "team": "CIN",
-          "position": "RB"
         }
       ]
     }
