@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T01:28:32.649643+00:00",
+  "updated_at": "2026-12-24T03:00:57.585721+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:57:33+00:00",
+      "latest_entry_at": "2026-12-24T00:59:29+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T01:19:50+00:00",
+      "latest_entry_at": "2026-12-24T03:00:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:06:13+00:00",
+      "latest_entry_at": "2026-12-24T02:01:36+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 6,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-24T01:19:50+00:00",
+      "latest_entry_at": "2026-12-24T03:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:06:13+00:00",
+      "latest_entry_at": "2026-12-24T02:01:36+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:52:13+00:00",
+      "latest_entry_at": "2026-12-24T00:38:12+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T11:00:00+00:00",
+      "latest_entry_at": "2026-12-23T22:25:26+00:00",
       "stale": false
     },
     {
@@ -398,15 +398,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:00:00+00:00",
+      "latest_entry_at": "2026-12-23T14:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T23:00:00+00:00",
+      "latest_entry_at": "2026-12-23T18:45:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T23:49:00+00:00",
+      "latest_entry_at": "2026-12-23T22:00:01+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:30:00+00:00",
+      "latest_entry_at": "2026-12-24T01:30:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:01:28+00:00",
+      "latest_entry_at": "2026-12-24T02:49:00+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T23:00:00+00:00",
+      "latest_entry_at": "2026-12-23T19:03:00+00:00",
       "stale": false
     },
     {
@@ -532,9 +532,9 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T23:03:01+00:00",
+      "latest_entry_at": "2026-12-23T18:05:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,47 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:09:30+00:00",
+      "latest_entry_at": "2026-12-23T17:56:58+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "357d6d9e14ed823f7214",
+      "headline": "Vikings Injury Report: A big return could change things for Kevin O\u2019Connell\u2019s offense",
+      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-injury-report-a-big-return-could-change-things-for-kevin-oconnells-offense/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "The second injury report for Week 16 against the Washington Commanders has a new face, and that's a good thing.",
+      "categories": [
+        "Minnesota Vikings News",
+        "NFL",
+        "Brian Flores",
+        "Josh Oliver",
+        "Kyle Van Noy",
+        "Minnesota Vikings",
+        "Washington Commanders"
+      ],
+      "published_at": "2026-12-24T02:01:36+00:00",
+      "players": []
+    },
+    {
+      "id": "7c5a636e813aed7ce300",
+      "headline": "Saints vs. Cardinals Injury Report: Eight Saints Listed, Two Already Ruled Out",
+      "url": "https://www.si.com/nfl/saints/onsi/saints-vs-cardinals-injury-report-eight-saints-listed-two-already-ruled-out-01majtkxrwem",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "Both New Orleans and Arizona are dealing with several notable injury concerns ahead of Sunday's matchup, with Wednesday's initial injury reports revealing some potentially significant developments.",
+      "categories": [],
+      "published_at": "2026-12-24T01:54:41+00:00",
+      "players": []
+    },
     {
       "id": "57bec90a1f29e6ca85fd",
       "headline": "Broncos' Week 16 Injury Report: Illness Rips Through Locker Room",
@@ -3927,47 +3963,6 @@
           "position": "QB"
         }
       ]
-    },
-    {
-      "id": "22566d88d1ec342ceb55",
-      "headline": "Patriots Week 15 Inactives vs. Chiefs: TreVeyon Henderson Doesn't Return from IR",
-      "url": "https://www.si.com/nfl/patriots/onsi/patriots-week-15-inactives-vs-chiefs-treveyon-henderson-doesn-t-return-from-ir",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "Here are the New England Patriots and Kansas City Chiefs who won't be suiting up for their Week 15 matchup.",
-      "categories": [],
-      "published_at": "2026-12-21T23:50:38+00:00",
-      "players": [
-        {
-          "id": "00-0040734",
-          "name": "TreVeyon Henderson",
-          "team": "NE",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "30d35c0c7a416295f763",
-      "headline": "Week 15 Inactives: Patriots at Chiefs",
-      "url": "https://www.patriots.com/news/week-15-inactives-patriots-at-chiefs",
-      "source_id": "news_official_ne",
-      "source": "New England Patriots (official)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots and Kansas City Chiefs announce the following inactive players ahead of their NFL Week 15 game on December 21, 2026.",
-      "categories": [
-        "Inactives",
-        "hp-article",
-        "hp-featured",
-        "Pregame-Content",
-        "New England Patriots at Kansas City Chiefs (2026-REG-15)"
-      ],
-      "published_at": "2026-12-21T23:45:10+00:00",
-      "players": []
     }
   ]
 }
