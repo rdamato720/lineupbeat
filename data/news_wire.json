@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:00:53.849674+00:00",
+  "updated_at": "2026-12-24T01:28:32.649643+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:46:30+00:00",
+      "latest_entry_at": "2026-12-24T01:19:50+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-23T21:10:00+00:00",
+      "latest_entry_at": "2026-12-24T01:14:56+00:00",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:37:44+00:00",
+      "latest_entry_at": "2026-12-24T01:10:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 10,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:46:30+00:00",
+      "latest_entry_at": "2026-12-24T01:19:50+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:38:12+00:00",
+      "latest_entry_at": "2026-12-23T22:52:13+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:00:00+00:00",
+      "latest_entry_at": "2026-12-24T01:00:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:25:26+00:00",
+      "latest_entry_at": "2026-12-23T11:00:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T23:00:00+00:00",
+      "latest_entry_at": "2026-12-24T00:30:00+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T20:55:19+00:00",
+      "latest_entry_at": "2026-12-23T22:48:30+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,20 @@
     }
   ],
   "items": [
+    {
+      "id": "57bec90a1f29e6ca85fd",
+      "headline": "Broncos' Week 16 Injury Report: Illness Rips Through Locker Room",
+      "url": "https://www.si.com/nfl/broncos/onsi/broncos-bills-injury-report-illness-locker-room",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "A bug is going around Broncos HQ.",
+      "categories": [],
+      "published_at": "2026-12-24T00:48:06+00:00",
+      "players": []
+    },
     {
       "id": "9585c138969233e4463f",
       "headline": "Raiders sign QB Aidan O'Connell to multi-year extension",
@@ -3954,29 +3968,6 @@
       ],
       "published_at": "2026-12-21T23:45:10+00:00",
       "players": []
-    },
-    {
-      "id": "7abed8f326522416e233",
-      "headline": "Arizona Cardinals will start Carson Beck against New Orleans Saints",
-      "url": "https://www.revengeofthebirds.com/arizona-cardinals-news/98478/arizona-cardinals-will-start-carson-beck-against-new-orleans-saints",
-      "source_id": "news_sbn_ari",
-      "source": "Revenge of the Birds (SB Nation)",
-      "teams": [
-        "ARI"
-      ],
-      "feed_description": "It has been a long, long season for the Arizona Cardinals, and they will start another quarterback again, although this one has started this year. Mike LaFleur announced that Carson Beck will start against the New Orleans Saints. LaFleur went on to say that this decision was not injury related based on the situation with [\u2026]",
-      "categories": [
-        "Arizona Cardinals News"
-      ],
-      "published_at": "2026-12-21T23:30:00+00:00",
-      "players": [
-        {
-          "id": "00-0041561",
-          "name": "Carson Beck",
-          "team": "ARI",
-          "position": "QB"
-        }
-      ]
     }
   ]
 }
