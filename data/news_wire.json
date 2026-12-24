@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:52:42.215767+00:00",
+  "updated_at": "2026-12-24T21:00:45.893915+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:34:13+00:00",
+      "latest_entry_at": "2026-12-24T21:00:01+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:32:33+00:00",
+      "latest_entry_at": "2026-12-24T20:57:16+00:00",
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:47:00+00:00",
+      "latest_entry_at": "2026-12-24T20:54:00+00:00",
       "stale": false
     },
     {
@@ -108,9 +108,9 @@
     {
       "source_id": "news_official_den",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-24T16:00:25+00:00",
+      "latest_entry_at": "2026-12-24T20:55:55+00:00",
       "stale": false
     },
     {
@@ -140,7 +140,7 @@
     {
       "source_id": "news_official_ind",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "error": "",
       "latest_entry_at": "2026-12-24T17:46:01+00:00",
       "stale": false
@@ -164,7 +164,7 @@
     {
       "source_id": "news_official_lac",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-24T16:00:08+00:00",
       "stale": false
@@ -198,7 +198,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:10:00+00:00",
+      "latest_entry_at": "2026-12-24T20:50:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:34:13+00:00",
+      "latest_entry_at": "2026-12-24T21:00:01+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:32:33+00:00",
+      "latest_entry_at": "2026-12-24T20:57:16+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T13:30:00+00:00",
+      "latest_entry_at": "2026-12-23T13:05:00+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:47:56+00:00",
+      "latest_entry_at": "2026-12-24T15:20:31+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T15:01:00+00:00",
+      "latest_entry_at": "2026-12-24T20:08:00+00:00",
       "stale": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T03:11:54+00:00",
+      "latest_entry_at": "2026-12-24T16:59:41+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T19:06:31+00:00",
+      "latest_entry_at": "2026-12-24T20:59:39+00:00",
       "stale": false
     },
     {
@@ -556,6 +556,26 @@
   ],
   "items": [
     {
+      "id": "1ef375f37b954a3a8779",
+      "headline": "Injury Report: ILB Alex Singleton and OLB Jonathon Cooper ruled out, 2 players questionable for Christmas Day game vs. Bills",
+      "url": "https://www.denverbroncos.com/news/injuryreport/injury-report-ilb-alex-singleton-and-olb-jonathon-cooper-ruled-out-2-players-questionable-for-christmas-day-game-vs-bills",
+      "source_id": "news_official_den",
+      "source": "Denver Broncos (official)",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "The Broncos will be without a pair of starters for a Week 16 matchup vs. the Bills.",
+      "categories": [
+        "Top Stories",
+        "Aric DiLalla",
+        "Alex Singleton",
+        "Injury Report",
+        "Buffalo Bills at Denver Broncos (2026-REG-16)"
+      ],
+      "published_at": "2026-12-24T20:55:55+00:00",
+      "players": []
+    },
+    {
       "id": "39bc21ce568f6f100bb7",
       "headline": "Cardinals Activate Jeremiyah Love To Roster From IR",
       "url": "https://www.azcardinals.com/news/cardinals-activate-jeremiyah-love-to-roster-from-ir",
@@ -576,7 +596,7 @@
         "Arizona Cardinals at New Orleans Saints (2026-REG-16)",
         "Jeremiyah Love"
       ],
-      "published_at": "2026-12-24T20:47:00+00:00",
+      "published_at": "2026-12-24T20:54:00+00:00",
       "players": [
         {
           "id": "00-0041027",
@@ -585,6 +605,27 @@
           "position": "RB"
         }
       ]
+    },
+    {
+      "id": "12110c6c3c376a1b89eb",
+      "headline": "Final Vikings vs. Commanders Injury Report for Week 16 of 2026",
+      "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season",
+      "source_id": "news_official_min",
+      "source": "Minnesota Vikings (official)",
+      "teams": [
+        "MIN"
+      ],
+      "feed_description": "",
+      "categories": [
+        "News - Injury Report",
+        "Injury Report",
+        "News - Index",
+        "News - Team",
+        "commanders-at-vikings-2026-reg-16",
+        "Washington Commanders at Minnesota Vikings (2026-REG-16)"
+      ],
+      "published_at": "2026-12-24T20:50:00+00:00",
+      "players": []
     },
     {
       "id": "3b3f8d0a08c88a99d82c",
@@ -1856,27 +1897,6 @@
           "position": "RB"
         }
       ]
-    },
-    {
-      "id": "12110c6c3c376a1b89eb",
-      "headline": "Updated Vikings Against Commanders Injury Report for Week 16 of 2026",
-      "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season",
-      "source_id": "news_official_min",
-      "source": "Minnesota Vikings (official)",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "",
-      "categories": [
-        "News - Injury Report",
-        "Injury Report",
-        "News - Index",
-        "News - Team",
-        "commanders-at-vikings-2026-reg-16",
-        "Washington Commanders at Minnesota Vikings (2026-REG-16)"
-      ],
-      "published_at": "2026-12-23T22:10:00+00:00",
-      "players": []
     },
     {
       "id": "f000a8dc49f65c6999bb",
@@ -3927,33 +3947,6 @@
           "name": "Davante Adams",
           "team": "LAR",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "b8135f023107972e6e66",
-      "headline": "Bengals Injuries: Joe Burrow Dealing With Issue; Chase Brown Nursing Ankle Injury",
-      "url": "https://www.si.com/nfl/bengals/onsi/bengals-injuries-joe-burrow-dealing-with-issue-chase-brown-nursing-ankle-injury-01mafes7mgkn",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "Cincinnati Bengals Injuries: Joe Burrow Dealing With Issue Ahead of Showdown vs Colts; Chase Brown Nursing Ankle Injury",
-      "categories": [],
-      "published_at": "2026-12-22T19:04:03+00:00",
-      "players": [
-        {
-          "id": "00-0036442",
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "position": "QB"
-        },
-        {
-          "id": "00-0038597",
-          "name": "Chase Brown",
-          "team": "CIN",
-          "position": "RB"
         }
       ]
     }
