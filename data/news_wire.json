@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T03:00:57.585721+00:00",
+  "updated_at": "2026-12-24T05:00:57.873055+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T00:59:29+00:00",
+      "latest_entry_at": "2026-12-24T03:13:02+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T03:00:00+00:00",
+      "latest_entry_at": "2026-12-24T04:51:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T02:01:36+00:00",
+      "latest_entry_at": "2026-12-24T04:34:42+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T23:20:17+00:00",
+      "latest_entry_at": "2026-12-24T03:12:02+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-24T03:00:00+00:00",
+      "latest_entry_at": "2026-12-24T04:51:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T02:01:36+00:00",
+      "latest_entry_at": "2026-12-24T04:34:42+00:00",
       "stale": false
     },
     {
@@ -398,15 +398,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:00:00+00:00",
+      "latest_entry_at": "2026-12-24T00:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T18:45:00+00:00",
+      "latest_entry_at": "2026-12-23T23:00:00+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:00:01+00:00",
+      "latest_entry_at": "2026-12-23T23:49:00+00:00",
       "stale": false
     },
     {
@@ -446,15 +446,15 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T02:49:00+00:00",
+      "latest_entry_at": "2026-12-24T03:11:54+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T19:03:00+00:00",
+      "latest_entry_at": "2026-12-24T05:00:00+00:00",
       "stale": false
     },
     {
@@ -508,9 +508,9 @@
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T17:58:17+00:00",
+      "latest_entry_at": "2026-12-24T01:38:07+00:00",
       "stale": false
     },
     {
@@ -532,9 +532,9 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T18:05:00+00:00",
+      "latest_entry_at": "2026-12-23T23:03:01+00:00",
       "stale": false
     },
     {
@@ -550,7 +550,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-23T17:56:58+00:00",
+      "latest_entry_at": "2026-12-24T00:09:30+00:00",
       "stale": false
     }
   ],
@@ -589,6 +589,23 @@
       "feed_description": "Both New Orleans and Arizona are dealing with several notable injury concerns ahead of Sunday's matchup, with Wednesday's initial injury reports revealing some potentially significant developments.",
       "categories": [],
       "published_at": "2026-12-24T01:54:41+00:00",
+      "players": []
+    },
+    {
+      "id": "ea291b8aaac219516271",
+      "headline": "Wednesday\u2019s Saints vs. Cardinals Injury Report: 4 players did not practice",
+      "url": "https://www.canalstreetchronicles.com/new-orleans-saints-injuries/119796/wednesdays-saints-vs-cardinals-nfl-week-16-injury-report-4-players-did-not-practice",
+      "source_id": "news_sbn_no",
+      "source": "Canal Street Chronicles (SB Nation)",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "The New Orleans Saints have just wrapped up the 1st full practice ahead of their Week 16 matchup at home against the Arizona Cardinals. So, where do things stand following Wednesday\u2019s workout? Let\u2019s take a look at which Saints players were limited and did not participate in today\u2019s session. New Orleans Saints: DNP- Limited-",
+      "categories": [
+        "New Orleans Saints Injuries",
+        "New Orleans Saints News"
+      ],
+      "published_at": "2026-12-24T01:38:07+00:00",
       "players": []
     },
     {
@@ -3938,31 +3955,6 @@
       "categories": [],
       "published_at": "2026-12-22T00:16:09+00:00",
       "players": []
-    },
-    {
-      "id": "5f88bfac88af05c7d4d9",
-      "headline": "Chiefs-Patriots Inactives: Tackle Jaylon Moore will not play",
-      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/219944/chiefs-patriots-inactives-tackle-jaylon-moore-will-not-play",
-      "source_id": "news_sbn_kc",
-      "source": "Arrowhead Pride (SB Nation)",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "The Kansas City Chiefs have released their list of inactive players for their Week 15 game against the New Engalnd Patriots on \u201cMonday Night Football.\u201d Tackles Jaylon Moore and Diego Pounds, kicker Harrison Butker and defensive tackles Omarr Norman-Lott and Bryson Eason will not dress for Kansas City. Rookie Garrett Nussmeier has been designated as [\u2026]",
-      "categories": [
-        "Kansas City Chiefs Injuries",
-        "Kansas City Chiefs News",
-        "Kansas City Chiefs Roster"
-      ],
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040906",
-          "name": "Garrett Nussmeier",
-          "team": "KC",
-          "position": "QB"
-        }
-      ]
     }
   ]
 }
