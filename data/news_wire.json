@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-24T23:00:47.113067+00:00",
+  "updated_at": "2026-12-25T01:01:03.077907+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:24:31+00:00",
+      "latest_entry_at": "2026-12-24T23:02:29+00:00",
       "stale": false
     },
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:00:43+00:00",
+      "latest_entry_at": "2026-12-25T01:00:01+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:45:41+00:00",
+      "latest_entry_at": "2026-12-24T23:41:23+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:52:11+00:00",
+      "latest_entry_at": "2026-12-24T23:55:46+00:00",
       "stale": false
     },
     {
@@ -92,9 +92,9 @@
     {
       "source_id": "news_official_cin",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:00:00+00:00",
+      "latest_entry_at": "2026-12-24T23:10:20+00:00",
       "stale": false
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-24T22:01:58+00:00",
+      "latest_entry_at": "2026-12-24T23:15:22+00:00",
       "stale": false
     },
     {
@@ -132,9 +132,9 @@
     {
       "source_id": "news_official_hou",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:00:31+00:00",
+      "latest_entry_at": "2026-12-24T23:45:15+00:00",
       "stale": false
     },
     {
@@ -164,7 +164,7 @@
     {
       "source_id": "news_official_lac",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
       "latest_entry_at": "2026-12-24T21:25:00+00:00",
       "stale": false
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-24T22:00:00+00:00",
+      "latest_entry_at": "2026-12-24T23:30:15+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:00:00+00:00",
+      "latest_entry_at": "2026-12-24T23:44:00+00:00",
       "stale": false
     },
     {
@@ -260,7 +260,7 @@
     {
       "source_id": "news_official_sf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
       "latest_entry_at": "2026-12-24T21:08:22+00:00",
       "stale": false
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 5,
+      "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:00:43+00:00",
+      "latest_entry_at": "2026-12-25T01:00:01+00:00",
       "stale": false
     },
     {
@@ -294,15 +294,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:45:41+00:00",
+      "latest_entry_at": "2026-12-24T23:41:23+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T18:13:38+00:00",
+      "latest_entry_at": "2026-12-24T21:20:39+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T14:00:00+00:00",
+      "latest_entry_at": "2026-12-25T00:15:00+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:34:36+00:00",
+      "latest_entry_at": "2026-12-25T00:35:57+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T22:00:00+00:00",
+      "latest_entry_at": "2026-12-24T23:56:36+00:00",
       "stale": false
     },
     {
@@ -348,17 +348,17 @@
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T16:18:10+00:00",
+      "latest_entry_at": "2026-12-24T22:19:16+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 6,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:29:35+00:00",
+      "latest_entry_at": "2026-12-25T01:00:00+00:00",
       "stale": false
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T14:28:00+00:00",
+      "latest_entry_at": "2026-12-25T00:00:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T14:04:00+00:00",
+      "latest_entry_at": "2026-12-24T17:31:31+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-23T14:30:00+00:00",
+      "latest_entry_at": "2026-12-24T14:30:00+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T17:13:13+00:00",
+      "latest_entry_at": "2026-12-24T22:44:36+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-23T23:49:00+00:00",
+      "latest_entry_at": "2026-12-24T22:42:00+00:00",
       "stale": false
     },
     {
@@ -428,9 +428,9 @@
     {
       "source_id": "news_sbn_dal",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T18:00:00+00:00",
+      "latest_entry_at": "2026-12-24T23:00:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T16:59:41+00:00",
+      "latest_entry_at": "2026-12-25T00:15:00+00:00",
       "stale": false
     },
     {
@@ -460,9 +460,9 @@
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T18:00:00+00:00",
+      "latest_entry_at": "2026-12-24T23:00:00+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:27:54+00:00",
+      "latest_entry_at": "2026-12-24T23:05:58+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T16:00:00+00:00",
+      "latest_entry_at": "2026-12-24T22:00:00+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T13:00:00+00:00",
+      "latest_entry_at": "2026-12-24T19:43:04+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T16:30:00+00:00",
+      "latest_entry_at": "2026-12-24T21:10:48+00:00",
       "stale": false
     },
     {
@@ -548,13 +548,156 @@
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:45:32+00:00",
+      "latest_entry_at": "2026-12-24T17:00:00+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "04cf4458b91b90dac84a",
+      "headline": "Everything Kellen Moore Said Ahead of Saints-Cardinals Matchup",
+      "url": "https://www.si.com/nfl/saints/onsi/everything-kellen-moore-said-ahead-of-saints-cardinals-matchup-01man4a4cjjv",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NO"
+      ],
+      "feed_description": "Saints coach Kellen Moore discusses Tyler Shough's potential return, under-center formations, Charlie Smyth, Cameron Jordan and Sunday's matchup with Arizona.",
+      "categories": [],
+      "published_at": "2026-12-25T00:16:23+00:00",
+      "players": [
+        {
+          "id": "00-0040743",
+          "name": "Tyler Shough",
+          "team": "NO",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "ba4194fdd20f74329c46",
+      "headline": "Texans-Eagles Inactives: Houston Rules Out 7 Players, Including Tank Dell",
+      "url": "https://www.si.com/nfl/texans/onsi/texans-eagles-inactives-houston-rules-out-7-players-including-tank-dell",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans have announced who's in and who's out for Thursday night against the Philadelphia Eagles.",
+      "categories": [],
+      "published_at": "2026-12-25T00:05:03+00:00",
+      "players": [
+        {
+          "id": "00-0038977",
+          "name": "Tank Dell",
+          "team": "HOU",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "89402a7fb712c32dbb90",
+      "headline": "Why 49ers Getting Isaac Guerendo Back Could Be Significant",
+      "url": "https://www.si.com/nfl/49ers/onsi/why-49ers-getting-isaac-guerendo-back-significant",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The San Francisco 49ers could get an overlooked boost for their playoff run after opening Isaac Guerendo's practice window.",
+      "categories": [],
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0039363",
+          "name": "Isaac Guerendo",
+          "team": "SF",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "0f51dda72f7a990fe7b8",
+      "headline": "Eagles vs. Texans inactives: Grant Calcaterra and Jonathan Jones are OUT",
+      "url": "https://www.bleedinggreennation.com/news/195126/eagles-vs-texans-inactives-grant-calcaterra-and-jonathan-jones-are-out",
+      "source_id": "news_sbn_phi",
+      "source": "Bleeding Green Nation (SB Nation)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "The Philadelphia Eagles officially announced the inactives list for their Week 16 Christmas Eve game against the Houston Texans. The following Eagles players WILL NOT PLAY: Will Shipley, Riq Woolen, Darius Cooper, Grant Calcaterra, Jonathan Jones, and Ajani Cornelius. Jalen Carter is ACTIVE despite being ruled questionable to play after not practicing this week due [\u2026]",
+      "categories": [
+        "Philadelphia Eagles News"
+      ],
+      "published_at": "2026-12-24T23:54:22+00:00",
+      "players": [
+        {
+          "id": "00-0037086",
+          "name": "Grant Calcaterra",
+          "team": "PHI",
+          "position": "TE"
+        },
+        {
+          "id": "00-0039746",
+          "name": "Will Shipley",
+          "team": "PHI",
+          "position": "RB"
+        },
+        {
+          "id": "00-0040024",
+          "name": "Darius Cooper",
+          "team": "PHI",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "a4c5de9bc723fea815a6",
+      "headline": "Inactives: Week 16 at Philadelphia Eagles",
+      "url": "https://www.houstontexans.com/news/inactives-week-16-at-philadelphia-eagles",
+      "source_id": "news_official_hou",
+      "source": "Houston Texans (official)",
+      "teams": [
+        "HOU"
+      ],
+      "feed_description": "The Houston Texans released their inactives list before their Week 16 matchup against the Philadelphia Eagles.",
+      "categories": [
+        "Gameday",
+        "Inactives",
+        "Homepage CP",
+        "2026 REG16 - Eagles",
+        "Houston Texans at Philadelphia Eagles (2026-REG-16)"
+      ],
+      "published_at": "2026-12-24T23:45:15+00:00",
+      "players": []
+    },
+    {
+      "id": "be59e4f4b51214248623",
+      "headline": "Texans vs. Eagles Inactives",
+      "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-inactives-nfl-week-16-thursday-night-football-christmas-eve-saquon-barkley-nolan-smith-joe-milton",
+      "source_id": "news_official_phi",
+      "source": "Philadelphia Eagles (official)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "TE Dallas Goedert is active for the first time since Week 12.",
+      "categories": [
+        "2026 Week 16 vs. Texans",
+        "All News-archived",
+        "NFL.com Feature"
+      ],
+      "published_at": "2026-12-24T23:44:00+00:00",
+      "players": [
+        {
+          "id": "00-0034351",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE"
+        }
+      ]
+    },
     {
       "id": "f79c5faf637a15baf653",
       "headline": "Week 16 Injury Report: Rams at Seahawks",
@@ -605,7 +748,7 @@
     },
     {
       "id": "961447b1a6839842d53d",
-      "headline": "Saints vs. Cardinals Injury Report: Three Key Players Upgraded to Full Participation",
+      "headline": "Saints vs. Cardinals Injury Report: Three Saints Upgraded, Cardinals' Jeremiyah Love Activated",
       "url": "https://www.si.com/nfl/saints/onsi/saints-vs-cardinals-injury-report-three-key-players-upgraded-to-full-participation-01mak1re4m3k",
       "source_id": "news_si_nfl",
       "source": "Sports Illustrated",
@@ -623,6 +766,23 @@
           "position": "WR"
         }
       ]
+    },
+    {
+      "id": "e0eb61b5f5b204229f45",
+      "headline": "Browns see 4 return to practice on Thursday\u2019s injury report; Ravens see positives, a negative",
+      "url": "https://www.dawgsbynature.com/cleveland-browns-news/141815/browns-ravens-injury-reports-kyle-hamilton-nate-wiggins-keondre-martin-week-16",
+      "source_id": "news_sbn_cle",
+      "source": "Dawgs By Nature (SB Nation)",
+      "teams": [
+        "CLE"
+      ],
+      "feed_description": "The Cleveland Browns and Baltimore Ravens were back on the practice field on Thursday, Christmas Eve, ahead of their Week 16 AFC North matchup. The first injury report saw 28 players, 14 on each side, listed with some kind of designation. The second injury report saw some changes for both teams, including a number of [\u2026]",
+      "categories": [
+        "Cleveland Browns Injuries",
+        "Cleveland Browns News"
+      ],
+      "published_at": "2026-12-24T22:19:16+00:00",
+      "players": []
     },
     {
       "id": "581e53bb61d6617f1612",
@@ -925,6 +1085,22 @@
           "position": "WR"
         }
       ]
+    },
+    {
+      "id": "9b202919b480d1b023b0",
+      "headline": "Bills, Broncos injury report: Greg Rousseau, Mike McGlinchey questionable",
+      "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/148604/bills-broncos-injury-report-greg-rousseau-mike-mcglinchey-questionable",
+      "source_id": "news_sbn_buf",
+      "source": "Buffalo Rumblings (SB Nation)",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "The Buffalo Bills are on a plane headed to Denver. While they\u2019re traveling, the team listed their game day designations, and there are no real surprises. Greg Rousseau is officially questionable, but head coach Joe Brady all but told us as much yesterday. Brady said that he was going to let the Bills\u2019 leading [\u2026]",
+      "categories": [
+        "Buffalo Bills Injuries"
+      ],
+      "published_at": "2026-12-24T21:20:39+00:00",
+      "players": []
     },
     {
       "id": "5f090f40ae0b01bd624c",
@@ -3765,206 +3941,6 @@
       "categories": [],
       "published_at": "2026-12-23T02:00:57+00:00",
       "players": []
-    },
-    {
-      "id": "1a5fd711e95dc5b51eca",
-      "headline": "Rams Injury Report Brings Good News on Davante Adams but New Concern Before Seahawks Game",
-      "url": "https://www.si.com/nfl/rams/onsi/rams-seahawks-injury-report-davante-adams-byron-young-week-16",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "The Rams could get Davante Adams back against the Seahawks in Week 16, but a new injury to Byron Young raises questions on defense.",
-      "categories": [],
-      "published_at": "2026-12-23T01:28:54+00:00",
-      "players": [
-        {
-          "id": "00-0031381",
-          "name": "Davante Adams",
-          "team": "LAR",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "cb103ad5003b6d7b1d3a",
-      "headline": "Vikings Injury Report: Brian Flores\u2019 defense suffers a brutal blow, and it could cost them dearly Saturday night",
-      "url": "https://atozsports.com/nfl/minnesota-vikings-news/vikings-injury-report-brian-flores-defense-suffers-a-brutal-blow-and-it-could-cost-them-dearly-saturday-night/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "The first injury report for Week 16 against the Washington Commanders has a couple of dire elements to it.",
-      "categories": [
-        "Minnesota Vikings News",
-        "NFL",
-        "Brian Flores",
-        "Kyle Van Noy",
-        "Minnesota Vikings",
-        "Washington Commanders"
-      ],
-      "published_at": "2026-12-23T01:12:47+00:00",
-      "players": []
-    },
-    {
-      "id": "ca5d709505c12a8cd0f1",
-      "headline": "Eagles Injury Report: Saquon Barkley among players listed under DNP",
-      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/194766/eagles-injury-report-saquon-barkley-among-players-listed-under-dnp",
-      "source_id": "news_sbn_phi",
-      "source": "Bleeding Green Nation (SB Nation)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The Philadelphia Eagles issued their second official injury report of the week on Tuesday in advance of their Week 16 Thursday game against the Houston Texans on Christmas Eve. Note that this report is an estimation because the team held a walkthrough in lieu of a normal practice for the second day in a row. [\u2026]",
-      "categories": [
-        "Philadelphia Eagles injuries"
-      ],
-      "published_at": "2026-12-23T00:28:58+00:00",
-      "players": [
-        {
-          "id": "00-0034844",
-          "name": "Saquon Barkley",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "c7c1ba1983bd5cfa651c",
-      "headline": "Bengals Injury Report: Joe Burrow, Chase Brown and Other Status' Revealed",
-      "url": "https://www.si.com/nfl/bengals/onsi/bengals-injury-report-joe-burrow-chase-brown-and-other-status-revealed-01maezyescqc",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "Cincinnati Bengals Injury Report: Joe Burrow, Chase Brown and Other Status' Revealed",
-      "categories": [],
-      "published_at": "2026-12-22T23:55:17+00:00",
-      "players": [
-        {
-          "id": "00-0036442",
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "position": "QB"
-        },
-        {
-          "id": "00-0038597",
-          "name": "Chase Brown",
-          "team": "CIN",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "e465db4147a5350849e8",
-      "headline": "Indianapolis Colts Injury Report: Week 16 Tuesday",
-      "url": "https://www.stampedeblue.com/indianapolis-colts-injuries/131229/indianapolis-colts-injury-report-week-16-tuesday",
-      "source_id": "news_sbn_ind",
-      "source": "Stampede Blue (SB Nation)",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "The Indianapolis Colts today released their Tuesday injury report ahead of week 16 of the NFL season against the Cincinnati Bengals. The team participated in a walk through rather than a full practice, therefore the report s just an estimation of players participation. Defensive end Michael Clemons (elbow) missed practice today. Clemons was activated off [\u2026]",
-      "categories": [
-        "Indianapolis Colts Injuries",
-        "Indianapolis Colts News"
-      ],
-      "published_at": "2026-12-22T23:46:18+00:00",
-      "players": []
-    },
-    {
-      "id": "7931ba507ab9678da2b0",
-      "headline": "Joe Burrow, Chase Brown headline Bengals\u2019 first injury report ahead of Week 16 matchup against Colts",
-      "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-tuesday-injury-report-at-colts-nfl-week-16-joe-burrow-chase-brown/",
-      "source_id": "news_atoz_nfl",
-      "source": "A to Z Sports",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "The Cincinnati Bengals released their first injury report ahead of their Week 16 matchup against the Indianapolis Colts. Cincinnati started its week of practice with a walkthrough due to the short week with kickoff Saturday.",
-      "categories": [
-        "Cincinnati Bengals News",
-        "Bengals Injury Report",
-        "Chase Brown",
-        "Chase Brown Injury",
-        "Cincinnati Bengals",
-        "Indianapolis Colts",
-        "Joe Burrow"
-      ],
-      "published_at": "2026-12-22T23:41:18+00:00",
-      "players": [
-        {
-          "id": "00-0036442",
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "position": "QB"
-        },
-        {
-          "id": "00-0038597",
-          "name": "Chase Brown",
-          "team": "CIN",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "876dd59db5f255ffb250",
-      "headline": "Jayden Daniels defends David Blough, Commanders offensive scheme",
-      "url": "https://www.hogshaven.com/washington-commanders-news/464036/jayden-daniels-david-blough-washington-commanders-offense-dan-quinn",
-      "source_id": "news_sbn_was",
-      "source": "Hogs Haven (SB Nation)",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "Jayden Daniels hasn\u2019t had the standout season he\u2019s capable of producing. The super-talented, does-everything-well Washington Commanders quarterback has done so before, in a rookie season for the ages back in 2024. Last year was marred by injuries. This 2026 campaign has featured some physical hiccups, including a dislocated left elbow that cost him two-plus [\u2026]",
-      "categories": [
-        "Washington Commanders News"
-      ],
-      "published_at": "2026-12-22T23:39:29+00:00",
-      "players": [
-        {
-          "id": "00-0039910",
-          "name": "Jayden Daniels",
-          "team": "WAS",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "13593d71c3576661e7ae",
-      "headline": "Commanders-Vikings Injury Report Points to a Bigger Role for Antonio Williams",
-      "url": "https://www.si.com/nfl/commanders/onsi/commanders-vikings-tuesday-injury-report-week-16",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "WAS"
-      ],
-      "feed_description": "Get the Week 16 Commanders-Vikings injury report, Dan Quinn\u2019s update on Treylon Burks and Antonio Williams, and what\u2019s new for Jayden Daniels.",
-      "categories": [],
-      "published_at": "2026-12-22T23:29:30+00:00",
-      "players": [
-        {
-          "id": "00-0037742",
-          "name": "Treylon Burks",
-          "team": "WAS",
-          "position": "WR"
-        },
-        {
-          "id": "00-0039910",
-          "name": "Jayden Daniels",
-          "team": "WAS",
-          "position": "QB"
-        },
-        {
-          "id": "00-0041040",
-          "name": "Antonio Williams",
-          "team": "WAS",
-          "position": "WR"
-        }
-      ]
     }
   ]
 }
