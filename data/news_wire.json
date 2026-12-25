@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:01:01.645330+00:00",
+  "updated_at": "2026-12-25T05:00:49.705132+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T02:59:35+00:00",
+      "latest_entry_at": "2026-12-25T04:49:31+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T02:05:58+00:00",
+      "latest_entry_at": "2026-12-25T03:55:10+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-25T02:53:00+00:00",
+      "latest_entry_at": "2026-12-25T04:31:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-25T02:59:35+00:00",
+      "latest_entry_at": "2026-12-25T04:49:31+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:40:36+00:00",
+      "latest_entry_at": "2026-12-25T04:42:07+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T02:20:34+00:00",
+      "latest_entry_at": "2026-12-25T04:23:56+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,20 @@
     }
   ],
   "items": [
+    {
+      "id": "1c7be538d75fa8968dcf",
+      "headline": "Broncos' Final Injury Report: Illness Still Ripping Through Locker Room",
+      "url": "https://www.si.com/nfl/broncos/onsi/broncos-bills-final-injury-report-illness-still-ripping-through-locker-room",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "A few Broncos are still sick, but it might not be much more than a 24-hour bug.",
+      "categories": [],
+      "published_at": "2026-12-25T04:38:56+00:00",
+      "players": []
+    },
     {
       "id": "257020c90c260cadc03d",
       "headline": "Texans RB Woody Marks Exits vs. Eagles After Suffering Injury",
@@ -3864,29 +3878,6 @@
           "id": "00-0038996",
           "name": "Tucker Kraft",
           "team": "GB",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "dfd57f5c8e7ec544c679",
-      "headline": "Chicago Bears News: Loveland looks good in practice, CJ G-J arrives",
-      "url": "https://www.windycitygridiron.com/chicago-bears-news/130518/chicago-bears-news-loveland-looks-good-in-practice-cj-g-j-arrives",
-      "source_id": "news_sbn_chi",
-      "source": "Windy City Gridiron (SB Nation)",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "The appearance of Colston Loveland at practice is a huge boost for the Chicago Bears offense going into Friday\u2019s game against the Green Bay Packers. Packers fans have learned to call the down \u201cThird and Loveland\u201d, hopefully he is well enough to play. CJ Gardner-Johnso also made his 2026 practice debut, working out with Cobe [\u2026]",
-      "categories": [
-        "Chicago Bears News"
-      ],
-      "published_at": "2026-12-23T11:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040126",
-          "name": "Colston Loveland",
-          "team": "CHI",
           "position": "TE"
         }
       ]
