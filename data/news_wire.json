@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:01:03.077907+00:00",
+  "updated_at": "2026-12-25T01:19:28.824289+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T01:00:01+00:00",
+      "latest_entry_at": "2026-12-25T01:02:14+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:55:46+00:00",
+      "latest_entry_at": "2026-12-25T00:35:07+00:00",
       "stale": false
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:44:00+00:00",
+      "latest_entry_at": "2026-12-25T01:01:42+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-25T01:00:01+00:00",
+      "latest_entry_at": "2026-12-25T01:02:14+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:20:39+00:00",
+      "latest_entry_at": "2026-12-25T00:30:00+00:00",
       "stale": false
     },
     {
@@ -310,15 +310,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T00:15:00+00:00",
+      "latest_entry_at": "2026-12-24T22:33:47+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 6,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-25T00:35:57+00:00",
+      "latest_entry_at": "2026-12-25T01:17:43+00:00",
       "stale": false
     },
     {
@@ -356,9 +356,9 @@
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-25T01:00:00+00:00",
+      "latest_entry_at": "2026-12-24T20:29:35+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-24T15:20:31+00:00",
+      "latest_entry_at": "2026-12-24T23:40:36+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T22:44:36+00:00",
+      "latest_entry_at": "2026-12-24T00:00:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:00:00+00:00",
+      "latest_entry_at": "2026-12-25T01:00:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T00:15:00+00:00",
+      "latest_entry_at": "2026-12-25T01:07:13+00:00",
       "stale": false
     },
     {
@@ -462,15 +462,15 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:00:00+00:00",
+      "latest_entry_at": "2026-12-25T01:10:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T15:39:30+00:00",
+      "latest_entry_at": "2026-12-24T21:48:52+00:00",
       "stale": false
     },
     {
@@ -548,9 +548,9 @@
     {
       "source_id": "news_sbn_sea",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T17:00:00+00:00",
+      "latest_entry_at": "2026-12-24T21:45:32+00:00",
       "stale": false
     }
   ],
@@ -697,6 +697,23 @@
           "position": "TE"
         }
       ]
+    },
+    {
+      "id": "3cc3da55485941157099",
+      "headline": "Indianapolis Colts Injury Report: Week 16 Who\u2019s In and Who\u2019s Out",
+      "url": "https://www.stampedeblue.com/indianapolis-colts-injuries/131296/indianapolis-colts-injury-report-week-16-whos-in-and-whos-out",
+      "source_id": "news_sbn_ind",
+      "source": "Stampede Blue (SB Nation)",
+      "teams": [
+        "IND"
+      ],
+      "feed_description": "The Indianapolis Colts today released their Thursday injury report ahead of week 16 of the NFL season against the Cincinnati Bengals. Cornerback Justin Walley (concussion) has been ruled OUT for Saturdays game against the Cincinnati Bengals. With Walley out this week it will be a cornerback tandem of Charvarius Ward and Cam Taylor-Britt on the [\u2026]",
+      "categories": [
+        "Indianapolis Colts Injuries",
+        "Indianapolis Colts News"
+      ],
+      "published_at": "2026-12-24T23:40:36+00:00",
+      "players": []
     },
     {
       "id": "f79c5faf637a15baf653",
@@ -901,6 +918,30 @@
           "id": "00-0031381",
           "name": "Davante Adams",
           "team": "LAR",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "dc8703bd89dba900b23d",
+      "headline": "Lions, Giants Week 16 injury report: Amon-Ra St. Brown no practice; Devin Cochran returns",
+      "url": "https://www.prideofdetroit.com/detroit-lions-news/186279/lions-giants-week-16-injury-report-amon-ra-st-brown-no-practice-devin-cochran-returns",
+      "source_id": "news_sbn_det",
+      "source": "Pride Of Detroit (SB Nation)",
+      "teams": [
+        "DET"
+      ],
+      "feed_description": "The Detroit Lions (11-3) will host the New York Giants (8-5-1) in Week 16. With this game on \u201cMonday Night Football,\u201d each team has an extra day of preparation and a slightly adjusted practice week. The Lions spent the beginning of the week as they normally do: film study and workouts. Then, on Wednesday, they [\u2026]",
+      "categories": [
+        "Detroit Lions Injuries",
+        "Detroit Lions News"
+      ],
+      "published_at": "2026-12-24T21:48:52+00:00",
+      "players": [
+        {
+          "id": "00-0036963",
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
           "position": "WR"
         }
       ]
@@ -3910,37 +3951,6 @@
           "position": "QB"
         }
       ]
-    },
-    {
-      "id": "6b4ed27cd2d7c74016ee",
-      "headline": "Seahawks-Rams Tuesday practice report: Charbonnet sidelined, but great news on 3 key players",
-      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183085/seahawks-rams-practice-report-charbonnet-sits-out-3-key-players-return-okada-pritchett-lawrence",
-      "source_id": "news_sbn_sea",
-      "source": "Field Gulls (SB Nation)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "Looking to put themselves in a position to clinch a playoff berth in Week 17, the Seattle Seahawks appear on track to regain several key defensive pieces against the Los Angeles Rams on Christmas Day \u2014 arguably their biggest game of the season thus far \u2014 but now, its the offense who could enter shorthanded. [\u2026]",
-      "categories": [
-        "Seattle Seahawks Injuries",
-        "Seattle Seahawks News"
-      ],
-      "published_at": "2026-12-23T02:25:43+00:00",
-      "players": []
-    },
-    {
-      "id": "d38ab70c568430edea6d",
-      "headline": "More Good News Than Bad in Seahawks' First Injury Report vs. Rams",
-      "url": "https://www.si.com/nfl/seahawks/onsi/more-good-news-than-bad-in-seahawks-first-injury-report-vs-rams",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The Seattl Sehawks got a few bad news, but more good news in the first injury report leading up to the big Week 16 game versus the Los Angeles Rams on Christmas.",
-      "categories": [],
-      "published_at": "2026-12-23T02:00:57+00:00",
-      "players": []
     }
   ]
 }
