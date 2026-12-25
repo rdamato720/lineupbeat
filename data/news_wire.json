@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T19:00:52.057345+00:00",
+  "updated_at": "2026-12-25T20:53:35.442857+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:02:29+00:00",
+      "latest_entry_at": "2026-12-25T20:11:13+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T19:00:01+00:00",
+      "latest_entry_at": "2026-12-25T20:34:48+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T18:33:27+00:00",
+      "latest_entry_at": "2026-12-25T20:51:46+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:13:38+00:00",
+      "latest_entry_at": "2026-12-25T20:30:39+00:00",
       "stale": false
     },
     {
@@ -46,15 +46,15 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:54:00+00:00",
+      "latest_entry_at": "2026-12-25T19:54:52+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_atl",
       "ok": true,
-      "eligible": 5,
+      "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-25T18:54:52+00:00",
+      "latest_entry_at": "2026-12-25T20:29:19+00:00",
       "stale": false
     },
     {
@@ -68,17 +68,17 @@
     {
       "source_id": "news_official_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-25T15:00:00+00:00",
+      "latest_entry_at": "2026-12-25T20:09:31+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_car",
       "ok": true,
-      "eligible": 7,
+      "eligible": 8,
       "error": "",
-      "latest_entry_at": "2026-12-25T16:26:14+00:00",
+      "latest_entry_at": "2026-12-25T20:24:21+00:00",
       "stale": false
     },
     {
@@ -92,7 +92,7 @@
     {
       "source_id": "news_official_cin",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-25T14:00:10+00:00",
       "stale": false
@@ -100,7 +100,7 @@
     {
       "source_id": "news_official_cle",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-24T16:14:48+00:00",
       "stale": false
@@ -110,13 +110,13 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-24T23:15:22+00:00",
+      "latest_entry_at": "2026-12-25T20:10:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_det",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-24T22:45:51+00:00",
       "stale": false
@@ -142,7 +142,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-24T17:46:01+00:00",
+      "latest_entry_at": "2026-12-25T19:38:49+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T19:00:01+00:00",
+      "latest_entry_at": "2026-12-25T20:34:48+00:00",
       "stale": false
     },
     {
@@ -294,15 +294,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T18:33:27+00:00",
+      "latest_entry_at": "2026-12-25T20:51:46+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_buf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-25T18:00:00+00:00",
+      "latest_entry_at": "2026-12-25T20:30:00+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T12:00:00+00:00",
+      "latest_entry_at": "2026-12-25T19:30:00+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T18:44:01+00:00",
+      "latest_entry_at": "2026-12-25T20:00:00+00:00",
       "stale": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "source_id": "news_sbn_den",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:00:00+00:00",
+      "latest_entry_at": "2026-12-25T20:15:51+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T18:09:00+00:00",
+      "latest_entry_at": "2026-12-25T19:27:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T17:45:00+00:00",
+      "latest_entry_at": "2026-12-25T20:00:00+00:00",
       "stale": false
     },
     {
@@ -534,7 +534,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T15:17:44+00:00",
+      "latest_entry_at": "2026-12-25T20:04:57+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,178 @@
     }
   ],
   "items": [
+    {
+      "id": "2ab4a736fbaaaffd0eb4",
+      "headline": "Buccaneers-Falcons Injury Report Dec.25: Winfield Jr. and Irving Ruled Out",
+      "url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-25-winfield-jr-and-irving-ruled-out",
+      "source_id": "news_official_tb",
+      "source": "Tampa Bay Buccaneers (official)",
+      "teams": [
+        "TB"
+      ],
+      "feed_description": "A look at Friday's injury report ahead of the Week 16 matchup",
+      "categories": [
+        "Featured",
+        "Injury Report",
+        "Week 16 2026 Falcons"
+      ],
+      "published_at": "2026-12-25T20:46:19+00:00",
+      "players": []
+    },
+    {
+      "id": "e09d04cc62a439653ad7",
+      "headline": "Kyle Monangai Injury Update: Latest News on Bears RB's Status in Week 16 Game",
+      "url": "https://www.si.com/nfl/bears/onsi/kyle-monangai-injury-update-news-bears-status-week-16-game",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Chicago Bears running back Kyle Monangai was pulled off the field for a concussion check in the fourth quarter of the Week 16 game.",
+      "categories": [],
+      "published_at": "2026-12-25T20:29:34+00:00",
+      "players": [
+        {
+          "id": "00-0040236",
+          "name": "Kyle Monangai",
+          "team": "CHI",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "f9c99844894459c98078",
+      "headline": "Falcons injury report: Bijan Robinson, Drake London ruled out vs. Buccaneers",
+      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers",
+      "source_id": "news_official_atl",
+      "source": "Atlanta Falcons (official)",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "The Falcons will be without their standout offensive weapons on Sunday as well as a second-year defender.",
+      "categories": [
+        "News",
+        "Emory Injury Report",
+        "Bijan Robinson",
+        "Drake London",
+        "Kyle Pitts",
+        "Will McFadden",
+        "Billy Bowman Jr."
+      ],
+      "published_at": "2026-12-25T20:29:19+00:00",
+      "players": [
+        {
+          "id": "00-0037238",
+          "name": "Drake London",
+          "team": "ATL",
+          "position": "WR"
+        },
+        {
+          "id": "00-0038542",
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "11ec922651400680b42d",
+      "headline": "Week 16 Friday Injury Report: Pat Jones out, Jalen Coker questionable",
+      "url": "https://www.panthers.com/news/week-16-friday-injury-report-pat-jones-out-jalen-coker-questionable",
+      "source_id": "news_official_car",
+      "source": "Carolina Panthers (official)",
+      "teams": [
+        "CAR"
+      ],
+      "feed_description": "The Panthers will be without the veteran outside linebacker for the third time in four games. They also listed tight end Darren Waller as doubtful again, and wide receiver Jalen Coker questionable after he missed the last two days of practice.",
+      "categories": [
+        "Injury Reports",
+        "Latest News",
+        "App News",
+        "Carolina Panthers at Pittsburgh Steelers (2026-REG-16)"
+      ],
+      "published_at": "2026-12-25T20:24:21+00:00",
+      "players": [
+        {
+          "id": "00-0039491",
+          "name": "Jalen Coker",
+          "team": "CAR",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "7f1b858a8d1ec1218865",
+      "headline": "Broncos vs. Bills gameday inactives for Week 16",
+      "url": "https://www.milehighreport.com/denver-broncos-news/197178/broncos-vs-bills-gameday-inactives-week-16",
+      "source_id": "news_sbn_den",
+      "source": "Mile High Report (SB Nation)",
+      "teams": [
+        "DEN"
+      ],
+      "feed_description": "The Denver Broncos will be down two starters on their defense with both edge rusher Jonathon Cooper and inside linebacker Alex Singleton with ankle injuries. That is a huge blow with Josh Allen and the Buffalo Bills in town with the AFC\u2019s homefield advantage potentially on the line. It\u2019ll be next man up with Que [\u2026]",
+      "categories": [
+        "Denver Broncos News"
+      ],
+      "published_at": "2026-12-25T20:15:51+00:00",
+      "players": []
+    },
+    {
+      "id": "47692f690d95e92e5449",
+      "headline": "Buffalo Bills Week 16 inactives at the Denver Broncos",
+      "url": "https://www.buffalorumblings.com/buffalo-bills-news/148630/buffalo-bills-week-16-inactives-at-the-denver-broncos",
+      "source_id": "news_sbn_buf",
+      "source": "Buffalo Rumblings (SB Nation)",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "The Buffalo Bills and Denver Broncos are set to kick off at 4:30 p.m. EDT today. Now that we\u2019ve hit the 3 o\u2019clock hour in the Eastern United States, both Buffalo and Denver have made their inactive lists for the day official. The Bills had already ruled out four players, but not all of the [\u2026]",
+      "categories": [
+        "Buffalo Bills Injuries",
+        "Buffalo Bills News"
+      ],
+      "published_at": "2026-12-25T20:12:49+00:00",
+      "players": []
+    },
+    {
+      "id": "1cec76f7b8c193f6a5f1",
+      "headline": "Buffalo Bills inactives vs. Broncos | Week 16",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-broncos-week-16",
+      "source_id": "news_official_buf",
+      "source": "Buffalo Bills (official)",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "Week 16 game status revealed for OLB Greg Rousseau",
+      "categories": [
+        "INACTIVES REPORT"
+      ],
+      "published_at": "2026-12-25T20:09:31+00:00",
+      "players": []
+    },
+    {
+      "id": "da1fe967ced0d12cee85",
+      "headline": "Cardinals to be smart with Jeremiyah Love\u2019s usage vs. Saints",
+      "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-smart-jeremiyah-loves-usage-vs-saints",
+      "source_id": "arizona_sports_tyler_drake",
+      "source": "Arizona Sports",
+      "teams": [
+        "ARI"
+      ],
+      "feed_description": "Once Jeremiyah Love was designated to return from IR, the Arizona Cardinals used all of the 21-day practice window before activating him.",
+      "categories": [
+        "Arizona Cardinals"
+      ],
+      "published_at": "2026-12-25T19:37:55+00:00",
+      "players": [
+        {
+          "id": "00-0041027",
+          "name": "Jeremiyah Love",
+          "team": "ARI",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "9079fb1aaba1f46bf254",
       "headline": "Packers Inactives: MarShawn Lloyd and Aaron Banks will play vs. the Bears",
@@ -3683,183 +3855,6 @@
           "name": "Bijan Robinson",
           "team": "ATL",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "595fbb18b92bb4eb119f",
-      "headline": "Patriots injury update: Mike Vrabel shares news on Reggie Gilliam",
-      "url": "https://www.patspulpit.com/new-england-patriots-injuries/148316/patriots-injury-update-mike-vrabel-news-reggie-gilliam",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots\u2019 win over the Kansas City Chiefs on Monday night came at a cost: fullback Reggie Gilliam suffered a wrist injury in the third quarter and was unable to finish the game. While the precise nature and severity of the injury have yet to become public knowledge, head coach Mike Vrabel shared [\u2026]",
-      "categories": [
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-23T19:28:33+00:00",
-      "players": [
-        {
-          "id": "00-0036187",
-          "name": "Reggie Gilliam",
-          "team": "NE",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "04cdd7f5960bd15b990a",
-      "headline": "Cowboys TE has season-ending surgery on his knee",
-      "url": "https://www.bloggingtheboys.com/dallas-cowboys-injuries/231367/jake-ferguson-season-ending-surgery-knee",
-      "source_id": "news_sbn_dal",
-      "source": "Blogging The Boys (SB Nation)",
-      "teams": [
-        "DAL"
-      ],
-      "feed_description": "The season is over for Dallas Cowboys tight end Jake Ferguson. The starting TE has been banged up this year and it has been decided that surgery on his knee is the best course of action. Dallas Cowboys tight end Jake Ferguson had clean-up surgery on his left knee Wednesday, ending his season, according to [\u2026]",
-      "categories": [
-        "Dallas Cowboys Injuries"
-      ],
-      "published_at": "2026-12-23T18:45:00+00:00",
-      "players": [
-        {
-          "id": "00-0038041",
-          "name": "Jake Ferguson",
-          "team": "DAL",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "55dffa2f8575d638676a",
-      "headline": "Dallas Cowboys' Jake Ferguson Officially Out For Season After Undergoing Surgery",
-      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-get-good-bad-injury-news-on-offense-before-week-16",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "DAL"
-      ],
-      "feed_description": "The Dallas Cowboys are managing some injury situations prior to Week 16's matchup with the Jacksonville Jaguars.",
-      "categories": [],
-      "published_at": "2026-12-23T18:22:26+00:00",
-      "players": [
-        {
-          "id": "00-0038041",
-          "name": "Jake Ferguson",
-          "team": "DAL",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "f399103cf5c1bddcf56a",
-      "headline": "Packers-Bears Wednesday Practice Update: Optimism for Brandon Cisse",
-      "url": "https://www.si.com/nfl/packers/onsi/packers-bears-wednesday-practice-update-optimism-for-brandon-cisse",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "GB"
-      ],
-      "feed_description": "Straight from the practice field on Wednesday, here is the latest news as the Green Bay Packers get ready for Friday\u2019s game at the Chicago Bears.",
-      "categories": [],
-      "published_at": "2026-12-23T18:10:01+00:00",
-      "players": []
-    },
-    {
-      "id": "1e00e34dea594d7a12bc",
-      "headline": "Steelers need Will Howard to play well immediately amidst playoff chase",
-      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179997/steelers-need-will-howard-to-play-well-immediately-amidst-playoff-chase",
-      "source_id": "news_sbn_pit",
-      "source": "Behind the Steel Curtain (SB Nation)",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "The Pittsburgh Steelers are in a full-on race for an AFC playoff berth with four games remaining. Week 16 has now become an even more daunting task facing the Carolina Panthers, with Will Howard taking his first regular-season NFL snaps. A loss to Carolina doesn\u2019t doom Pittsburgh, but their playoff chances will take a hit, [\u2026]",
-      "categories": [
-        "Pittsburgh Steelers News",
-        "Pittsburgh Steelers playoffs"
-      ],
-      "published_at": "2026-12-23T18:02:59+00:00",
-      "players": [
-        {
-          "id": "00-0040203",
-          "name": "Will Howard",
-          "team": "PIT",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "664f0da2b89674a75da8",
-      "headline": "Patriots\u2019 Tommy DeVito secures AFC Offensive Player of the Week",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/148300/patriots-tommy-devito-named-afc-offensive-player-of-week-15-chiefs",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "Tommy DeVito has been named AFC Offensive Player of the Week following Monday night\u2019s 23-20 upset at Arrowhead Stadium. As captain Drake Maye looked on from the sideline against the Kansas City Chiefs, his backup completed 23-of-36 passes for 255 yards and two touchdowns to bring the New England Patriots back into the AFC playoff [\u2026]",
-      "categories": [
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-23T18:02:16+00:00",
-      "players": [
-        {
-          "id": "00-0038476",
-          "name": "Tommy DeVito",
-          "team": "NE",
-          "position": "QB"
-        },
-        {
-          "id": "00-0039851",
-          "name": "Drake Maye",
-          "team": "NE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "1cbed4e283117bc10b46",
-      "headline": "Bears Injury Updates: Ben Johnson Optimistic For Colston Loveland, Uncertain About Secondary",
-      "url": "https://www.si.com/nfl/bears/onsi/bears-injury-updates-ben-johnson-colston-loveland-secondary",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "CHI"
-      ],
-      "feed_description": "Chicago Bears head coach Ben Johnson sounded optimistic about tight end Colston Loveland's status for this week, but the same could not be said about the team's secondary.",
-      "categories": [],
-      "published_at": "2026-12-23T18:00:02+00:00",
-      "players": [
-        {
-          "id": "00-0040126",
-          "name": "Colston Loveland",
-          "team": "CHI",
-          "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "8ac6b6f7eaac5b5b17f0",
-      "headline": "Kevin O\u2019Connell\u2019s Latest Josh Oliver Injury Update Should Be Music to Vikings Offense\u2019s Ears",
-      "url": "https://www.si.com/nfl/vikings/onsi/kevin-o-connell-s-latest-josh-oliver-injury-update-music-vikings-offense-s-ears-01mag6713m6q",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "MIN"
-      ],
-      "feed_description": "Vikings fans are bound to love the latest update surrounding TE Josh Oliver's injury, courtesy of head coach Kevin O'Connell.",
-      "categories": [],
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0035249",
-          "name": "Josh Oliver",
-          "team": "MIN",
-          "position": "TE"
         }
       ]
     }
