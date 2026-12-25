@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:00:53.746128+00:00",
+  "updated_at": "2026-12-25T15:43:11.653283+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:55:00+00:00",
+      "latest_entry_at": "2026-12-25T15:35:13+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T13:00:00+00:00",
+      "latest_entry_at": "2026-12-25T15:17:23+00:00",
       "stale": false
     },
     {
@@ -70,7 +70,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-24T20:59:26+00:00",
+      "latest_entry_at": "2026-12-25T15:00:00+00:00",
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "eligible": 6,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:30:00+00:00",
+      "latest_entry_at": "2026-12-25T15:30:00+00:00",
       "stale": false
     },
     {
@@ -190,7 +190,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-24T22:55:33+00:00",
+      "latest_entry_at": "2026-12-25T15:30:20+00:00",
       "stale": false
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:00:07+00:00",
+      "latest_entry_at": "2026-12-25T15:15:07+00:00",
       "stale": false
     },
     {
@@ -246,7 +246,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T12:00:00+00:00",
+      "latest_entry_at": "2026-12-25T15:20:00+00:00",
       "stale": false
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T21:08:22+00:00",
+      "latest_entry_at": "2026-12-25T15:30:30+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:55:00+00:00",
+      "latest_entry_at": "2026-12-25T15:35:13+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T13:00:00+00:00",
+      "latest_entry_at": "2026-12-25T15:17:23+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:35:34+00:00",
+      "latest_entry_at": "2026-12-25T14:58:48+00:00",
       "stale": false
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T05:03:59+00:00",
+      "latest_entry_at": "2026-12-25T15:00:08+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:00:00+00:00",
+      "latest_entry_at": "2026-12-25T15:00:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,36 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:00:00+00:00",
+      "latest_entry_at": "2026-12-25T15:00:00+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "7484d6db5e63edbb672c",
+      "headline": "Newly-signed Patriots fullback already up to speed",
+      "url": "https://www.patspulpit.com/new-england-patriots-news/148471/jack-westover-up-to-speed-rejoining-patriots",
+      "source_id": "news_sbn_ne",
+      "source": "Pats Pulpit (SB Nation)",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots came out of their win in Kansas City with one open spot on their roster, and with an injury question at fullback. On Wednesday, they addressed both when they signed Jack Westover from the Washington Commanders\u2019 practice squad. It remains to be seen just how long he will fill in for [\u2026]",
+      "categories": [
+        "New England Patriots First Read",
+        "New England Patriots News",
+        "New England Patriots Roster"
+      ],
+      "published_at": "2026-12-25T14:58:48+00:00",
+      "players": [
+        {
+          "id": "00-0039305",
+          "name": "Jack Westover",
+          "team": "NE",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "7d5841095f8bef2a96e6",
       "headline": "Falcons vs. Buccaneers injury report: Bijan Robinson not practicing",
@@ -3856,27 +3881,6 @@
           "name": "Chig Okonkwo",
           "team": "WAS",
           "position": "TE"
-        }
-      ]
-    },
-    {
-      "id": "62536da3882e4f219fd4",
-      "headline": "Tyrone Tracy, Jr. Believes \u2018Battle Tested\u2019 Giants are Ready for Playoff Push",
-      "url": "https://www.si.com/nfl/giants/onsi/giants-tyrone-tracy-jr-playoff-urgency-lions-week-16-01mag7wh1s4q",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "Tyrone Tracy has been a solid contributor to the New York Giants rushing attack, having compiled 112 yards and three rushing touchdowns on 35 carries.",
-      "categories": [],
-      "published_at": "2026-12-23T15:00:02+00:00",
-      "players": [
-        {
-          "id": "00-0039384",
-          "name": "Tyrone Tracy Jr.",
-          "team": "NYG",
-          "position": "RB"
         }
       ]
     }
