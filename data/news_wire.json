@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:53:47.084697+00:00",
+  "updated_at": "2026-12-26T19:00:47.468896+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:38:12+00:00",
+      "latest_entry_at": "2026-12-26T19:00:03+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:36:19+00:00",
+      "latest_entry_at": "2026-12-26T18:47:50+00:00",
       "stale": false
     },
     {
@@ -206,7 +206,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:24:00+00:00",
+      "latest_entry_at": "2026-12-26T18:53:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:38:12+00:00",
+      "latest_entry_at": "2026-12-26T19:00:03+00:00",
       "stale": false
     },
     {
@@ -356,9 +356,9 @@
     {
       "source_id": "news_sbn_pit",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-26T17:59:59+00:00",
+      "latest_entry_at": "2026-12-26T00:50:22+00:00",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:30:00+00:00",
+      "latest_entry_at": "2026-12-26T17:40:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:00:21+00:00",
+      "latest_entry_at": "2026-12-26T13:00:00+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-25T12:00:00+00:00",
+      "latest_entry_at": "2026-12-26T11:00:00+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:31:17+00:00",
+      "latest_entry_at": "2026-12-26T09:57:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,27 @@
     }
   ],
   "items": [
+    {
+      "id": "470cb956cbf57c39c597",
+      "headline": "Why Bears Fans Should Worry About How Chicago Beat the Packers",
+      "url": "https://www.si.com/nfl/bears/onsi/why-bears-fans-should-worry-about-how-chicago-beat-the-packers",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Chicago clinched a playoff spot by beating Green Bay 21-19, but a stagnant passing attack, 11 Packers penalties, and Kyle Monangai's injury raise red flags.",
+      "categories": [],
+      "published_at": "2026-12-26T19:00:01+00:00",
+      "players": [
+        {
+          "id": "00-0040236",
+          "name": "Kyle Monangai",
+          "team": "CHI",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "54155e49a6c002caf4a8",
       "headline": "Panthers activate tackle Ikem Ekwonu to the 53-man roster",
@@ -3877,23 +3898,6 @@
           "position": "QB"
         }
       ]
-    },
-    {
-      "id": "dc6bccc1b592edfc9c7c",
-      "headline": "Indianapolis Colts Injury Report: Week 16 Wednesday",
-      "url": "https://www.stampedeblue.com/indianapolis-colts-injuries/131274/indianapolis-colts-injury-report-week-16-wednesday",
-      "source_id": "news_sbn_ind",
-      "source": "Stampede Blue (SB Nation)",
-      "teams": [
-        "IND"
-      ],
-      "feed_description": "The Indianapolis Colts today released their Wednesday injury report ahead of week 16 of the NFL season against the Cincinnati Bengals. Defensive end Michael Clemons (elbow) was a full participant at practice today. After being unable to practice yesterday Clemons being able to practice fully today makes him look very likely to be available come [\u2026]",
-      "categories": [
-        "Indianapolis Colts Injuries",
-        "Indianapolis Colts News"
-      ],
-      "published_at": "2026-12-23T22:47:56+00:00",
-      "players": []
     }
   ]
 }
