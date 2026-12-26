@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:00:58.042635+00:00",
+  "updated_at": "2026-12-26T01:10:25.706447+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T01:00:00+00:00",
+      "latest_entry_at": "2026-12-26T01:02:40+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T20:47:38+00:00",
+      "latest_entry_at": "2026-12-26T00:51:12+00:00",
       "stale": false
     },
     {
@@ -254,7 +254,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-25T23:51:56+00:00",
+      "latest_entry_at": "2026-12-26T00:59:05+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 6,
+      "eligible": 7,
       "error": "",
-      "latest_entry_at": "2026-12-26T01:00:00+00:00",
+      "latest_entry_at": "2026-12-26T01:02:40+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-26T00:50:22+00:00",
+      "latest_entry_at": "2026-12-25T22:57:16+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T23:00:15+00:00",
+      "latest_entry_at": "2026-12-25T12:00:00+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T00:27:22+00:00",
+      "latest_entry_at": "2026-12-26T01:05:56+00:00",
       "stale": false
     },
     {
@@ -422,7 +422,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T00:50:55+00:00",
+      "latest_entry_at": "2026-12-23T22:41:15+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T23:00:00+00:00",
+      "latest_entry_at": "2026-12-25T15:00:00+00:00",
       "stale": false
     },
     {
@@ -502,15 +502,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T15:33:00+00:00",
+      "latest_entry_at": "2026-12-25T12:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-25T22:01:57+00:00",
+      "latest_entry_at": "2026-12-25T15:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,20 @@
     }
   ],
   "items": [
+    {
+      "id": "e289f1d37df667938e88",
+      "headline": "Raiders' Christmas Day Injury Report has Messages from the Grinch and Santa",
+      "url": "https://www.si.com/nfl/raiders/onsi/rchristmas-day-injury-report-messages-from-grinch--santa-las-vegas-klint-kubiak-maxx-crosby",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "The Raiders\u2019 final injury report brings troubling updates before the game\u2014here\u2019s who\u2019s out and how the absences could affect the matchup.",
+      "categories": [],
+      "published_at": "2026-12-26T01:02:40+00:00",
+      "players": []
+    },
     {
       "id": "4ab45fc763269c726693",
       "headline": "Jaguars Friday: Hunter Questionable for Sunday",
@@ -3879,30 +3893,6 @@
           "name": "Rashod Bateman",
           "team": "BAL",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "670b917c25ab4261dca1",
-      "headline": "Eagles place Saquon Barkley, Joe Milton on injured reserve",
-      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/194912/eagles-place-saquon-barkley-joe-milton-on-injured-reserve",
-      "source_id": "news_sbn_phi",
-      "source": "Bleeding Green Nation (SB Nation)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "With the writing on the wall, and just three games left in the 2026 season, the Eagles are looking ahead and shutting several players down for the season. The team announced that Saquon Barkley, Joe Milton, and Byron Young will be placed on season-ending IR. It was revealed that quarterback Joe Milton had suffered a [\u2026]",
-      "categories": [
-        "Philadelphia Eagles injuries",
-        "Philadelphia Eagles News"
-      ],
-      "published_at": "2026-12-23T21:34:45+00:00",
-      "players": [
-        {
-          "id": "00-0034844",
-          "name": "Saquon Barkley",
-          "team": "PHI",
-          "position": "RB"
         }
       ]
     }
