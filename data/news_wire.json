@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:00:59.995806+00:00",
+  "updated_at": "2026-12-26T13:00:43.782745+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T10:41:30+00:00",
+      "latest_entry_at": "2026-12-26T12:38:33+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T11:00:00+00:00",
+      "latest_entry_at": "2026-12-26T12:46:34+00:00",
       "stale": false
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-25T21:13:09+00:00",
+      "latest_entry_at": "2026-12-26T12:00:02+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-26T10:41:30+00:00",
+      "latest_entry_at": "2026-12-26T12:38:33+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T11:00:00+00:00",
+      "latest_entry_at": "2026-12-26T12:46:34+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-24T15:00:00+00:00",
+      "latest_entry_at": "2026-12-26T12:00:00+00:00",
       "stale": false
     },
     {
@@ -342,15 +342,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T14:00:00+00:00",
+      "latest_entry_at": "2026-12-26T12:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_cle",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-25T23:28:01+00:00",
+      "latest_entry_at": "2026-12-26T11:30:00+00:00",
       "stale": false
     },
     {
@@ -396,9 +396,9 @@
     {
       "source_id": "news_sbn_den",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T11:00:00+00:00",
+      "latest_entry_at": "2026-12-26T12:00:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-25T22:00:00+00:00",
+      "latest_entry_at": "2026-12-26T12:00:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T10:53:36+00:00",
+      "latest_entry_at": "2026-12-26T11:53:45+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T04:41:46+00:00",
+      "latest_entry_at": "2026-12-26T13:00:00+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-26T04:30:32+00:00",
+      "latest_entry_at": "2026-12-26T09:57:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,119 @@
     }
   ],
   "items": [
+    {
+      "id": "e067ebc2a0248007c89c",
+      "headline": "Bears Express Outrage Over Dirty Play From Zaire Franklin After Beating Packers",
+      "url": "https://www.si.com/nfl/bears/onsi/bears-express-outrage-dirty-play-zaire-franklin-beating-packers",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "A 21-19 win by the Bears over their rivals almost became secondary after running back Kyle Monangai was injured by a stunt linebacker Zaire Franklin pulled.",
+      "categories": [],
+      "published_at": "2026-12-26T12:38:33+00:00",
+      "players": [
+        {
+          "id": "00-0040236",
+          "name": "Kyle Monangai",
+          "team": "CHI",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "d762cb1c5b3f3a01da7e",
+      "headline": "Patriots Get Positive Drake Maye Recovery Timeline Update",
+      "url": "https://www.si.com/nfl/patriots/onsi/patriots-get-positive-drake-maye-recovery-timeline-update",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NE"
+      ],
+      "feed_description": "The New England Patriots quarterback could return to practice soon.",
+      "categories": [],
+      "published_at": "2026-12-26T12:00:03+00:00",
+      "players": [
+        {
+          "id": "00-0039851",
+          "name": "Drake Maye",
+          "team": "NE",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "59d43a49c2065252bb32",
+      "headline": "Isaiah Williams Just Reminded Jets Exactly Why He Deserves to Return in 2027 Offseason",
+      "url": "https://www.si.com/nfl/jets/onsi/isaiah-williams-reminded-jets-exactly-why-deserves-return-2027-offseason-01maj3nrm4e9",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "NYJ"
+      ],
+      "feed_description": "Isaiah Williams's most recent performance may have been enough to sway the Jets towards a potential 2027 return.",
+      "categories": [],
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0039451",
+          "name": "Isaiah Williams",
+          "team": "NYJ",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "e706e69e6e36c8173ca9",
+      "headline": "Eagles News: No reason not to play Cole Payton at this point",
+      "url": "https://www.bleedinggreennation.com/news/195282/eagles-news-no-reason-not-to-play-cole-payton-at-this-point",
+      "source_id": "news_sbn_phi",
+      "source": "Bleeding Green Nation (SB Nation)",
+      "teams": [
+        "PHI"
+      ],
+      "feed_description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! Starting Tanner McKee against the Houston Texans was not preferable but it was reasonable. The team had a tight turnaround from their Week 15 loss to the Seattle Seahawks to their Thursday game on Christmas Eve. They didn\u2019t have [\u2026]",
+      "categories": [
+        "Philadelphia Eagles News"
+      ],
+      "published_at": "2026-12-26T11:53:45+00:00",
+      "players": [
+        {
+          "id": "00-0038400",
+          "name": "Tanner McKee",
+          "team": "PHI",
+          "position": "QB"
+        },
+        {
+          "id": "00-0040891",
+          "name": "Cole Payton",
+          "team": "PHI",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "078b8f30cbb4cd4bd4a5",
+      "headline": "Bills WR DJ Moore Shows Tougness Coming Back From Injury With No. 1 Seed On Line",
+      "url": "https://www.si.com/nfl/bills/onsi/week-16-bills-wr-dj-moore-shows-tougness-coming-back-from-injury-with-no-1-seed-on-line",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "BUF"
+      ],
+      "feed_description": "Buffalo Bills wide receiver DJ Moore had to be helped off the field by trainers after suffering an apparent lower body injury in Week 16.",
+      "categories": [],
+      "published_at": "2026-12-26T11:00:02+00:00",
+      "players": [
+        {
+          "id": "00-0034827",
+          "name": "DJ Moore",
+          "team": "BUF",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "e289f1d37df667938e88",
       "headline": "Raiders' Christmas Day Injury Report has Messages from the Grinch and Santa",
@@ -3760,141 +3873,6 @@
       ],
       "published_at": "2026-12-23T21:46:08+00:00",
       "players": []
-    },
-    {
-      "id": "eed6325bb4b53b6e57b3",
-      "headline": "Chiefs-49ers Week 16 Wednesday injury report: Creed Humphrey misses practice",
-      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220288/chiefs-49ers-week-16-wednesday-injury-report-creed-humphrey-misses-practice",
-      "source_id": "news_sbn_kc",
-      "source": "Arrowhead Pride (SB Nation)",
-      "teams": [
-        "KC"
-      ],
-      "feed_description": "Each practice day this season, the Kansas City Chiefs release an official injury report ahead of the next game. In Week 16, the Chiefs host the San Francisco 49ers on Sunday afternoon. Here is the Chiefs\u2019 first official injury report of the week, courtesy of the team\u2019s official website: Chiefs 49ers According to Niners Nation, the [\u2026]",
-      "categories": [
-        "Kansas City Chiefs Injuries",
-        "Kansas City Chiefs News"
-      ],
-      "published_at": "2026-12-23T21:45:00+00:00",
-      "players": []
-    },
-    {
-      "id": "655d7a73870908c8ba4c",
-      "headline": "Eagles place Saquon Barkley, Joe Milton, and Byron Young on Injured Reserve",
-      "url": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
-      "source_id": "news_official_phi",
-      "source": "Philadelphia Eagles (official)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "The team has signed RB A.J. Dillon, OLB Keyshawn James-Newby and DT Zion Wilson to the active roster.",
-      "categories": [
-        "All News-archived",
-        "Team Roster Content",
-        "NFL.com Feature",
-        "2026 Week 16 vs. Texans",
-        "Saquon Barkley",
-        "Joe Milton III",
-        "Byron Young",
-        "Zion Wilson",
-        "AJ Dillon",
-        "Keyshawn James-Newby"
-      ],
-      "published_at": "2026-12-23T21:45:00+00:00",
-      "players": [
-        {
-          "id": "00-0034844",
-          "name": "Saquon Barkley",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "61683c529fefcf43f1ca",
-      "headline": "Patriots vs. Jets Wednesday injury report: TreVeyon Henderson among three non-participants",
-      "url": "https://www.patspulpit.com/new-england-patriots-news/148275/patriots-vs-jets-wednesday-injury-report-treveyon-henderson-drake-maye-reggie-gilliam-non-participants",
-      "source_id": "news_sbn_ne",
-      "source": "Pats Pulpit (SB Nation)",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots turned the page to the New York Jets without three. Quarterback Drake Maye, running back TreVeyon Henderson and fullback Reggie Gilliam stayed sidelined from Wednesday\u2019s walkthrough inside the WIN Waste Innovations Field House. Four others practiced in a limited capacity, including the reigning AFC Offensive Player of the Week. Here\u2019s the [\u2026]",
-      "categories": [
-        "New England Patriots Injuries",
-        "New England Patriots News"
-      ],
-      "published_at": "2026-12-23T21:43:06+00:00",
-      "players": [
-        {
-          "id": "00-0036187",
-          "name": "Reggie Gilliam",
-          "team": "NE",
-          "position": "RB"
-        },
-        {
-          "id": "00-0039851",
-          "name": "Drake Maye",
-          "team": "NE",
-          "position": "QB"
-        },
-        {
-          "id": "00-0040734",
-          "name": "TreVeyon Henderson",
-          "team": "NE",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "5cf55f4a8a06a4251317",
-      "headline": "Crushing Saquon Barkley News Headlines Eagles' Injury Report Before Week 16 TNF vs. Texans",
-      "url": "https://www.si.com/nfl/eagles/onsi/crushing-saquon-barkley-news-headlines-eagles-injury-report-before-week-16-tnf-texans-01maft5xmtf6",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Unfortunate news surrounding star RB Saquon Barkley headlines the Eagles' latest injury report as they prepare to face the Texans on Thursday Night Football.",
-      "categories": [],
-      "published_at": "2026-12-23T21:41:46+00:00",
-      "players": [
-        {
-          "id": "00-0034844",
-          "name": "Saquon Barkley",
-          "team": "PHI",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "89bf90a0deb6d0161133",
-      "headline": "News & Notes: Anthony Weaver Knows There Are 'Dawgs' in Ravens' Defense",
-      "url": "https://www.baltimoreravens.com/news/news-and-notes-anthony-weaver-ravens-defense-declan-doyle-rashod-bateman-roster-moves",
-      "source_id": "news_official_bal",
-      "source": "Baltimore Ravens (official)",
-      "teams": [
-        "BAL"
-      ],
-      "feed_description": "Declan Doyle reflects on his first season as an offensive play-caller. Doyle evaluates Rashod Bateman\u2019s season. The Ravens made two more roster moves Wednesday.",
-      "categories": [
-        "News & Notes",
-        "General",
-        "Ryan Mink",
-        "Clifton Brown",
-        "Anthony Weaver",
-        "inline-news",
-        "Homepage Latest Headlines"
-      ],
-      "published_at": "2026-12-23T21:39:27+00:00",
-      "players": [
-        {
-          "id": "00-0036550",
-          "name": "Rashod Bateman",
-          "team": "BAL",
-          "position": "WR"
-        }
-      ]
     }
   ]
 }
