@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:58:05.016701+00:00",
+  "updated_at": "2026-12-27T03:00:45.472996+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T01:42:49+00:00",
+      "latest_entry_at": "2026-12-27T02:49:26+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T00:44:29+00:00",
+      "latest_entry_at": "2026-12-27T02:41:05+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-27T00:38:55+00:00",
+      "latest_entry_at": "2026-12-27T01:54:00+00:00",
       "stale": false
     },
     {
@@ -198,7 +198,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-26T23:40:00+00:00",
+      "latest_entry_at": "2026-12-27T02:09:40+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-27T01:42:49+00:00",
+      "latest_entry_at": "2026-12-27T02:49:26+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T00:44:29+00:00",
+      "latest_entry_at": "2026-12-27T02:41:05+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T01:00:00+00:00",
+      "latest_entry_at": "2026-12-27T02:03:30+00:00",
       "stale": false
     },
     {
@@ -332,9 +332,9 @@
     {
       "source_id": "news_sbn_bal",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T22:16:12+00:00",
+      "latest_entry_at": "2026-12-27T02:18:06+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-27T01:20:00+00:00",
+      "latest_entry_at": "2026-12-27T01:48:28+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T22:46:50+00:00",
+      "latest_entry_at": "2026-12-27T02:07:48+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T22:48:00+00:00",
+      "latest_entry_at": "2026-12-27T02:00:00+00:00",
       "stale": false
     },
     {
@@ -556,6 +556,50 @@
   ],
   "items": [
     {
+      "id": "8db96b239edb3252b3cf",
+      "headline": "Tank Bowl Set: Chargers Injury Report for Gives Justin Herbert Fewer Options",
+      "url": "https://www.si.com/nfl/chargers/onsi/chargers-injury-report-gives-justin-herbert-fewer-options",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "LAC"
+      ],
+      "feed_description": "The Chargers are relatively healthy heading into Miami. See who is playing, the draft implications and scenarios for this battle of the two worst records.",
+      "categories": [],
+      "published_at": "2026-12-27T02:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0036355",
+          "name": "Justin Herbert",
+          "team": "LAC",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "18cc943e8dd26a3d659e",
+      "headline": "Plan is for Colts QB Anthony Richardson to remain starter against Browns next week",
+      "url": "https://www.stampedeblue.com/indianapolis-colts-news/131370/plan-is-for-colts-qb-anthony-richardson-to-remain-starter-against-browns-next-week",
+      "source_id": "news_sbn_ind",
+      "source": "Stampede Blue (SB Nation)",
+      "teams": [
+        "IND"
+      ],
+      "feed_description": "According to his head coach Shane Steichen, the plan is for Indianapolis Colts starting quarterback Anthony Richardson Sr. to remain the QB1 for next weekend\u2019s road game against the Cleveland Browns. Richardson Sr. had an awfully tough home showing against the Cincinnati Bengals, as he was plagued by throwing inaccuracy, a porous offensive line, and [\u2026]",
+      "categories": [
+        "Indianapolis Colts News"
+      ],
+      "published_at": "2026-12-27T01:48:28+00:00",
+      "players": [
+        {
+          "id": "00-0039164",
+          "name": "Anthony Richardson",
+          "team": "IND",
+          "position": "QB"
+        }
+      ]
+    },
+    {
       "id": "5a7e0bb68bf4c71b9703",
       "headline": "Colts sticking with Anthony Richardson Sr. as starting quarterback, who aims to bounce back after 'terrible' performance in Week 16 loss to Bengals",
       "url": "https://www.colts.com/news/colts-sticking-with-anthony-richardson-sr-as-starting-quarterback-who-aims-to-bounce-back-after-terrible-performance-in-week-16-loss-to-bengals",
@@ -569,7 +613,8 @@
         "Football",
         "Featured",
         "Featured News",
-        "Anthony Richardson"
+        "Anthony Richardson",
+        "Cincinnati Bengals at Indianapolis Colts (2026-REG-16)"
       ],
       "published_at": "2026-12-27T01:46:37+00:00",
       "players": [
@@ -3882,52 +3927,6 @@
           "name": "Tommy DeVito",
           "team": "NE",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "12027885f56044ccc406",
-      "headline": "Steelers QB Will Howard isn\u2019t worried about the future",
-      "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/180036/steelers-qb-will-howard-isnt-worried-about-the-future",
-      "source_id": "news_sbn_pit",
-      "source": "Behind the Steel Curtain (SB Nation)",
-      "teams": [
-        "PIT"
-      ],
-      "feed_description": "The Pittsburgh Steelers will be starting their third quarterback of the season when they take on the Carolina Panthers on Sunday in Will Howard. The 2025 sixth-round pick has never taken a regular-season NFL snap and enters a situation where his team is firmly in the mix for the AFC playoffs. Young quarterbacks often get [\u2026]",
-      "categories": [
-        "Pittsburgh Steelers News"
-      ],
-      "published_at": "2026-12-24T17:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0040203",
-          "name": "Will Howard",
-          "team": "PIT",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "270eae2695ab413fe54a",
-      "headline": "Browns RB Quinshon Judkins given NFLPA award in Week 16",
-      "url": "https://www.dawgsbynature.com/cleveland-browns-news/141797/browns-rb-quinshon-judkins-given-nflpa-award-in-week-16",
-      "source_id": "news_sbn_cle",
-      "source": "Dawgs By Nature (SB Nation)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "We are not sure who will start at running back for the Cleveland Browns in Week 16, but it looks like RB Quinshon Judkins is set to return from his concussion. Judkins has not had the kind of season expected of him, bouncing back from a serious injury that ended his rookie season. With backup [\u2026]",
-      "categories": [
-        "Cleveland Browns News"
-      ],
-      "published_at": "2026-12-24T16:18:10+00:00",
-      "players": [
-        {
-          "id": "00-0040784",
-          "name": "Quinshon Judkins",
-          "team": "CLE",
-          "position": "RB"
         }
       ]
     }
