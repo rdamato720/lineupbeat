@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:00:55.605850+00:00",
+  "updated_at": "2026-12-27T13:00:54.711535+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T11:00:02+00:00",
+      "latest_entry_at": "2026-12-27T12:40:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T05:41:04+00:00",
+      "latest_entry_at": "2026-12-27T13:00:00+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "ok": true,
       "eligible": 8,
       "error": "",
-      "latest_entry_at": "2026-12-26T18:45:05+00:00",
+      "latest_entry_at": "2026-12-27T12:04:15+00:00",
       "stale": false
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-26T20:50:17+00:00",
+      "latest_entry_at": "2026-12-27T12:00:05+00:00",
       "stale": false
     },
     {
@@ -246,7 +246,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T20:46:03+00:00",
+      "latest_entry_at": "2026-12-27T11:05:00+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T11:00:02+00:00",
+      "latest_entry_at": "2026-12-27T12:40:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-27T05:41:04+00:00",
+      "latest_entry_at": "2026-12-27T13:00:00+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T04:14:10+00:00",
+      "latest_entry_at": "2026-12-27T12:15:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T04:10:07+00:00",
+      "latest_entry_at": "2026-12-27T11:30:00+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T02:07:48+00:00",
+      "latest_entry_at": "2026-12-27T11:00:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T22:30:00+00:00",
+      "latest_entry_at": "2026-12-27T12:00:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-27T04:05:30+00:00",
+      "latest_entry_at": "2026-12-27T12:00:00+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-27T09:00:00+00:00",
+      "latest_entry_at": "2026-12-27T06:20:35+00:00",
       "stale": false
     },
     {
@@ -468,9 +468,9 @@
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-27T00:45:54+00:00",
+      "latest_entry_at": "2026-12-27T12:30:00+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-26T20:00:00+00:00",
+      "latest_entry_at": "2026-12-27T11:00:00+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,50 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-26T21:54:02+00:00",
+      "latest_entry_at": "2026-12-27T04:39:49+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "16013f1b8da6c255cf7d",
+      "headline": "\u2018It killed me back then\u2019 \u2013 Joe Burrow gets real about Bengals RB Samaje Perine after career-day against Colts",
+      "url": "https://atozsports.com/nfl/cincinnati-bengals-news/joe-burrow-gets-real-about-samaje-perine-after-career-day-against-colts/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "CIN"
+      ],
+      "feed_description": "Cincinnati Bengals running back Samaje Perine stepped in for an injured Chase Brown and delivered the best game of his career against the Indianapolis Colts. Joe Burrow had plenty to say about the veteran running back afterward, including a revealing quote about the past.",
+      "categories": [
+        "Cincinnati Bengals News",
+        "American Football",
+        "Cincinnati Bengals",
+        "Joe Burrow",
+        "Samaje Perine"
+      ],
+      "published_at": "2026-12-27T12:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0033526",
+          "name": "Samaje Perine",
+          "team": "CIN",
+          "position": "RB"
+        },
+        {
+          "id": "00-0036442",
+          "name": "Joe Burrow",
+          "team": "CIN",
+          "position": "QB"
+        },
+        {
+          "id": "00-0038597",
+          "name": "Chase Brown",
+          "team": "CIN",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "8db96b239edb3252b3cf",
       "headline": "Tank Bowl Set: Chargers Injury Report for Gives Justin Herbert Fewer Options",
@@ -3905,27 +3944,6 @@
           "id": "00-0034855",
           "name": "Baker Mayfield",
           "team": "TB",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "9660b0f8a9a4da078f42",
-      "headline": "Patriots QB Tommy DeVito Excited for Semi-Homecoming This Week",
-      "url": "https://www.si.com/nfl/patriots/onsi/patriots-qb-tommy-devito-excited-for-semi-homecoming-this-week",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots is rolling into his return to MetLife Stadium.",
-      "categories": [],
-      "published_at": "2026-12-24T17:10:12+00:00",
-      "players": [
-        {
-          "id": "00-0038476",
-          "name": "Tommy DeVito",
-          "team": "NE",
           "position": "QB"
         }
       ]
