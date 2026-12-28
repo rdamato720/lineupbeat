@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:00:49.625882+00:00",
+  "updated_at": "2026-12-28T07:25:50.776325+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T04:49:28+00:00",
+      "latest_entry_at": "2026-12-28T07:25:22+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T04:42:03+00:00",
+      "latest_entry_at": "2026-12-28T05:56:30+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T00:31:32+00:00",
+      "latest_entry_at": "2026-12-28T04:36:54+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-28T04:45:03+00:00",
+      "latest_entry_at": "2026-12-28T06:36:20+00:00",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-27T20:55:00+00:00",
+      "latest_entry_at": "2026-12-28T04:45:00+00:00",
       "stale": false
     },
     {
@@ -212,9 +212,9 @@
     {
       "source_id": "news_official_no",
       "ok": true,
-      "eligible": 5,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-27T23:23:35+00:00",
+      "latest_entry_at": "2026-12-28T04:00:00+00:00",
       "stale": false
     },
     {
@@ -246,7 +246,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-28T01:40:40+00:00",
+      "latest_entry_at": "2026-12-28T06:07:00+00:00",
       "stale": false
     },
     {
@@ -286,15 +286,15 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-28T04:49:28+00:00",
+      "latest_entry_at": "2026-12-28T07:25:22+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-28T04:42:03+00:00",
+      "latest_entry_at": "2026-12-28T05:56:30+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-28T00:02:34+00:00",
+      "latest_entry_at": "2026-12-28T04:37:04+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-27T22:08:51+00:00",
+      "latest_entry_at": "2026-12-28T03:18:34+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-28T03:30:00+00:00",
+      "latest_entry_at": "2026-12-28T05:30:00+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T04:38:16+00:00",
+      "latest_entry_at": "2026-12-28T06:00:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T00:26:50+00:00",
+      "latest_entry_at": "2026-12-28T01:25:22+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-27T21:20:43+00:00",
+      "latest_entry_at": "2026-12-28T04:03:59+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T02:26:53+00:00",
+      "latest_entry_at": "2026-12-27T21:12:35+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,32 @@
     }
   ],
   "items": [
+    {
+      "id": "b3c16ffa32867ee48995",
+      "headline": "Cowboys reveal CeeDee Lamb injury update after Jaguars loss that clouds his status for Week 17 game vs. Giants",
+      "url": "https://atozsports.com/nfl/dallas-cowboys-news/ceedee-lamb-injury-update-after-jaguars-loss/",
+      "source_id": "news_atoz_nfl",
+      "source": "A to Z Sports",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "The Dallas Cowboys are already eliminated from playoff contention. And the injury CeeDee Lamb suffered on the final drive against Jacksonville could matter more to fantasy managers than to Dallas itself.",
+      "categories": [
+        "Dallas Cowboys News",
+        "American Football",
+        "CeeDee Lamb",
+        "Dallas Cowboys"
+      ],
+      "published_at": "2026-12-28T05:26:58+00:00",
+      "players": [
+        {
+          "id": "00-0036358",
+          "name": "CeeDee Lamb",
+          "team": "DAL",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "8610ef869777c8ee10d1",
       "headline": "CeeDee Lamb Injury Update: Latest News on Cowboys WR's Status in Week 16 Game",
@@ -3978,20 +4004,6 @@
           "position": "RB"
         }
       ]
-    },
-    {
-      "id": "a65e8455c8bd1a78ce11",
-      "headline": "Bills' Final Week 16 Injury Report: Three Out, Hope for Greg Rousseau vs. Broncos",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-16-bills-final-three-out-hope-for-greg-rousseau-vs-broncos",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "The Buffalo Bills will be shorthanded along the defensive front when they visit the Denver Broncos for a Christmas kickoff, but will they have Greg Rousseau available?",
-      "categories": [],
-      "published_at": "2026-12-25T11:55:08+00:00",
-      "players": []
     }
   ]
 }
