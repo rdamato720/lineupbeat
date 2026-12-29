@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T05:01:01.207196+00:00",
+  "updated_at": "2026-12-29T09:34:02.355663+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T03:03:57+00:00",
+      "latest_entry_at": "2026-12-29T06:50:34+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T05:00:00+00:00",
+      "latest_entry_at": "2026-12-29T08:03:19+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T04:59:16+00:00",
+      "latest_entry_at": "2026-12-29T09:00:00+00:00",
       "stale": false
     },
     {
@@ -118,15 +118,15 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-29T04:48:20+00:00",
+      "latest_entry_at": "2026-12-29T06:45:50+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_gb",
-      "ok": false,
-      "eligible": 0,
-      "error": "feed_unavailable",
-      "latest_entry_at": null,
+      "ok": true,
+      "eligible": 4,
+      "error": "",
+      "latest_entry_at": "2026-12-28T22:43:28+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T04:40:00+00:00",
+      "latest_entry_at": "2026-12-29T06:54:00+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T05:00:00+00:00",
+      "latest_entry_at": "2026-12-29T08:03:19+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T04:59:16+00:00",
+      "latest_entry_at": "2026-12-29T09:00:00+00:00",
       "stale": false
     },
     {
@@ -310,7 +310,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T00:15:00+00:00",
+      "latest_entry_at": "2026-12-29T04:51:35+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T03:41:09+00:00",
+      "latest_entry_at": "2026-12-29T04:51:43+00:00",
       "stale": false
     },
     {
@@ -436,9 +436,9 @@
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T04:20:26+00:00",
+      "latest_entry_at": "2026-12-29T09:00:00+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T04:22:31+00:00",
+      "latest_entry_at": "2026-12-29T05:05:14+00:00",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T03:29:27+00:00",
+      "latest_entry_at": "2026-12-29T00:15:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T23:56:52+00:00",
+      "latest_entry_at": "2026-12-29T08:35:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,57 @@
     }
   ],
   "items": [
+    {
+      "id": "0f03e5831d0b85da5ea8",
+      "headline": "J.J. McCarthy injury: Giants \u2018don\u2019t know\u2019 severity of QB\u2019s hand injury",
+      "url": "https://www.bigblueview.com/new-york-giants-injuries/185822/j-j-mccarthy-injury-giants-dont-know-severity-of-qbs-hand-injury",
+      "source_id": "news_sbn_nyg",
+      "source": "Big Blue View (SB Nation)",
+      "teams": [
+        "NYG"
+      ],
+      "feed_description": "The New York Giants may have lost more than just a game when they fell 17-10 to the Detroit Lions on Monday Night Football. They might have lost their starting quarterback as well. McCarthy injured his throwing hand when it hit a defenders helmet on a deep pass attempt to Malik Nabers late in the [\u2026]",
+      "categories": [
+        "New York Giants injuries",
+        "New York Giants News"
+      ],
+      "published_at": "2026-12-29T05:32:11+00:00",
+      "players": [
+        {
+          "id": "00-0039337",
+          "name": "Malik Nabers",
+          "team": "NYG",
+          "position": "WR"
+        }
+      ]
+    },
+    {
+      "id": "eace71d10d751c218f56",
+      "headline": "Lions Injury Updates: Branch, Gibbs, Hubbard",
+      "url": "https://www.si.com/nfl/lions/onsi/lions-injury-updates-branch-gibbs-hubbard-01maznp52ngj",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "DET"
+      ],
+      "feed_description": "Detroit Lions Dan Campbell gives injury updates on Brian Branch, Jahmyr Gibbs, explains Isaac TeSlaa absence.",
+      "categories": [],
+      "published_at": "2026-12-29T05:10:05+00:00",
+      "players": [
+        {
+          "id": "00-0039139",
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "position": "RB"
+        },
+        {
+          "id": "00-0040669",
+          "name": "Isaac TeSlaa",
+          "team": "DET",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "aaaefba12d17e4a7af35",
       "headline": "News & Notes: Jesse Minter Says Lamar Jackson Won't Play Again This Season",
@@ -4041,56 +4092,6 @@
           "id": "00-0039851",
           "name": "Drake Maye",
           "team": "NE",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "59d43a49c2065252bb32",
-      "headline": "Isaiah Williams Just Reminded Jets Exactly Why He Deserves to Return in 2027 Offseason",
-      "url": "https://www.si.com/nfl/jets/onsi/isaiah-williams-reminded-jets-exactly-why-deserves-return-2027-offseason-01maj3nrm4e9",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYJ"
-      ],
-      "feed_description": "Isaiah Williams's most recent performance may have been enough to sway the Jets towards a potential 2027 return.",
-      "categories": [],
-      "published_at": "2026-12-26T12:00:00+00:00",
-      "players": [
-        {
-          "id": "00-0039451",
-          "name": "Isaiah Williams",
-          "team": "NYJ",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "e706e69e6e36c8173ca9",
-      "headline": "Eagles News: No reason not to play Cole Payton at this point",
-      "url": "https://www.bleedinggreennation.com/news/195282/eagles-news-no-reason-not-to-play-cole-payton-at-this-point",
-      "source_id": "news_sbn_phi",
-      "source": "Bleeding Green Nation (SB Nation)",
-      "teams": [
-        "PHI"
-      ],
-      "feed_description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! Starting Tanner McKee against the Houston Texans was not preferable but it was reasonable. The team had a tight turnaround from their Week 15 loss to the Seattle Seahawks to their Thursday game on Christmas Eve. They didn\u2019t have [\u2026]",
-      "categories": [
-        "Philadelphia Eagles News"
-      ],
-      "published_at": "2026-12-26T11:53:45+00:00",
-      "players": [
-        {
-          "id": "00-0038400",
-          "name": "Tanner McKee",
-          "team": "PHI",
-          "position": "QB"
-        },
-        {
-          "id": "00-0040891",
-          "name": "Cole Payton",
-          "team": "PHI",
           "position": "QB"
         }
       ]
