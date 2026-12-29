@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T03:01:06.498990+00:00",
+  "updated_at": "2026-12-29T05:01:01.207196+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T01:10:40+00:00",
+      "latest_entry_at": "2026-12-29T03:03:57+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T02:54:23+00:00",
+      "latest_entry_at": "2026-12-29T05:00:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T01:45:00+00:00",
+      "latest_entry_at": "2026-12-29T04:59:16+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T01:01:15+00:00",
+      "latest_entry_at": "2026-12-29T03:43:19+00:00",
       "stale": false
     },
     {
@@ -86,7 +86,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-28T15:01:00+00:00",
+      "latest_entry_at": "2026-12-29T04:23:00+00:00",
       "stale": false
     },
     {
@@ -118,15 +118,15 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-28T23:55:44+00:00",
+      "latest_entry_at": "2026-12-29T04:48:20+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_gb",
-      "ok": true,
-      "eligible": 4,
-      "error": "",
-      "latest_entry_at": "2026-12-28T22:43:28+00:00",
+      "ok": false,
+      "eligible": 0,
+      "error": "feed_unavailable",
+      "latest_entry_at": null,
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T01:15:00+00:00",
+      "latest_entry_at": "2026-12-29T04:40:00+00:00",
       "stale": false
     },
     {
@@ -284,17 +284,17 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T02:54:23+00:00",
+      "latest_entry_at": "2026-12-29T05:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_atoz_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T01:45:00+00:00",
+      "latest_entry_at": "2026-12-29T04:59:16+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-28T22:54:00+00:00",
+      "latest_entry_at": "2026-12-29T03:41:09+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T22:00:00+00:00",
+      "latest_entry_at": "2026-12-29T01:00:00+00:00",
       "stale": false
     },
     {
@@ -438,7 +438,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T02:01:57+00:00",
+      "latest_entry_at": "2026-12-29T04:20:26+00:00",
       "stale": false
     },
     {
@@ -454,15 +454,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T02:45:00+00:00",
+      "latest_entry_at": "2026-12-29T04:22:31+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_chi",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-28T20:27:18+00:00",
+      "latest_entry_at": "2026-12-29T04:35:29+00:00",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T01:00:00+00:00",
+      "latest_entry_at": "2026-12-29T03:29:27+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T19:00:00+00:00",
+      "latest_entry_at": "2026-12-29T04:34:27+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T00:26:26+00:00",
+      "latest_entry_at": "2026-12-29T04:40:07+00:00",
       "stale": false
     },
     {
@@ -550,7 +550,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T00:45:00+00:00",
+      "latest_entry_at": "2026-12-29T04:52:24+00:00",
       "stale": false
     }
   ],
@@ -658,6 +658,30 @@
       ],
       "published_at": "2026-12-29T00:06:00+00:00",
       "players": []
+    },
+    {
+      "id": "c25d36b89da9d36678c5",
+      "headline": "Report: Zaire Franklin won\u2019t be suspended for purposely injuring Kyle Monangai",
+      "url": "https://www.windycitygridiron.com/chicago-bears-injuries/130911/zaire-franklin-not-expected-to-be-suspended-for-purposely-injuring-kyle-monangai-chicago-bears-green-bay-packers",
+      "source_id": "news_sbn_chi",
+      "source": "Windy City Gridiron (SB Nation)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "According to a report by ESPN\u2019s Adam Schefter, the NFL determined it\u2019s okay to grab a player after the play and wrench his knee, and it\u2019ll just cost him some money. \u201cPackers LB Zaire Franklin is not expected to be suspended for twisting Bears RB Kyle Monangai\u2019s knee, but he is expected to be fined, [\u2026]",
+      "categories": [
+        "Chicago Bears Injuries",
+        "General"
+      ],
+      "published_at": "2026-12-29T00:05:30+00:00",
+      "players": [
+        {
+          "id": "00-0040236",
+          "name": "Kyle Monangai",
+          "team": "CHI",
+          "position": "RB"
+        }
+      ]
     },
     {
       "id": "6735fac98788fdcf250c",
@@ -4068,27 +4092,6 @@
           "name": "Cole Payton",
           "team": "PHI",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "078b8f30cbb4cd4bd4a5",
-      "headline": "Bills WR DJ Moore Shows Tougness Coming Back From Injury With No. 1 Seed On Line",
-      "url": "https://www.si.com/nfl/bills/onsi/week-16-bills-wr-dj-moore-shows-tougness-coming-back-from-injury-with-no-1-seed-on-line",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "BUF"
-      ],
-      "feed_description": "Buffalo Bills wide receiver DJ Moore had to be helped off the field by trainers after suffering an apparent lower body injury in Week 16.",
-      "categories": [],
-      "published_at": "2026-12-26T11:00:02+00:00",
-      "players": [
-        {
-          "id": "00-0034827",
-          "name": "DJ Moore",
-          "team": "BUF",
-          "position": "WR"
         }
       ]
     }
