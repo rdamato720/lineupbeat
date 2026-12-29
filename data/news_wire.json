@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:51:05.711586+00:00",
+  "updated_at": "2026-12-29T23:00:54.718661+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T22:37:00+00:00",
+      "latest_entry_at": "2026-12-29T22:55:03+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T22:40:15+00:00",
+      "latest_entry_at": "2026-12-29T22:59:30+00:00",
       "stale": false
     },
     {
@@ -108,7 +108,7 @@
     {
       "source_id": "news_official_den",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2026-12-29T21:34:36+00:00",
       "stale": false
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-29T22:37:00+00:00",
+      "latest_entry_at": "2026-12-29T22:55:03+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T22:40:15+00:00",
+      "latest_entry_at": "2026-12-29T22:59:30+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T20:09:10+00:00",
+      "latest_entry_at": "2026-12-29T16:30:00+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T19:00:00+00:00",
+      "latest_entry_at": "2026-12-29T18:00:00+00:00",
       "stale": false
     },
     {
@@ -372,9 +372,9 @@
     {
       "source_id": "news_sbn_ind",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-28T00:40:12+00:00",
+      "latest_entry_at": "2026-12-29T13:00:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T21:04:36+00:00",
+      "latest_entry_at": "2026-12-28T17:00:00+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T21:43:51+00:00",
+      "latest_entry_at": "2026-12-29T12:00:00+00:00",
       "stale": false
     },
     {
@@ -446,7 +446,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T19:09:02+00:00",
+      "latest_entry_at": "2026-12-29T22:43:38+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T18:16:05+00:00",
+      "latest_entry_at": "2026-12-29T23:00:00+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-29T20:45:00+00:00",
+      "latest_entry_at": "2026-12-29T23:00:00+00:00",
       "stale": false
     },
     {
@@ -478,7 +478,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T22:44:06+00:00",
+      "latest_entry_at": "2026-12-29T15:36:53+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T22:38:08+00:00",
+      "latest_entry_at": "2026-12-29T22:23:43+00:00",
       "stale": false
     },
     {
@@ -532,9 +532,9 @@
     {
       "source_id": "news_sbn_lar",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T21:37:20+00:00",
+      "latest_entry_at": "2026-12-29T17:05:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,29 @@
     }
   ],
   "items": [
+    {
+      "id": "8ab788c2cb54c5eaa565",
+      "headline": "Bears\u2019 Kyle Monangai will miss some time; Ben Johnson \u2018not happy\u2019",
+      "url": "https://www.windycitygridiron.com/chicago-bears-injuries/130996/bears-kyle-monangai-will-miss-some-time-ben-johnson-not-happy-zaire-franklin-dirty-player",
+      "source_id": "news_sbn_chi",
+      "source": "Windy City Gridiron (SB Nation)",
+      "teams": [
+        "CHI"
+      ],
+      "feed_description": "Chicago Bears head coach Ben Johnson met with the media today and provided an update on a few of his injured players. Running back Kyle Monangai, who had his knee twisted after being tackled by Green Bay Packers Zaire Franklin, is going to miss some time. Right guard Jonah Jackson, who left the Packers game [\u2026]",
+      "categories": [
+        "Chicago Bears Injuries"
+      ],
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0040236",
+          "name": "Kyle Monangai",
+          "team": "CHI",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "c970de3a917393c8d1c8",
       "headline": "Bears' Ben Johnson Expresses Frustration Over Zaire Franklin's Dirty Play on Kyle Monangai",
@@ -4065,23 +4088,6 @@
           "position": "WR"
         }
       ]
-    },
-    {
-      "id": "61fc7d57685741296e4e",
-      "headline": "Lions vs. Giants injury report: Dec. 26",
-      "url": "https://www.detroitlions.com/news/lions-vs-giants-injury-report-dec-26-stbrown-miller-cochran",
-      "source_id": "news_official_det",
-      "source": "Detroit Lions (official)",
-      "teams": [
-        "DET"
-      ],
-      "feed_description": "Lions vs. Giants injury report and game designations for Saturday, December 26.",
-      "categories": [
-        "NEWS - Injury Report",
-        "Homepage - Centerpiece Package"
-      ],
-      "published_at": "2026-12-26T20:45:29+00:00",
-      "players": []
     }
   ]
 }
