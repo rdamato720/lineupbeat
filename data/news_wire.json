@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:34:02.355663+00:00",
+  "updated_at": "2026-12-29T11:00:56.980998+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T08:03:19+00:00",
+      "latest_entry_at": "2026-12-29T11:00:15+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T09:00:00+00:00",
+      "latest_entry_at": "2026-12-29T11:00:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T08:03:19+00:00",
+      "latest_entry_at": "2026-12-29T11:00:15+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-29T09:00:00+00:00",
+      "latest_entry_at": "2026-12-29T11:00:00+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-28T21:40:57+00:00",
+      "latest_entry_at": "2026-12-29T11:00:00+00:00",
       "stale": false
     },
     {
@@ -468,9 +468,9 @@
     {
       "source_id": "news_sbn_det",
       "ok": true,
-      "eligible": 2,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-29T00:15:00+00:00",
+      "latest_entry_at": "2026-12-29T06:37:26+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-29T04:40:07+00:00",
+      "latest_entry_at": "2026-12-29T10:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,30 @@
     }
   ],
   "items": [
+    {
+      "id": "627e841b0e5ce80b66ec",
+      "headline": "Dan Campbell provides injury updates on Jahmyr Gibbs, Brian Branch",
+      "url": "https://www.prideofdetroit.com/detroit-lions-news/187143/dan-campbell-provides-injury-updates-jahmyr-gibbs-brian-branch",
+      "source_id": "news_sbn_det",
+      "source": "Pride Of Detroit (SB Nation)",
+      "teams": [
+        "DET"
+      ],
+      "feed_description": "The Detroit Lions went through another round of injuries in their 17-10 win over the New York Giants on Monday night. Let\u2019s break down the latest news from the two biggest injuries of the night. Brian Branch in concussion protocol, getting tests Lions safety Brian Branch suffered an injury on the final play of the [\u2026]",
+      "categories": [
+        "Detroit Lions Injuries",
+        "Detroit Lions News"
+      ],
+      "published_at": "2026-12-29T06:37:26+00:00",
+      "players": [
+        {
+          "id": "00-0039139",
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "0f03e5831d0b85da5ea8",
       "headline": "J.J. McCarthy injury: Giants \u2018don\u2019t know\u2019 severity of QB\u2019s hand injury",
@@ -4072,27 +4096,6 @@
           "name": "Kyle Monangai",
           "team": "CHI",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "d762cb1c5b3f3a01da7e",
-      "headline": "Patriots Get Positive Drake Maye Recovery Timeline Update",
-      "url": "https://www.si.com/nfl/patriots/onsi/patriots-get-positive-drake-maye-recovery-timeline-update",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NE"
-      ],
-      "feed_description": "The New England Patriots quarterback could return to practice soon.",
-      "categories": [],
-      "published_at": "2026-12-26T12:00:03+00:00",
-      "players": [
-        {
-          "id": "00-0039851",
-          "name": "Drake Maye",
-          "team": "NE",
-          "position": "QB"
         }
       ]
     }
