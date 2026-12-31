@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T05:01:02.848983+00:00",
+  "updated_at": "2026-12-31T06:19:13.442807+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-31T02:47:46+00:00",
+      "latest_entry_at": "2026-12-31T04:43:43+00:00",
       "stale": false
     },
     {
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-31T04:39:01+00:00",
+      "latest_entry_at": "2026-12-31T05:56:19+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-30T23:19:01+00:00",
+      "latest_entry_at": "2026-12-31T04:44:16+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2026-12-31T03:00:33+00:00",
+      "latest_entry_at": "2026-12-31T05:00:00+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-31T04:39:01+00:00",
+      "latest_entry_at": "2026-12-31T05:56:19+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-30T22:12:06+00:00",
+      "latest_entry_at": "2026-12-31T03:14:33+00:00",
       "stale": false
     },
     {
@@ -380,9 +380,9 @@
     {
       "source_id": "news_sbn_jax",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-30T12:00:00+00:00",
+      "latest_entry_at": "2026-12-30T15:27:47+00:00",
       "stale": false
     },
     {
@@ -404,17 +404,17 @@
     {
       "source_id": "news_sbn_kc",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-30T23:00:00+00:00",
+      "latest_entry_at": "2026-12-31T04:00:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_lv",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-30T22:36:00+00:00",
+      "latest_entry_at": "2026-12-31T03:24:05+00:00",
       "stale": false
     },
     {
@@ -430,7 +430,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-30T21:43:29+00:00",
+      "latest_entry_at": "2026-12-31T03:12:43+00:00",
       "stale": false
     },
     {
@@ -452,9 +452,9 @@
     {
       "source_id": "news_sbn_was",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-31T03:22:49+00:00",
+      "latest_entry_at": "2026-12-31T05:00:00+00:00",
       "stale": false
     },
     {
@@ -508,9 +508,9 @@
     {
       "source_id": "news_sbn_no",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-30T22:01:05+00:00",
+      "latest_entry_at": "2026-12-30T22:13:48+00:00",
       "stale": false
     },
     {
@@ -550,7 +550,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-31T01:04:40+00:00",
+      "latest_entry_at": "2026-12-31T03:18:08+00:00",
       "stale": false
     }
   ],
@@ -607,6 +607,42 @@
           "id": "00-0038134",
           "name": "Kenneth Walker III",
           "team": "KC",
+          "position": "RB"
+        }
+      ]
+    },
+    {
+      "id": "0f56c35f3c12793a7822",
+      "headline": "Brock Bowers, 5 Las Vegas Raiders make 2027 Pro Bowl",
+      "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150630/las-vegas-raiders-2027-pro-bowl-roster-brock-bowers-maxx-crosby-connor-heyward-aj-cole-dylan-laube",
+      "source_id": "news_sbn_lv",
+      "source": "Silver And Black Pride (SB Nation)",
+      "teams": [
+        "LV"
+      ],
+      "feed_description": "The NFL announced the 2027 Pro Bowl roster, and five Las Vegas Raiders earned a bid as a top player at their respective position in the AFC: tight end Brock Bowers, fullback Connor Heyward, defensive end Maxx Crosby, punter AJ Cole and returner Dylan Laube. This is the most representatives the Raiders have had since [\u2026]",
+      "categories": [
+        "Las Vegas Raiders News",
+        "Las Vegas Raiders Roster"
+      ],
+      "published_at": "2026-12-31T03:24:05+00:00",
+      "players": [
+        {
+          "id": "00-0037304",
+          "name": "Connor Heyward",
+          "team": "LV",
+          "position": "TE"
+        },
+        {
+          "id": "00-0039338",
+          "name": "Brock Bowers",
+          "team": "LV",
+          "position": "TE"
+        },
+        {
+          "id": "00-0039407",
+          "name": "Dylan Laube",
+          "team": "LV",
           "position": "RB"
         }
       ]
@@ -4072,42 +4108,6 @@
           "name": "Jeremiyah Love",
           "team": "ARI",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "3270b189691abbe7ed5a",
-      "headline": "Injury Updates: Sean McVay says 'less likely than likely' Davante Adams will be available for Week 17 at Bucs",
-      "url": "https://www.therams.com/news/injury-updates-sean-mcvay-says-less-likely-than-likely-davante-adams-will-be-available-for-week-17-at-bucs",
-      "source_id": "news_official_lar",
-      "source": "Los Angeles Rams (official)",
-      "teams": [
-        "LAR"
-      ],
-      "feed_description": "Rams head coach Sean McVay discusses the latest on wide receiver Davante Adams' status heading into Week 17 as Adams enters the second week of his 21-day practice window, as well as injury updates on tight end Colby Parkinson, cornerback Emmanuel Forbes Jr., outside linebacker Myles Garrett, inside linebacker Nate Landman and offensive lineman David Quessenberry.",
-      "categories": [
-        "Football",
-        "Injury Update",
-        "Los Angeles Rams at Tampa Bay Buccaneers (2026-REG-17)",
-        "Davante Adams",
-        "Colby Parkinson",
-        "Myles Garrett",
-        "Nate Landman",
-        "David Quessenberry"
-      ],
-      "published_at": "2026-12-28T18:18:32+00:00",
-      "players": [
-        {
-          "id": "00-0031381",
-          "name": "Davante Adams",
-          "team": "LAR",
-          "position": "WR"
-        },
-        {
-          "id": "00-0036244",
-          "name": "Colby Parkinson",
-          "team": "LAR",
-          "position": "TE"
         }
       ]
     }
