@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:45:32.864848+00:00",
+  "updated_at": "2027-01-01T11:01:12.632676+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T09:00:00+00:00",
+      "latest_entry_at": "2027-01-01T11:00:03+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T03:52:39+00:00",
+      "latest_entry_at": "2027-01-01T10:00:00+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:48:14+00:00",
+      "latest_entry_at": "2027-01-01T10:00:00+00:00",
       "stale": false
     },
     {
@@ -94,7 +94,7 @@
       "ok": true,
       "eligible": 5,
       "error": "",
-      "latest_entry_at": "2027-01-01T07:34:11+00:00",
+      "latest_entry_at": "2027-01-01T09:50:49+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2027-01-01T09:00:00+00:00",
+      "latest_entry_at": "2027-01-01T11:00:03+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T03:52:39+00:00",
+      "latest_entry_at": "2027-01-01T10:00:00+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:45:43+00:00",
+      "latest_entry_at": "2027-01-01T10:00:00+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:49:01+00:00",
+      "latest_entry_at": "2027-01-01T07:57:00+00:00",
       "stale": false
     },
     {
@@ -540,9 +540,9 @@
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 3,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-31T23:20:56+00:00",
+      "latest_entry_at": "2027-01-01T10:18:04+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,51 @@
     }
   ],
   "items": [
+    {
+      "id": "d32af9d4d0d4f7b0489e",
+      "headline": "Seahawks Could Expose Troubling Panthers Weakness at Worst Possible Time",
+      "url": "https://www.si.com/nfl/panthers/onsi/seahawks-could-expose-troubling-panthers-weakness-worst-possible-time",
+      "source_id": "news_si_nfl",
+      "source": "Sports Illustrated",
+      "teams": [
+        "CAR"
+      ],
+      "feed_description": "The Panthers face a difficult matchup against Seattle's disruptive pass rush, and Damien Lewis' injury could create another problem for Bryce Young.",
+      "categories": [],
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0039150",
+          "name": "Bryce Young",
+          "team": "CAR",
+          "position": "QB"
+        }
+      ]
+    },
+    {
+      "id": "b698f7dd1b15ff49880f",
+      "headline": "49ers News: Prayers up to Christian McCaffrey",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-news/168023/49ers-news-eagles-cmc-kidney-new-years-day",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles\u201cThose sources told Rapoport that McCaffrey is still getting tests done, and more information is coming. As of Thursday afternoon, the Niners offered no further details on the extent of McCaffrey\u2019s kidney issue.\u201d Christian McCaffrey misses practice with \u2018kidney issue\u2019; a defensive starter pops up [\u2026]",
+      "categories": [
+        "Golden Nuggets: San Francisco 49ers daily news roundup",
+        "San Francisco 49ers News"
+      ],
+      "published_at": "2027-01-01T10:18:04+00:00",
+      "players": [
+        {
+          "id": "00-0033280",
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "bcdceecaa411eab63c20",
       "headline": "Falcons vs. Saints injury report: Bijan Robinson, Drake London log full practices",
@@ -3993,64 +4038,6 @@
       ],
       "published_at": "2026-12-30T19:45:00+00:00",
       "players": []
-    },
-    {
-      "id": "ac49e1c06d2a646be534",
-      "headline": "De\u2019Zhaun Stribling\u2019s chances of playing this week are \u2018pretty unrealistic\u2019",
-      "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167977/dezhaun-striblings-chances-of-playing-this-week-are-pretty-unrealistic",
-      "source_id": "news_sbn_sf",
-      "source": "Niners Nation (SB Nation)",
-      "teams": [
-        "SF"
-      ],
-      "feed_description": "San Francisco 49ers head coach Kyle Shanahan provided Wednesday\u2019s injury report. The following players will not practice: S Ji\u2019Ayir Brown (groin)EDGE Romello Height (knee)EDGE Mykel Williams (concussion)RG Dominick Puni (knee)LB Dre Greenlaw (neck/vet day)LB Fred Warner (ankle/vet day)WR Mike Evans (Achilles)WR Deebo Samuel (shoulder) When asked whether Puni, Evans, or Samuel would practice this week, [\u2026]",
-      "categories": [
-        "San Francisco 49ers Injuries"
-      ],
-      "published_at": "2026-12-30T19:42:39+00:00",
-      "players": [
-        {
-          "id": "00-0031408",
-          "name": "Mike Evans",
-          "team": "SF",
-          "position": "WR"
-        },
-        {
-          "id": "00-0041035",
-          "name": "De'Zhaun Stribling",
-          "team": "SF",
-          "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "6c383efff7c095db2186",
-      "headline": "Browns HC Todd Monken: \u2018We\u2019re not playing down to anybody\u2019",
-      "url": "https://www.dawgsbynature.com/cleveland-browns-news/142437/browns-hc-todd-monken-not-playing-down-to-anybody",
-      "source_id": "news_sbn_cle",
-      "source": "Dawgs By Nature (SB Nation)",
-      "teams": [
-        "CLE"
-      ],
-      "feed_description": "The Cleveland Browns entered the 2026 season facing several questions. How would the defense adjust to new defensive coordinator Mike Rutenberg? How long would it take the offensive line\u2019s five new starters to find a rhythm? Could rookie wide receivers KC Concepcion and Denzel Boston fix a major roster hole? What could everyone expect from [\u2026]",
-      "categories": [
-        "Cleveland Browns News"
-      ],
-      "published_at": "2026-12-30T19:33:17+00:00",
-      "players": [
-        {
-          "id": "00-0041037",
-          "name": "Denzel Boston",
-          "team": "CLE",
-          "position": "WR"
-        },
-        {
-          "id": "00-0041547",
-          "name": "K.C. Concepcion",
-          "team": "CLE",
-          "position": "WR"
-        }
-      ]
     }
   ]
 }
