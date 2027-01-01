@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:09:37.700775+00:00",
+  "updated_at": "2027-01-01T03:00:38.526285+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:53:02+00:00",
+      "latest_entry_at": "2027-01-01T02:39:05+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T00:39:07+00:00",
+      "latest_entry_at": "2027-01-01T01:48:14+00:00",
       "stale": false
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T00:02:20+00:00",
+      "latest_entry_at": "2027-01-01T02:33:10+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 5,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:53:02+00:00",
+      "latest_entry_at": "2027-01-01T02:39:05+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:00:00+00:00",
+      "latest_entry_at": "2026-12-31T22:11:32+00:00",
       "stale": false
     },
     {
@@ -310,15 +310,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:32:41+00:00",
+      "latest_entry_at": "2026-12-31T17:30:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_ne",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:45:43+00:00",
+      "latest_entry_at": "2026-12-31T16:18:08+00:00",
       "stale": false
     },
     {
@@ -350,7 +350,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-31T22:44:19+00:00",
+      "latest_entry_at": "2026-12-31T13:19:58+00:00",
       "stale": false
     },
     {
@@ -484,17 +484,17 @@
     {
       "source_id": "news_sbn_min",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T01:49:01+00:00",
+      "latest_entry_at": "2026-12-31T23:24:42+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_atl",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-31T20:19:37+00:00",
+      "latest_entry_at": "2027-01-01T02:54:52+00:00",
       "stale": false
     },
     {
@@ -540,9 +540,9 @@
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-31T23:20:56+00:00",
+      "latest_entry_at": "2026-12-31T19:41:39+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,36 @@
     }
   ],
   "items": [
+    {
+      "id": "bcdceecaa411eab63c20",
+      "headline": "Falcons vs. Saints injury report: Bijan Robinson, Drake London log full practices",
+      "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/100113/falcons-vs-saints-injury-report-thursday-drake-london-bijan-robinson-status",
+      "source_id": "news_sbn_atl",
+      "source": "The Falcoholic (SB Nation)",
+      "teams": [
+        "ATL"
+      ],
+      "feed_description": "Happy New Year, Falcoholics! As we enter a new year, we hope that the Falcons will also turn a corner, as on Thursday they were involved in some very embarrassing news on former first-round pick James Pearce Jr., which you can read about that here. With that, we re-focus ourselves on the rest of the [\u2026]",
+      "categories": [
+        "Atlanta Falcons game information",
+        "Atlanta Falcons injuries"
+      ],
+      "published_at": "2027-01-01T02:54:52+00:00",
+      "players": [
+        {
+          "id": "00-0037238",
+          "name": "Drake London",
+          "team": "ATL",
+          "position": "WR"
+        },
+        {
+          "id": "00-0038542",
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "3eb1d04a1aa3daf98a17",
       "headline": "Vikings Waive QB Carson Wentz",
@@ -4019,27 +4049,6 @@
           "name": "K.C. Concepcion",
           "team": "CLE",
           "position": "WR"
-        }
-      ]
-    },
-    {
-      "id": "3622f908e215b145fc0a",
-      "headline": "Giants vs. Cowboys: 4 Storylines With the NFC East Within Reach",
-      "url": "https://www.si.com/nfl/giants/onsi/giants-cowboys-week-17-storylines-01mb421hdg4b",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "NYG"
-      ],
-      "feed_description": "From Jameis Winston's return to a lengthy injury list and the search for a third quarterback, here's what we're watching as the Giants prepare for Dallas.",
-      "categories": [],
-      "published_at": "2026-12-30T19:01:11+00:00",
-      "players": [
-        {
-          "id": "00-0031503",
-          "name": "Jameis Winston",
-          "team": "NYG",
-          "position": "QB"
         }
       ]
     }
