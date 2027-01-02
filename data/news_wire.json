@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:00:58.669772+00:00",
+  "updated_at": "2027-01-02T10:51:16.123210+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -14,7 +14,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-02T04:41:52+00:00",
+      "latest_entry_at": "2027-01-02T10:16:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-02T02:15:00+00:00",
+      "latest_entry_at": "2027-01-02T05:07:50+00:00",
       "stale": false
     },
     {
@@ -38,7 +38,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-02T03:33:39+00:00",
+      "latest_entry_at": "2027-01-02T10:00:00+00:00",
       "stale": false
     },
     {
@@ -286,7 +286,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-02T04:41:52+00:00",
+      "latest_entry_at": "2027-01-02T10:16:00+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-02T02:15:00+00:00",
+      "latest_entry_at": "2027-01-02T05:07:50+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-31T16:18:08+00:00",
+      "latest_entry_at": "2027-01-01T22:02:29+00:00",
       "stale": false
     },
     {
@@ -326,7 +326,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T14:00:00+00:00",
+      "latest_entry_at": "2027-01-01T12:00:00+00:00",
       "stale": false
     },
     {
@@ -436,9 +436,9 @@
     {
       "source_id": "news_sbn_nyg",
       "ok": true,
-      "eligible": 0,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T16:00:00+00:00",
+      "latest_entry_at": "2027-01-01T21:55:53+00:00",
       "stale": false
     },
     {
@@ -470,7 +470,7 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2026-12-31T22:22:18+00:00",
+      "latest_entry_at": "2027-01-01T22:49:37+00:00",
       "stale": false
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T23:46:00+00:00",
+      "latest_entry_at": "2027-01-02T05:35:16+00:00",
       "stale": false
     },
     {
@@ -534,15 +534,15 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T21:02:00+00:00",
+      "latest_entry_at": "2027-01-01T19:03:00+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_sf",
       "ok": true,
-      "eligible": 4,
+      "eligible": 5,
       "error": "",
-      "latest_entry_at": "2027-01-01T22:06:51+00:00",
+      "latest_entry_at": "2027-01-02T10:00:00+00:00",
       "stale": false
     },
     {
@@ -555,6 +555,36 @@
     }
   ],
   "items": [
+    {
+      "id": "9afb1f6c192d88ca8b91",
+      "headline": "49ers News: Happy new year to Kaelon Black",
+      "url": "https://www.ninersnation.com/san-francisco-49ers-news/168037/49ers-news-eagles-kaelon-block-nfc-one-seed-stribling-mccaffrey-kidney",
+      "source_id": "news_sbn_sf",
+      "source": "Niners Nation (SB Nation)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "Christian McCaffrey\u2019s kidney injury is believed to be a \u2018shorter-term issue\u2019\u201cThe team is \u201cassuming\u201d McCaffrey suffered his kidney injury at some point last week against the Chiefs, \u201cbut we don\u2019t know when.\u201d McCaffrey\u2019s kidney is not lacerated and, according to Shanahan, isn\u2019t serious enough for McCaffrey to land on the injured reserve. \u201cIt\u2019s week-to-week right [\u2026]",
+      "categories": [
+        "Golden Nuggets: San Francisco 49ers daily news roundup",
+        "San Francisco 49ers News"
+      ],
+      "published_at": "2027-01-02T10:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0033280",
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "position": "RB"
+        },
+        {
+          "id": "00-0041052",
+          "name": "Kaelon Black",
+          "team": "SF",
+          "position": "RB"
+        }
+      ]
+    },
     {
       "id": "dc0dbcd9b84c0820712d",
       "headline": "Indianapolis Colts Injury Report: Week 17 Who\u2019s In and Who\u2019s Out",
@@ -583,7 +613,9 @@
       ],
       "feed_description": "Love is making the most of a rookie season that has fallen well short of expectations.",
       "categories": [
-        "Arizona Cardinals"
+        "Arizona Cardinals",
+        "Newsletters for RSS",
+        "Newsletters Super Featured"
       ],
       "published_at": "2027-01-01T23:41:52+00:00",
       "players": [
@@ -3965,52 +3997,6 @@
           "name": "Jahmyr Gibbs",
           "team": "DET",
           "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "d0f10aa28bfbd09be885",
-      "headline": "Seven Bengals Voted to AFC Pro Bowl Team",
-      "url": "https://www.bengals.com/news/bengals-2027-afc-pro-bowlers-burrow-higgins-chase-mims-mcpherson-lawrence-mafe",
-      "source_id": "news_official_cin",
-      "source": "Cincinnati Bengals (official)",
-      "teams": [
-        "CIN"
-      ],
-      "feed_description": "QB Joe Burrow, WR Ja\u2019Marr Chase, WR Tee Higgins, DT Dexter Lawrence II, DE Boye Mafe, K Evan McPherson and OT Amarius Mims have been voted to the AFC Pro Bowl roster for the 2026 season.",
-      "categories": [
-        "latest news",
-        "latest stories",
-        "centerpiece",
-        "Pro Bowl",
-        "Ja'Marr Chase",
-        "Tee Higgins",
-        "Joe Burrow",
-        "Amarius Mims",
-        "Boye Mafe",
-        "Evan McPherson",
-        "Press Release",
-        "2026"
-      ],
-      "published_at": "2026-12-31T03:00:33+00:00",
-      "players": [
-        {
-          "id": "00-0036410",
-          "name": "Tee Higgins",
-          "team": "CIN",
-          "position": "WR"
-        },
-        {
-          "id": "00-0036442",
-          "name": "Joe Burrow",
-          "team": "CIN",
-          "position": "QB"
-        },
-        {
-          "id": "00-0036900",
-          "name": "Ja'Marr Chase",
-          "team": "CIN",
-          "position": "WR"
         }
       ]
     }
