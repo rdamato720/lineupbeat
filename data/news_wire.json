@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:00:58.070913+00:00",
+  "updated_at": "2027-01-02T01:00:44.865250+00:00",
   "sources": [
     {
       "source_id": "arizona_sports_tyler_drake",
@@ -12,9 +12,9 @@
     {
       "source_id": "packers_on_si_bill_huber",
       "ok": true,
-      "eligible": 1,
+      "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T23:00:01+00:00",
+      "latest_entry_at": "2027-01-02T01:00:00+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T22:58:21+00:00",
+      "latest_entry_at": "2027-01-02T00:27:55+00:00",
       "stale": false
     },
     {
@@ -148,7 +148,7 @@
     {
       "source_id": "news_official_jax",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
       "latest_entry_at": "2027-01-01T22:00:21+00:00",
       "stale": false
@@ -172,7 +172,7 @@
     {
       "source_id": "news_official_lar",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
       "latest_entry_at": "2027-01-01T21:28:28+00:00",
       "stale": false
@@ -180,9 +180,9 @@
     {
       "source_id": "news_official_lv",
       "ok": true,
-      "eligible": 3,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T22:00:17+00:00",
+      "latest_entry_at": "2027-01-02T00:25:00+00:00",
       "stale": false
     },
     {
@@ -196,7 +196,7 @@
     {
       "source_id": "news_official_min",
       "ok": true,
-      "eligible": 2,
+      "eligible": 1,
       "error": "",
       "latest_entry_at": "2027-01-01T20:39:51+00:00",
       "stale": false
@@ -252,17 +252,17 @@
     {
       "source_id": "news_official_sea",
       "ok": true,
-      "eligible": 4,
+      "eligible": 3,
       "error": "",
-      "latest_entry_at": "2027-01-01T23:00:00+00:00",
+      "latest_entry_at": "2027-01-01T23:18:22+00:00",
       "stale": false
     },
     {
       "source_id": "news_official_sf",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T17:09:36+00:00",
+      "latest_entry_at": "2027-01-01T23:48:26+00:00",
       "stale": false
     },
     {
@@ -284,9 +284,9 @@
     {
       "source_id": "news_si_nfl",
       "ok": true,
-      "eligible": 8,
+      "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T23:00:01+00:00",
+      "latest_entry_at": "2027-01-02T01:00:00+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T22:58:21+00:00",
+      "latest_entry_at": "2027-01-02T00:27:55+00:00",
       "stale": false
     },
     {
@@ -302,7 +302,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T04:42:44+00:00",
+      "latest_entry_at": "2027-01-01T21:18:32+00:00",
       "stale": false
     },
     {
@@ -334,7 +334,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T17:09:19+00:00",
+      "latest_entry_at": "2027-01-01T04:54:12+00:00",
       "stale": false
     },
     {
@@ -358,7 +358,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T21:30:00+00:00",
+      "latest_entry_at": "2027-01-01T23:30:00+00:00",
       "stale": false
     },
     {
@@ -374,7 +374,7 @@
       "ok": true,
       "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T00:51:53+00:00",
+      "latest_entry_at": "2027-01-01T14:00:00+00:00",
       "stale": false
     },
     {
@@ -382,7 +382,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-31T22:25:39+00:00",
+      "latest_entry_at": "2027-01-01T14:04:00+00:00",
       "stale": false
     },
     {
@@ -390,7 +390,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T18:15:11+00:00",
+      "latest_entry_at": "2027-01-01T19:41:06+00:00",
       "stale": false
     },
     {
@@ -398,7 +398,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T14:27:30+00:00",
+      "latest_entry_at": "2027-01-01T22:00:01+00:00",
       "stale": false
     },
     {
@@ -414,7 +414,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2027-01-01T18:01:00+00:00",
+      "latest_entry_at": "2027-01-01T23:27:00+00:00",
       "stale": false
     },
     {
@@ -428,9 +428,9 @@
     {
       "source_id": "news_sbn_dal",
       "ok": true,
-      "eligible": 2,
+      "eligible": 4,
       "error": "",
-      "latest_entry_at": "2027-01-01T18:00:00+00:00",
+      "latest_entry_at": "2027-01-01T23:30:00+00:00",
       "stale": false
     },
     {
@@ -444,9 +444,9 @@
     {
       "source_id": "news_sbn_phi",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2027-01-01T17:34:00+00:00",
+      "latest_entry_at": "2027-01-01T21:49:56+00:00",
       "stale": false
     },
     {
@@ -454,7 +454,7 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2026-12-31T23:30:00+00:00",
+      "latest_entry_at": "2027-01-01T23:00:00+00:00",
       "stale": false
     },
     {
@@ -470,15 +470,15 @@
       "ok": true,
       "eligible": 3,
       "error": "",
-      "latest_entry_at": "2027-01-01T21:09:06+00:00",
+      "latest_entry_at": "2027-01-01T22:49:37+00:00",
       "stale": false
     },
     {
       "source_id": "news_sbn_gb",
       "ok": true,
-      "eligible": 1,
+      "eligible": 2,
       "error": "",
-      "latest_entry_at": "2026-12-31T22:13:25+00:00",
+      "latest_entry_at": "2027-01-01T21:55:04+00:00",
       "stale": false
     },
     {
@@ -510,7 +510,7 @@
       "ok": true,
       "eligible": 4,
       "error": "",
-      "latest_entry_at": "2026-12-31T22:00:08+00:00",
+      "latest_entry_at": "2027-01-01T21:42:12+00:00",
       "stale": false
     },
     {
@@ -526,7 +526,7 @@
       "ok": true,
       "eligible": 0,
       "error": "",
-      "latest_entry_at": "2026-12-31T19:19:17+00:00",
+      "latest_entry_at": "2027-01-01T17:50:30+00:00",
       "stale": false
     },
     {
@@ -550,11 +550,69 @@
       "ok": true,
       "eligible": 1,
       "error": "",
-      "latest_entry_at": "2027-01-01T21:45:52+00:00",
+      "latest_entry_at": "2027-01-01T23:50:36+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "id": "f09f66c1444b807edb1e",
+      "headline": "McCaffrey Among Five Ruled OUT, Lenoir Set to Return vs. Eagles | Practice Report #PHIvsSF",
+      "url": "https://www.49ers.com/news/mccaffrey-among-five-ruled-out-lenoir-set-to-return-vs-eagles-practice-report-phivssf",
+      "source_id": "news_official_sf",
+      "source": "San Francisco 49ers (official)",
+      "teams": [
+        "SF"
+      ],
+      "feed_description": "The San Francisco 49ers released their latest injury updates following Friday's practice ahead of Sunday's matchup against the Philadelphia Eagles at Levi's\u00ae Stadium.",
+      "categories": [
+        "Injury Report",
+        "Latest App",
+        "News",
+        "English",
+        "English Articles",
+        "Breaking News",
+        "Brooke Evans",
+        "Sutter Health",
+        "Deebo Samuel",
+        "Mike Evans",
+        "Dominick Puni",
+        "Upton Stout",
+        "Dre Greenlaw",
+        "Deommodore Lenoir",
+        "Siran Neal",
+        "Fred Warner",
+        "Isaac Guerendo",
+        "De'Zhaun Stribling",
+        "Ji'Ayir Brown",
+        "Philadelphia Eagles at San Francisco 49ers (2026-REG-17)"
+      ],
+      "published_at": "2027-01-01T23:40:34+00:00",
+      "players": []
+    },
+    {
+      "id": "b647703a3a65c88919ed",
+      "headline": "Cowboys injuries: CeeDee Lamb not expected to play Sunday",
+      "url": "https://www.bloggingtheboys.com/dallas-cowboys-injuries/232458/injuries-ceedee-lamb-not-expected-to-play-sunday",
+      "source_id": "news_sbn_dal",
+      "source": "Blogging The Boys (SB Nation)",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "This week the Dallas Cowboys\u2019 opponent, the New York Giants, can clinch the NFC East with a win and a Washington Commanders loss on Saturday. Making things interesting, J.J. McCarthy will not play because of a thumb injury Monday night, and it\u2019s Jameis Winston who will start in his place. Injuries have taken their toll [\u2026]",
+      "categories": [
+        "Dallas Cowboys Injuries"
+      ],
+      "published_at": "2027-01-01T23:30:00+00:00",
+      "players": [
+        {
+          "id": "00-0036358",
+          "name": "CeeDee Lamb",
+          "team": "DAL",
+          "position": "WR"
+        }
+      ]
+    },
     {
       "id": "e6cd05a36d54622e1229",
       "headline": "Week 17 Injury Report: Seahawks at Panthers",
@@ -575,6 +633,41 @@
       ],
       "published_at": "2027-01-01T23:00:00+00:00",
       "players": []
+    },
+    {
+      "id": "14d995a99ed0561e0d06",
+      "headline": "Cowboys\u2019 rookie TE Michael Trigg has a big opportunity to close out the season",
+      "url": "https://www.bloggingtheboys.com/dallas-cowboys-roster/232375/rookie-tight-end-michael-trigg-active-roster-jake-ferguson",
+      "source_id": "news_sbn_dal",
+      "source": "Blogging The Boys (SB Nation)",
+      "teams": [
+        "DAL"
+      ],
+      "feed_description": "The Dallas Cowboys tight end room has been quite disappointing over the last two seasons. After receiving a contract extension last offseason, Jake Ferguson has struggled to find his 2023 form and has had problems with drops and fumbles over the last three years. With Ferguson struggling, the Cowboys gave TE2 Brevyn Spann-Ford a decent [\u2026]",
+      "categories": [
+        "Dallas Cowboys Roster"
+      ],
+      "published_at": "2027-01-01T23:00:00+00:00",
+      "players": [
+        {
+          "id": "00-0038041",
+          "name": "Jake Ferguson",
+          "team": "DAL",
+          "position": "TE"
+        },
+        {
+          "id": "00-0039530",
+          "name": "Brevyn Spann-Ford",
+          "team": "DAL",
+          "position": "TE"
+        },
+        {
+          "id": "00-0040939",
+          "name": "Michael Trigg",
+          "team": "DAL",
+          "position": "TE"
+        }
+      ]
     },
     {
       "id": "91eabbcb3051ba323905",
@@ -3941,79 +4034,6 @@
           "name": "Caleb Williams",
           "team": "CHI",
           "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "e9c59d5f198d46735a0d",
-      "headline": "Bijan Robinson, Chris Lindstrom selected to 2026 Pro Bowl roster",
-      "url": "https://www.atlantafalcons.com/news/bijan-robinson-chris-lindstrom-2027-pro-bowl-roster",
-      "source_id": "news_official_atl",
-      "source": "Atlanta Falcons (official)",
-      "teams": [
-        "ATL"
-      ],
-      "feed_description": "Lindstrom earns his fifth straight selection to the Pro Bowl, while Robinson gets the honor for a third year in a row.",
-      "categories": [
-        "News",
-        "Pro Bowl",
-        "Will McFadden",
-        "Bijan Robinson",
-        "Chris Lindstrom",
-        "News - Pro Bowl",
-        "2027 pro bowl"
-      ],
-      "published_at": "2026-12-31T02:59:28+00:00",
-      "players": [
-        {
-          "id": "00-0038542",
-          "name": "Bijan Robinson",
-          "team": "ATL",
-          "position": "RB"
-        }
-      ]
-    },
-    {
-      "id": "ba3377f891afc26699ba",
-      "headline": "Bo Nix Addresses Looming Broncos Contract Extension",
-      "url": "https://www.si.com/nfl/broncos/onsi/bo-nix-addresses-looming-broncos-contract-extension",
-      "source_id": "news_si_nfl",
-      "source": "Sports Illustrated",
-      "teams": [
-        "DEN"
-      ],
-      "feed_description": "The Denver Broncos' quarterback will soon be eligible for an extension, and he's already in line for a massive payday.",
-      "categories": [],
-      "published_at": "2026-12-31T02:53:40+00:00",
-      "players": [
-        {
-          "id": "00-0039732",
-          "name": "Bo Nix",
-          "team": "DEN",
-          "position": "QB"
-        }
-      ]
-    },
-    {
-      "id": "b64247f40c614ad515ae",
-      "headline": "Seahawks-Panthers injury report: Zach Charbonnet fully practices on Wednesday",
-      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183667/seahawks-panthers-injury-report-zach-charbonnet-fully-practices-nfl-news",
-      "source_id": "news_sbn_sea",
-      "source": "Field Gulls (SB Nation)",
-      "teams": [
-        "SEA"
-      ],
-      "feed_description": "The Seattle Seahawks could have their lead running back returning to the lineup for their Week 17 showdown with the Carolina Panthers. Zach Charbonnet, who missed last week\u2019s win over the Los Angeles Rams with a concussion, was a full participant in Wednesday\u2019s practice. Charbonnet did not practice at all for the Rams game, having [\u2026]",
-      "categories": [
-        "Seattle Seahawks Injuries"
-      ],
-      "published_at": "2026-12-31T01:04:40+00:00",
-      "players": [
-        {
-          "id": "00-0039165",
-          "name": "Zach Charbonnet",
-          "team": "SEA",
-          "position": "RB"
         }
       ]
     }
